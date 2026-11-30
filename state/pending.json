@@ -1,5 +1,36 @@
 {
 "last_digest": "2026-11-29",
-"last_batch": "2026-11-29 21",
-"items": []
+"last_batch": "2026-11-30 9",
+"items": [
+{
+"job": {
+"id": "nofluff:software-tester-m-f-arche-solutions-Remote",
+"source": "nofluff",
+"title": "Software Tester [M/F]",
+"company": "Arche Solutions Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/software-tester-m-f-arche-solutions-remote-2",
+"location": "",
+"workplace": "remote",
+"salary": "13 440–16 800 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"SQL",
+"ISTQB"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": 100.0,
+"office_days": null,
+"why": "remote · ~100 PLN/ч · язык ?"
+},
+"shown": true,
+"notes": []
+}
+]
 }
