@@ -553,6 +553,84 @@
 "⚠️ RITS — клиент из банковской сферы: «Automation Tester» · Планирую отклик · строка 13",
 "⚠️ RITS Group (агентство) — клиент: PKO BP (подтвердила HR 20.11) · ⚠️ тот же клиент, что у Nexio/ITFS/PKO BP Finat (108/109/112) · другая роль RITS — строка 13: «Senior Tester Automatyzujący» · HR · строка 117"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4495991357",
+"source": "linkedin",
+"title": "QA Automation Engineer (Mobile)",
+"company": "Creatio",
+"url": "https://www.linkedin.com/jobs/view/4495991357",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494557281",
+"source": "linkedin",
+"title": "Quality Assurance Engineer",
+"company": "RED Global",
+"url": "https://www.linkedin.com/jobs/view/4494557281",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Red Global (агентство) — клиент не назван: «Senior Test Automation Engineer» · HR · CV C# classic · строка 9",
+"⚠️ Red Global (агентство) — клиент не назван (то же агентство, что в строке 9; по описанию, вероятно, другой проект): «Senior Test Automation Engineer» · Откликнулся · CV Java classic · строка 75"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496358758",
+"source": "linkedin",
+"title": "QA Engineer",
+"company": "Infinity Quest",
+"url": "https://www.linkedin.com/jobs/view/4496358758",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
