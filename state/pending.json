@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-11-29",
-"last_batch": "2026-11-30 15",
+"last_batch": "2026-11-30 18",
 "items": [
 {
 "job": {
@@ -424,7 +424,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -601,7 +601,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Red Global (агентство) — клиент не назван: «Senior Test Automation Engineer» · HR · CV C# classic · строка 9",
 "⚠️ Red Global (агентство) — клиент не назван (то же агентство, что в строке 9; по описанию, вероятно, другой проект): «Senior Test Automation Engineer» · Откликнулся · CV Java classic · строка 75"
@@ -614,6 +614,56 @@
 "title": "QA Engineer",
 "company": "Infinity Quest",
 "url": "https://www.linkedin.com/jobs/view/4496358758",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494550590",
+"source": "linkedin",
+"title": "Lead Test Automation Engineer",
+"company": "Rydoo",
+"url": "https://www.linkedin.com/jobs/view/4494550590",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 13,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · C#"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4495992420",
+"source": "linkedin",
+"title": "Performance Tester",
+"company": "SoftNice UG",
+"url": "https://www.linkedin.com/jobs/view/4495992420",
 "location": "Poland",
 "workplace": "",
 "salary": "",
