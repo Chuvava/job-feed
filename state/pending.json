@@ -206,6 +206,101 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:703f0d5f-268c-4eaa-a17e-f3120011a4fb",
+"source": "justjoin",
+"title": "Tester Automatyzujący (K/M/N)",
+"company": "Randlab",
+"url": "https://justjoin.it/job-offer/randlab-tester-automatyzujacy-k-m-n--warszawa-testing-21598aa6",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "90–95 PLN/mo b2b",
+"seniority": "mid",
+"skills": [
+"Selenium WebDriver",
+"SQL",
+"JIRA, Xray",
+"SoapUI, Postman"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": 95.0,
+"office_days": null,
+"why": "remote · ~95 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:f98c284e-447a-4f4a-8e74-bd6d2169da3f",
+"source": "justjoin",
+"title": "Tester Oprogramowania (K/M/N)",
+"company": "Randlab",
+"url": "https://justjoin.it/job-offer/randlab-tester-oprogramowania-k-m-n--warszawa-testing-6bb2a415",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "50–54 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Jira",
+"Xray",
+"TestRail",
+"Postman",
+"SQL",
+"Git",
+"Selenium",
+"SoapUI",
+"Swagger",
+"Confluence"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "C",
+"score": 4,
+"rate": 54.0,
+"office_days": null,
+"why": "hybrid · ~54 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494534386",
+"source": "linkedin",
+"title": "Performance Tester",
+"company": "Buzzworks Business Services Pvt. Ltd.",
+"url": "https://www.linkedin.com/jobs/view/4494534386",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
