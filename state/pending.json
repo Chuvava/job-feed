@@ -301,6 +301,106 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496342578",
+"source": "linkedin",
+"title": "Automation Engineer",
+"company": "Infinite Services",
+"url": "https://www.linkedin.com/jobs/view/4496342578",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494263229",
+"source": "linkedin",
+"title": "Inżynier R&D ds. Automatyki i Integracji IoT",
+"company": "Solaris Lab",
+"url": "https://www.linkedin.com/jobs/view/4494263229",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496343396",
+"source": "linkedin",
+"title": "Automation Engineer",
+"company": "Huzzle.com",
+"url": "https://www.linkedin.com/jobs/view/4496343396",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494541112",
+"source": "linkedin",
+"title": "Senior Software Engineer - Agentic & Business Automation",
+"company": "Zoolatech",
+"url": "https://www.linkedin.com/jobs/view/4494541112",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python/JS/TS"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
