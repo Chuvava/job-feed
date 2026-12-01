@@ -280,6 +280,62 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:ef4937d6-3bec-43d5-8708-21f32efea9a3",
+"source": "justjoin",
+"title": "QA Engineer (Data & ETL)",
+"company": "TQLO SP. Z O.O.",
+"url": "https://justjoin.it/job-offer/tqlo-sp-z-o-o--qa-engineer-data-etl--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "70–80 PLN/mo b2b; 70–80 PLN/mo mandate_contract",
+"seniority": "mid",
+"skills": [
+"SQL",
+"ETL"
+],
+"contracts": [
+"b2b",
+"mandate_contract"
+],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": 80.0,
+"office_days": null,
+"why": "remote · ~80 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496764028",
+"source": "linkedin",
+"title": "Senior Security Automation Engineer (BAS & Threat Validation)",
+"company": "N Consulting Global",
+"url": "https://www.linkedin.com/jobs/view/4496764028",
+"location": "Kraków, Łódzkie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
