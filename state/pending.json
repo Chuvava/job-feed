@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-11-30",
-"last_batch": "2026-12-01 12",
+"last_batch": "2026-12-01 15",
 "items": [
 {
 "job": {
@@ -124,7 +124,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -149,7 +149,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -185,7 +185,7 @@
 "office_days": null,
 "why": "remote · ~150 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
