@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-11-30",
-"last_batch": "2026-12-01 9",
+"last_batch": "2026-12-01 12",
 "items": [
 {
 "job": {
@@ -20,6 +20,131 @@
 "priority": {
 "tier": "B",
 "score": 2,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-3951157434",
+"source": "linkedin",
+"title": "Tester / Testerka automatyczny/a",
+"company": "BCF Software",
+"url": "https://www.linkedin.com/jobs/view/3951157434",
+"location": "Warsaw Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494832470",
+"source": "linkedin",
+"title": "QA Engineer (Backend, API & Content Testing)",
+"company": "Fairfield Consultancy Services Limited",
+"url": "https://www.linkedin.com/jobs/view/4494832470",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 15,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496711282",
+"source": "linkedin",
+"title": "Test Engineer",
+"company": "Talent Search Technology",
+"url": "https://www.linkedin.com/jobs/view/4496711282",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494830572",
+"source": "linkedin",
+"title": "Quality Assurance Manager",
+"company": "Persistent Systems",
+"url": "https://www.linkedin.com/jobs/view/4494830572",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494832461",
+"source": "linkedin",
+"title": "Localization Quality Assurance Game Tester with Mexican Spanish",
+"company": "Lionbridge Games",
+"url": "https://www.linkedin.com/jobs/view/4494832461",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 4,
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
