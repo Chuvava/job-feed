@@ -1,5 +1,31 @@
 {
 "last_digest": "2026-11-30",
 "last_batch": "2026-12-01 9",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4496716120",
+"source": "linkedin",
+"title": "Quality Assurance Manager",
+"company": "Response Informatics",
+"url": "https://www.linkedin.com/jobs/view/4496716120",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 2,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+}
+]
 }
