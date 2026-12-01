@@ -151,6 +151,110 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:d930ed99-0f4e-4bb2-a804-5a4cd0eb7dc7",
+"source": "justjoin",
+"title": "Senior Middleware Automation Engineer",
+"company": "Be | Shaping the Future Poland",
+"url": "https://justjoin.it/job-offer/be-shaping-the-future-poland-senior-middleware-automation-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "140–150 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Ansible",
+"Apache Tomcat",
+"Linux",
+"JBoss",
+"Terraform",
+"Docker",
+"Kubernetes",
+"OpenShift"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": 150.0,
+"office_days": null,
+"why": "remote · ~150 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:77dff56e-845c-4164-b8a7-a6135c44f251",
+"source": "justjoin",
+"title": "Tester Aplikacji Webowych (K/M/N)",
+"company": "Randlab",
+"url": "https://justjoin.it/job-offer/randlab-tester-aplikacji-webowych-k-m-n--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "40–60 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Postman",
+"Django",
+"React",
+"Celery",
+"Figma",
+"Manual Testing",
+"test case design",
+"bug reporting"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "C",
+"score": 1,
+"rate": 60.0,
+"office_days": null,
+"why": "hybrid · ~60 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:qa-specialist-lokey-Warszawa",
+"source": "nofluff",
+"title": "QA Specialist",
+"company": "Lokey",
+"url": "https://nofluffjobs.com/pl/job/qa-specialist-lokey-warszawa",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "9 500–12 500 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"Python",
+"Debugging",
+"JavaScript",
+"Jira"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "C",
+"score": -4,
+"rate": 74.4047619047619,
+"office_days": 4.3,
+"why": "офис ~4 дн/мес · ~74 PLN/ч · Python/JS"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
