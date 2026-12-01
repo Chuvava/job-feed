@@ -255,6 +255,31 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4315802508",
+"source": "linkedin",
+"title": "Tester oprogramowania",
+"company": "WorkTrips",
+"url": "https://www.linkedin.com/jobs/view/4315802508",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-01"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python/JS"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
