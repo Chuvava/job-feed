@@ -1,5 +1,38 @@
 {
 "last_digest": "2026-12-01",
 "last_batch": "2026-12-01 21",
-"items": []
+"items": [
+{
+"job": {
+"id": "nofluff:ui-automation-engineer-with-python-and-networking-codilime-Remote",
+"source": "nofluff",
+"title": "UI Automation Engineer with Python and Networking",
+"company": "CodiLime",
+"url": "https://nofluffjobs.com/pl/job/ui-automation-engineer-with-python-and-networking-codilime-remote",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "12 500–20 000 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"UI",
+"Python",
+"Networking",
+"Playwright"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-11-28"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": 119.04761904761905,
+"office_days": null,
+"why": "remote · ~119 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+}
+]
 }
