@@ -103,6 +103,41 @@
 "⚠️ Scalo — модернизация legacy (.NET 10 + Angular): «Automation Tester/C#» · Откликнулся · CV C# classic · строка 64",
 "⚠️ Scalo — клиент из корпоративного банкинга: «QA / Automation Tester (Java, API)» · Откликнулся · CV C# classic · строка 94"
 ]
+},
+{
+"job": {
+"id": "justjoin:62a9e670-5ea2-4d98-a58e-9b509cd6c653",
+"source": "justjoin",
+"title": "Test Automation Lead (K/M)",
+"company": "ASTEK Polska",
+"url": "https://justjoin.it/job-offer/astek-polska-test-automation-lead-k-m--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "120–160 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Spring Boot",
+"Jenkins",
+"Java",
+"Playwright"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "A",
+"score": 17,
+"rate": 160.0,
+"office_days": null,
+"why": "remote · ~160 PLN/ч · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
+"⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
+]
 }
 ]
 }
