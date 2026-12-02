@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-01",
-"last_batch": "2026-12-02 9",
+"last_batch": "2026-12-02 12",
 "items": [
 {
 "job": {
@@ -62,7 +62,7 @@
 "office_days": null,
 "why": "hybrid · ~114 PLN/ч · TS"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Scalo: «QA Engineer (Web Application)» · Откликнулся · CV C# classic · строка 12",
 "⚠️ Scalo — модернизация legacy (.NET 10 + Angular): «Automation Tester/C#» · Откликнулся · CV C# classic · строка 64",
@@ -97,7 +97,7 @@
 "office_days": 1,
 "why": "офис ~1 дн/мес · ~105 PLN/ч · TS"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Scalo: «QA Engineer (Web Application)» · Откликнулся · CV C# classic · строка 12",
 "⚠️ Scalo — модернизация legacy (.NET 10 + Angular): «Automation Tester/C#» · Откликнулся · CV C# classic · строка 64",
@@ -138,6 +138,56 @@
 "⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
 "⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4495178572",
+"source": "linkedin",
+"title": "Software Test Engineer (Tosca)",
+"company": "ALDI Tech Hub",
+"url": "https://www.linkedin.com/jobs/view/4495178572",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4495190005",
+"source": "linkedin",
+"title": "Software Test Engineer (Business Intelligence & Data Testing)",
+"company": "ALDI Tech Hub",
+"url": "https://www.linkedin.com/jobs/view/4495190005",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
