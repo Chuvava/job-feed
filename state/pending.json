@@ -33,6 +33,76 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:c35d8698-4015-48f5-9927-f7b859fbde0d",
+"source": "justjoin",
+"title": "Automation Tester/ QA (Typescript, Playright)",
+"company": "SCALO",
+"url": "https://justjoin.it/job-offer/scalo-automation-tester-qa-typescript-playright--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "16 000–19 200 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Playwright",
+"TypeScript",
+"QA"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": 114.28571428571429,
+"office_days": null,
+"why": "hybrid · ~114 PLN/ч · TS"
+},
+"shown": false,
+"notes": [
+"⚠️ Scalo: «QA Engineer (Web Application)» · Откликнулся · CV C# classic · строка 12",
+"⚠️ Scalo — модернизация legacy (.NET 10 + Angular): «Automation Tester/C#» · Откликнулся · CV C# classic · строка 64",
+"⚠️ Scalo — клиент из корпоративного банкинга: «QA / Automation Tester (Java, API)» · Откликнулся · CV C# classic · строка 94"
+]
+},
+{
+"job": {
+"id": "justjoin:d015ed82-4e59-45e9-b109-0a119dd1c447",
+"source": "justjoin",
+"title": "Automation Tester/QA (Cypress, Typescript)",
+"company": "SCALO",
+"url": "https://justjoin.it/job-offer/scalo-automation-tester-qa-cypress-typescript--poznan-testing-14230aa2",
+"location": "Poznań, Warszawa",
+"workplace": "hybrid",
+"salary": "14 400–17 600 PLN/mo b2b",
+"seniority": "mid",
+"skills": [
+"TypeScript",
+"Cypress",
+"QA"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": 104.76190476190476,
+"office_days": 1,
+"why": "офис ~1 дн/мес · ~105 PLN/ч · TS"
+},
+"shown": false,
+"notes": [
+"⚠️ Scalo: «QA Engineer (Web Application)» · Откликнулся · CV C# classic · строка 12",
+"⚠️ Scalo — модернизация legacy (.NET 10 + Angular): «Automation Tester/C#» · Откликнулся · CV C# classic · строка 64",
+"⚠️ Scalo — клиент из корпоративного банкинга: «QA / Automation Tester (Java, API)» · Откликнулся · CV C# classic · строка 94"
+]
 }
 ]
 }
