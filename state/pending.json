@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-01",
-"last_batch": "2026-12-02 12",
+"last_batch": "2026-12-02 15",
 "items": [
 {
 "job": {
@@ -244,7 +244,7 @@
 "office_days": null,
 "why": "remote · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -298,10 +298,67 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/Python/JS"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "📌 Уже в трекере · строка 136 · Откликнулся"
 ]
+},
+{
+"job": {
+"id": "justjoin:100089af-8d62-40b0-995e-67db944fe364",
+"source": "justjoin",
+"title": "Automation Tester (banking)",
+"company": "Primaris Services Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/primaris-services-sp-z-o-o--automation-tester-banking--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "90–105 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Cypress",
+"JavaScript",
+"TypeScript",
+"REST API"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": 105.0,
+"office_days": null,
+"why": "remote · ~105 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497613874",
+"source": "linkedin",
+"title": "Project Manager for Automation Framework, Cosmos Exit and DevX Self-Service",
+"company": "emagine",
+"url": "https://www.linkedin.com/jobs/view/4497613874",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
 }
 ]
 }
