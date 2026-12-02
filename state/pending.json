@@ -602,6 +602,31 @@
 "⚠️ Jit Team — клиент: один из крупнейших банков PL (по описанию: первая кредитка в Польше, конто по селфи — вероятно Bank Pekao, как у Experis строка 62): «Tester automatyzujący Senior» · Откликнулся · CV Java classic · строка 69",
 "⚠️ Jit Team — клиент: крупнейший норвежский финансовый провайдер (Jit — premier partner в PL, вероятно DNB) · ⚠️ похоже, тот же проект, что у Optiveum (95) и Clurgo (99): «Senior Automation Tester C# (.NET 8)» · Откликнулся · CV C# classic · строка 100"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4497697399",
+"source": "linkedin",
+"title": "Senior IT System Engineer - Linux, Automation and Data Platforms",
+"company": "Topsoe",
+"url": "https://www.linkedin.com/jobs/view/4497697399",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
