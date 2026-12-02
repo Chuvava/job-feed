@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-01",
-"last_batch": "2026-12-02 15",
+"last_batch": "2026-12-02 18",
 "items": [
 {
 "job": {
@@ -440,6 +440,168 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:e5feea1f-8590-40ba-853e-a66a2078ada9",
+"source": "justjoin",
+"title": "Lead Data Test Automation Engineer",
+"company": "Be in IT to butikowa firma rekrutacyjna IT.",
+"url": "https://justjoin.it/job-offer/be-in-it-to-butikowa-firma-rekrutacyjna-it--lead-data-test-automation-engineer-wroclaw-testing",
+"location": "Wrocław, Poznań, Kraków",
+"workplace": "hybrid",
+"salary": "110–130 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Azure Databricks",
+"Azure Data Factory",
+"SQL",
+"Python"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": 130.0,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~130 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497669394",
+"source": "linkedin",
+"title": "Test Automation Engineer (Java)",
+"company": "Comarch",
+"url": "https://www.linkedin.com/jobs/view/4497669394",
+"location": "Łódź, Łódzkie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ Comarch (продуктовая — системы лояльности): «QA Engineer» · Откликнулся · CV Manual + Auto · строка 144"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496940336",
+"source": "linkedin",
+"title": "Senior QA Automation Engineer",
+"company": "Maisa",
+"url": "https://www.linkedin.com/jobs/view/4496940336",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496935429",
+"source": "linkedin",
+"title": "Inżynier Automatyzacji Testów",
+"company": "emagine",
+"url": "https://www.linkedin.com/jobs/view/4496935429",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · C#"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497665673",
+"source": "linkedin",
+"title": "Automation Tester (banking)",
+"company": "Primaris",
+"url": "https://www.linkedin.com/jobs/view/4497665673",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497679303",
+"source": "linkedin",
+"title": "Senior Project Manager (Infrastructure & Automation)",
+"company": "Jit Team",
+"url": "https://www.linkedin.com/jobs/view/4497679303",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Jit Team — клиент: один из крупнейших банков PL (по описанию: первая кредитка в Польше, конто по селфи — вероятно Bank Pekao, как у Experis строка 62): «Tester automatyzujący Senior» · Откликнулся · CV Java classic · строка 69",
+"⚠️ Jit Team — клиент: крупнейший норвежский финансовый провайдер (Jit — premier partner в PL, вероятно DNB) · ⚠️ похоже, тот же проект, что у Optiveum (95) и Clurgo (99): «Senior Automation Tester C# (.NET 8)» · Откликнулся · CV C# classic · строка 100"
+]
 }
 ]
 }
