@@ -359,6 +359,87 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:qa-automation-engineer-with-german-language-innowise-Warszawa",
+"source": "nofluff",
+"title": "QA Automation Engineer with German language",
+"company": "Innowise",
+"url": "https://nofluffjobs.com/pl/job/qa-automation-engineer-with-german-language-innowise-warszawa",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "?–? None/mo b2b",
+"seniority": "Mid",
+"skills": [
+"Test automation",
+"PowerShell",
+"AI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": null,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497658798",
+"source": "linkedin",
+"title": "Lead QA Engineer (f/m/x)",
+"company": "BREITLING",
+"url": "https://www.linkedin.com/jobs/view/4497658798",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4495191515",
+"source": "linkedin",
+"title": "Inżynier Automatyk",
+"company": "SciTeeX",
+"url": "https://www.linkedin.com/jobs/view/4495191515",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
