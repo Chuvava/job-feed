@@ -213,6 +213,95 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:8f8f9864-1b5d-4d61-a694-ac02b64afc0f",
+"source": "justjoin",
+"title": "QA Automation Engineer (Go)",
+"company": "Andersen",
+"url": "https://justjoin.it/job-offer/andersen-qa-automation-engineer-go--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"AQA (Go)",
+"CI/CD",
+"REST APIs",
+"Postman",
+"Message brokers"
+],
+"contracts": [
+"any"
+],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497647371",
+"source": "linkedin",
+"title": "Senior QA Engineer",
+"company": "Billennium",
+"url": "https://www.linkedin.com/jobs/view/4497647371",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Billennium — клиент: глобальная технологическая компания: «Senior Test Automation Engineer (.NET / C#)» · Откликнулся · CV C# classic · строка 36",
+"⚠️ Billennium — клиент: один из лидеров банковского сектора (интеграционная платформа банка) · другая роль Billennium — строка 36: «Senior Test Automation Engineer (Java, API, Gatling)» · Откликнулся · CV Java (копия For Billennium) · строка 105",
+"⚠️ Billennium — публичный сектор, здравоохранение · другие роли Billennium — строки 36 (C# classic), 105 (For Billennium): «Tester automatyzujący (Ochrona Zdrowia), mid» · Откликнулся · CV Java (копия For Billennium) · строка 123"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4494773823",
+"source": "linkedin",
+"title": "Expert QA Engineer w obszarze rynków finansowych",
+"company": "ING Poland",
+"url": "https://www.linkedin.com/jobs/view/4494773823",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-02"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/Python/JS"
+},
+"shown": false,
+"notes": [
+"📌 Уже в трекере · строка 136 · Откликнулся"
+]
 }
 ]
 }
