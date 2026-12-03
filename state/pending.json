@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-02",
-"last_batch": "2026-12-02 21",
+"last_batch": "2026-12-03 9",
 "items": [
 {
 "job": {
@@ -24,7 +24,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Comarch (продуктовая — системы лояльности): «QA Engineer» · Откликнулся · CV Manual + Auto · строка 144"
 ]
@@ -51,7 +51,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Akamai Technologies (продуктовая, США) — Akamai Cloud / Compute (бывш. Linode), управление IP-адресами в облаке: «Senior Software Development Engineer in Test - Remote Poland» · Откликнулся · CV C# classic · строка 103"
 ]
