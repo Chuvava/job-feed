@@ -604,6 +604,35 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498162762",
+"source": "linkedin",
+"title": "Automation Architect - UiPath Test Cloud",
+"company": "Billennium",
+"url": "https://www.linkedin.com/jobs/view/4498162762",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Billennium — клиент: глобальная технологическая компания: «Senior Test Automation Engineer (.NET / C#)» · Откликнулся · CV C# classic · строка 36",
+"⚠️ Billennium — клиент: один из лидеров банковского сектора (интеграционная платформа банка) · другая роль Billennium — строка 36: «Senior Test Automation Engineer (Java, API, Gatling)» · Откликнулся · CV Java (копия For Billennium) · строка 105",
+"⚠️ Billennium — публичный сектор, здравоохранение · другие роли Billennium — строки 36 (C# classic), 105 (For Billennium): «Tester automatyzujący (Ochrona Zdrowia), mid» · Откликнулся · CV Java (копия For Billennium) · строка 123"
+]
 }
 ]
 }
