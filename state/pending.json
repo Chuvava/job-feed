@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-02",
-"last_batch": "2026-12-03 15",
+"last_batch": "2026-12-03 18",
 "items": [
 {
 "job": {
@@ -174,7 +174,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -512,7 +512,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -602,7 +602,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
