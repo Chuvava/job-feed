@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-02",
-"last_batch": "2026-12-03 12",
+"last_batch": "2026-12-03 15",
 "items": [
 {
 "job": {
@@ -334,7 +334,7 @@
 "office_days": null,
 "why": "hybrid · ~110 PLN/ч · C#"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Link Group (агентство) — клиент из финансов / фондовой биржи: «Senior Test Automation Engineer» · Откликнулся · CV C# classic (For Link Group) · строка 38"
 ]
@@ -487,7 +487,7 @@
 "office_days": null,
 "why": "remote · ~140 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -543,6 +543,67 @@
 "⚠️ Billennium — клиент: один из лидеров банковского сектора (интеграционная платформа банка) · другая роль Billennium — строка 36: «Senior Test Automation Engineer (Java, API, Gatling)» · Откликнулся · CV Java (копия For Billennium) · строка 105",
 "⚠️ Billennium — публичный сектор, здравоохранение · другие роли Billennium — строки 36 (C# classic), 105 (For Billennium): «Tester automatyzujący (Ochrona Zdrowia), mid» · Откликнулся · CV Java (копия For Billennium) · строка 123"
 ]
+},
+{
+"job": {
+"id": "justjoin:44d2e9cc-c48d-4244-8933-c6c2e7660d99",
+"source": "justjoin",
+"title": "Salesforce Tester",
+"company": "ITLT",
+"url": "https://justjoin.it/job-offer/itlt-salesforce-tester-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "120–150 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Salesforce",
+"Manual Testing",
+"software testing",
+"Functional Testing",
+"regression testing",
+"integration testing",
+"JIRA / XRAY",
+"Test Automation"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 150.0,
+"office_days": null,
+"why": "remote · ~150 PLN/ч · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498148730",
+"source": "linkedin",
+"title": "Quality Assurance Tester",
+"company": "Ework Group",
+"url": "https://www.linkedin.com/jobs/view/4498148730",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
