@@ -176,6 +176,98 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:bcc3672f-b840-44ae-82fb-ca33228d995c",
+"source": "justjoin",
+"title": "Tester oprogramowania (QA)",
+"company": "P&P Solutions",
+"url": "https://justjoin.it/job-offer/p-p-solutions-tester-oprogramowania-qa--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "50–50 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Django",
+"React",
+"Postman",
+"Celery",
+"Figma"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "C",
+"score": 1,
+"rate": 50.0,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~50 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ P&P Solutions: «Tester automatyczny» · Откликнулся · строка 59"
+]
+},
+{
+"job": {
+"id": "nofluff:mid-senior-embedded-qa-automation-engineer-aerospace-networking-codilime-Remote",
+"source": "nofluff",
+"title": "Mid/Senior Embedded QA Automation Engineer (Aerospace / Networking)",
+"company": "CodiLime",
+"url": "https://nofluffjobs.com/pl/job/mid-senior-embedded-qa-automation-engineer-aerospace-networking-codilime-remote",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "20 000–28 000 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"QA Engineer",
+"Automated testing",
+"Embedded system",
+"Networking"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 166.66666666666666,
+"office_days": null,
+"why": "remote · ~167 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498119938",
+"source": "linkedin",
+"title": "Salesforce QA Engineer",
+"company": "E-Solutions",
+"url": "https://www.linkedin.com/jobs/view/4498119938",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
