@@ -82,6 +82,100 @@
 "notes": [
 "⚠️ Akamai Technologies (продуктовая, США) — Akamai Cloud / Compute (бывш. Linode), управление IP-адресами в облаке: «Senior Software Development Engineer in Test - Remote Poland» · Откликнулся · CV C# classic · строка 103"
 ]
+},
+{
+"job": {
+"id": "justjoin:1b01037d-ce6d-4318-b85e-a3314c74a8e8",
+"source": "justjoin",
+"title": "Senior Test Engineer",
+"company": "ALGOTEQUE SERVICES",
+"url": "https://justjoin.it/job-offer/algoteque-services-senior-test-engineer-krakow-testing",
+"location": "Kraków, Katowice, Warszawa",
+"workplace": "hybrid",
+"salary": "115–130 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Java",
+"API",
+"Maven",
+"JUnit"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": 130.0,
+"office_days": null,
+"why": "hybrid · ~130 PLN/ч · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ ALGOTEQUE SERVICES: «Test Automation Engineer» · Планирую отклик · строка 26"
+]
+},
+{
+"job": {
+"id": "justjoin:c696d2e8-6ac3-41e2-b823-5160f00b1da3",
+"source": "justjoin",
+"title": "Software Tester",
+"company": "Fabrity S.A.",
+"url": "https://justjoin.it/job-offer/fabrity-s-a--software-tester-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "60–70 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Postman",
+"REST API",
+"Manual Testing",
+"Figma",
+"SQL",
+"Python",
+"React"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "C",
+"score": -1,
+"rate": 70.0,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~70 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497127480",
+"source": "linkedin",
+"title": "Creative Designer – AI i automatyzacja procesów kreatywnych",
+"company": "Bank Millennium",
+"url": "https://www.linkedin.com/jobs/view/4497127480",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
