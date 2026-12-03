@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-02",
-"last_batch": "2026-12-03 9",
+"last_batch": "2026-12-03 12",
 "items": [
 {
 "job": {
@@ -112,7 +112,7 @@
 "office_days": null,
 "why": "hybrid · ~130 PLN/ч · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ALGOTEQUE SERVICES: «Test Automation Engineer» · Планирую отклик · строка 26"
 ]
@@ -241,7 +241,7 @@
 "office_days": null,
 "why": "remote · ~167 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -268,6 +268,155 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:67a8da2f-534e-4fa2-9b21-072624f8562a",
+"source": "justjoin",
+"title": "Data & Analytics QA Specialist",
+"company": "Link Group",
+"url": "https://justjoin.it/job-offer/link-group-data-analytics-qa-specialist-warszawa-testing-9a1ffbde",
+"location": "Warszawa, Wrocław, Poznań, Kraków, Gdańsk",
+"workplace": "remote",
+"salary": "140–160 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Spark SQL",
+"PySpark",
+"Power BI",
+"Azure Data Factory",
+"Python"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": 160.0,
+"office_days": null,
+"why": "remote · ~160 PLN/ч · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Link Group (агентство) — клиент из финансов / фондовой биржи: «Senior Test Automation Engineer» · Откликнулся · CV C# classic (For Link Group) · строка 38"
+]
+},
+{
+"job": {
+"id": "justjoin:9360fb17-0f53-4542-82f4-a1dcbbcdeea6",
+"source": "justjoin",
+"title": "Tester Automatyzujący",
+"company": "Link Group",
+"url": "https://justjoin.it/job-offer/link-group-tester-automatyzujacy-warszawa-testing-623942bf",
+"location": "Warszawa, Wrocław, Poznań, Kraków, Gdańsk",
+"workplace": "hybrid",
+"salary": "100–110 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"C#",
+"SOAP API",
+"REST API",
+".Net",
+"SQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 110.0,
+"office_days": null,
+"why": "hybrid · ~110 PLN/ч · C#"
+},
+"shown": false,
+"notes": [
+"⚠️ Link Group (агентство) — клиент из финансов / фондовой биржи: «Senior Test Automation Engineer» · Откликнулся · CV C# classic (For Link Group) · строка 38"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4498142273",
+"source": "linkedin",
+"title": "Test Engineer- Tieto Tech Consulting (m/f/d)",
+"company": "Tieto",
+"url": "https://www.linkedin.com/jobs/view/4498142273",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498136528",
+"source": "linkedin",
+"title": "Tester aplikacji (k/m)",
+"company": "Grupa Maspex",
+"url": "https://www.linkedin.com/jobs/view/4498136528",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498137232",
+"source": "linkedin",
+"title": "Test Automation Engineer (Open Banking)",
+"company": "ALTEN",
+"url": "https://www.linkedin.com/jobs/view/4498137232",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-03"
+},
+"priority": {
+"tier": "B",
+"score": 13,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
+"⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
+"⚠️ ALTEN Polska — клиент не назван (внедрение автоматизации на ещё неавтоматизированные приложения): «Senior Test Automation Engineer — ref. 24603» · Откликнулся · CV Java — For ALTEN · строка 92"
+]
 }
 ]
 }
