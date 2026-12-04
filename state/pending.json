@@ -76,6 +76,116 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:17e0afc5-c7f5-4263-804a-180d353b80b3",
+"source": "justjoin",
+"title": "Salesforce QA Engineer (IoT/HVAC)",
+"company": "Britenet",
+"url": "https://justjoin.it/job-offer/britenet-salesforce-qa-engineer-iot-hvac--katowice-testing",
+"location": "Katowice",
+"workplace": "remote",
+"salary": "18 500–21 500 PLN/mo b2b",
+"seniority": "mid",
+"skills": [
+"Salesforce"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": 127.97619047619048,
+"office_days": null,
+"why": "remote · ~128 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498522708",
+"source": "linkedin",
+"title": "Senior QA Automation Engineer (Python and Databricks)",
+"company": "Luxoft",
+"url": "https://www.linkedin.com/jobs/view/4498522708",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 2,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Luxoft — клиент: инвестбанк (Investment Bank IT, Agency Trading — Market Engineering; банк не назван): «Senior QA Automation Engineer (Java)» · Откликнулся · CV Java classic · строка 89",
+"⚠️ Luxoft (DXC) — клиент: международный хедж-фонд top-tier (торговая платформа с нуля) · другая роль Luxoft — строка 89 (Java classic, 04.11): «Senior Software Developer in Test (Java/Linux)» · Техническое · CV Java classic · строка 131"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4495787895",
+"source": "linkedin",
+"title": "Tester Automatyzujący - Kraków (Małopolskie), Polska K/M",
+"company": "Astek",
+"url": "https://www.linkedin.com/jobs/view/4495787895",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 19,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/C#/Python/JS"
+},
+"shown": false,
+"notes": [
+"⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
+"⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496103112",
+"source": "linkedin",
+"title": "Starszy Inżynier ds. AI i Automatyzacji Procesów (k/m)",
+"company": "ElectroMobility Poland",
+"url": "https://www.linkedin.com/jobs/view/4496103112",
+"location": "Warsaw Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
