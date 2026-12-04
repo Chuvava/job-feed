@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-03",
-"last_batch": "2026-12-04 12",
+"last_batch": "2026-12-04 15",
 "items": [
 {
 "job": {
@@ -103,7 +103,7 @@
 "office_days": null,
 "why": "remote · ~128 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -156,7 +156,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/C#/Python/JS"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
 "⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
@@ -234,7 +234,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -258,6 +258,65 @@
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:4bf546f0-965a-4de8-bb6e-2668b2687b43",
+"source": "justjoin",
+"title": "Senior Test Automation Engineer / QA",
+"company": "ITLT",
+"url": "https://justjoin.it/job-offer/itlt-senior-test-automation-engineer-qa-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "18 370–25 050 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Test Automation"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": 149.10714285714286,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ~149 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:b0db08ec-0fa9-4809-9f94-1f36fc6629c5",
+"source": "justjoin",
+"title": "Tester/ka w branży bankowej",
+"company": "SOFLAB TECHNOLOGY",
+"url": "https://justjoin.it/job-offer/soflab-technology-tester-ka-w-branzy-bankowej-warszawa-testing-5bef9335",
+"location": "Warszawa, Lublin",
+"workplace": "hybrid",
+"salary": "85–100 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Jira",
+"Confluence"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": 100.0,
+"office_days": null,
+"why": "hybrid · ~100 PLN/ч · язык ?"
 },
 "shown": false,
 "notes": []
