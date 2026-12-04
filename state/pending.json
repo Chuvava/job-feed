@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-03",
-"last_batch": "2026-12-04 9",
+"last_batch": "2026-12-04 12",
 "items": [
 {
 "job": {
@@ -20,6 +20,56 @@
 "priority": {
 "tier": "B",
 "score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498520306",
+"source": "linkedin",
+"title": "Quality Assurance Architect",
+"company": "Response Informatics",
+"url": "https://www.linkedin.com/jobs/view/4498520306",
+"location": "Cracow Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 13,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/Python/JS/TS"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498508672",
+"source": "linkedin",
+"title": "Quality Assurance Competence Owner",
+"company": "Sollers Consulting",
+"url": "https://www.linkedin.com/jobs/view/4498508672",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 4,
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
