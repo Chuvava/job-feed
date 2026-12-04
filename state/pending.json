@@ -1,5 +1,72 @@
 {
 "last_digest": "2026-12-04",
 "last_batch": "2026-12-04 21",
-"items": []
+"items": [
+{
+"job": {
+"id": "justjoin:a4d3fab0-1e62-4102-85df-ff42c163d877",
+"source": "justjoin",
+"title": "Java Developer in Test (Performance & Load Testing)",
+"company": "j-labs",
+"url": "https://justjoin.it/job-offer/j-labs-java-developer-in-test-performance-load-testing--krakow-testing",
+"location": "Kraków",
+"workplace": "remote",
+"salary": "150–180 PLN/day b2b",
+"seniority": "senior",
+"skills": [
+"*java",
+"JMeter",
+"Gatling",
+"Grafana K6"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": 22.5,
+"office_days": null,
+"why": "remote · ~22 PLN/ч · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ j-labs: «Senior QA Automation Engineer (Java)» · Откликнулся · CV Java classic (For j-labs) · строка 21"
+]
+},
+{
+"job": {
+"id": "nofluff:java-developer-in-test-performance-load-testing-j-labs-software-specialist-Remote",
+"source": "nofluff",
+"title": "Java Developer in Test (Performance & Load Testing)",
+"company": "j-labs software specialist",
+"url": "https://nofluffjobs.com/pl/job/java-developer-in-test-performance-load-testing-j-labs-software-specialist-remote",
+"location": "Kraków",
+"workplace": "remote",
+"salary": "25 200–30 240 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Java",
+"JMeter",
+"Gatling",
+"K6"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "A",
+"score": 12,
+"rate": 180.0,
+"office_days": null,
+"why": "remote · ~180 PLN/ч · Java"
+},
+"shown": true,
+"notes": []
+}
+]
 }
