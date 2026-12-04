@@ -186,6 +186,81 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498519970",
+"source": "linkedin",
+"title": "Python Automation Engineer (Networking)",
+"company": "PLVision",
+"url": "https://www.linkedin.com/jobs/view/4498519970",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 2,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4495788883",
+"source": "linkedin",
+"title": "Quality Assurance Automation Engineer",
+"company": "Solve IT Consultant",
+"url": "https://www.linkedin.com/jobs/view/4495788883",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498533307",
+"source": "linkedin",
+"title": "DevOps Engineer (Infrastructure Automation / Python)",
+"company": "Be | Shaping the Future Poland",
+"url": "https://www.linkedin.com/jobs/view/4498533307",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 1,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
