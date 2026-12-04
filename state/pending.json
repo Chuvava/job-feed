@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-03",
-"last_batch": "2026-12-04 15",
+"last_batch": "2026-12-04 18",
 "items": [
 {
 "job": {
@@ -343,7 +343,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -368,7 +368,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Nordea (через emagine): «Senior Test Data Engineer / Test Data Management Specialist» · Закрыто · CV Java classic · строка 3",
 "⚠️ Nordea (напрямую) — Group Technology, Cards Technology: «Senior Test Automation Engineer - Cards Technology» · Планирую отклик · CV Java classic (копия For Nordea) · строка 85"
@@ -423,6 +423,84 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497529960",
+"source": "linkedin",
+"title": "AI QUALITY ENGINEERING MANAGER",
+"company": "JTI",
+"url": "https://www.linkedin.com/jobs/view/4497529960",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497547192",
+"source": "linkedin",
+"title": "Quality Assurance Consultant",
+"company": "emagine",
+"url": "https://www.linkedin.com/jobs/view/4497547192",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497546336",
+"source": "linkedin",
+"title": "Automation Software Test Engineer IRC309804",
+"company": "GlobalLogic",
+"url": "https://www.linkedin.com/jobs/view/4497546336",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ GlobalLogic: «Lead AQA Engineer (.NET, Azure — nice to have)» · Контакт · строка 4",
+"⚠️ GlobalLogic — клиент: канадский телеком (IoT / Smart Home, E2E-автоматизация): «QA/AQA Middle Engineer (Java) IRC306262» · Откликнулся · CV Java classic · строка 88"
+]
 }
 ]
 }
