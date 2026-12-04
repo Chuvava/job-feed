@@ -320,6 +320,109 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496124128",
+"source": "linkedin",
+"title": "QA Engineer",
+"company": "Nasdaq",
+"url": "https://www.linkedin.com/jobs/view/4496124128",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498555208",
+"source": "linkedin",
+"title": "AI & Network Automation Expert",
+"company": "Nordea",
+"url": "https://www.linkedin.com/jobs/view/4498555208",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Nordea (через emagine): «Senior Test Data Engineer / Test Data Management Specialist» · Закрыто · CV Java classic · строка 3",
+"⚠️ Nordea (напрямую) — Group Technology, Cards Technology: «Senior Test Automation Engineer - Cards Technology» · Планирую отклик · CV Java classic (копия For Nordea) · строка 85"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496110562",
+"source": "linkedin",
+"title": "Senior AI & Automation Engineer | Python | Azure AI | LLM",
+"company": "Tenth Revolution Group",
+"url": "https://www.linkedin.com/jobs/view/4496110562",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "C",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498550675",
+"source": "linkedin",
+"title": "RTR Automation and Analytics Senior Specialist",
+"company": "Arbex",
+"url": "https://www.linkedin.com/jobs/view/4498550675",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-04"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
