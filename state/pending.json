@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-04",
-"last_batch": "2026-12-05 9",
+"last_batch": "2026-12-05 12",
 "items": [
 {
 "job": {
@@ -92,6 +92,40 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:de46a00e-bb8a-435a-aef7-3886454a1871",
+"source": "justjoin",
+"title": "Senior Test Automation Engineer",
+"company": "Capco Poland",
+"url": "https://justjoin.it/job-offer/capco-poland-senior-test-automation-engineer-krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"QA",
+"Testing",
+"Playwright"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-11-30"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": [
+"⚠️ Capco Poland (консалтинг) — клиент: банк, программа трансформации карт/платежей (возможно тот же проект Cards, что у Inetum, строка 43): «Test Automation Engineer - Cards (Polish is Mandatory)» · Откликнулся · CV C# classic · строка 72",
+"⚠️ Capco Poland (консалтинг) — клиент не назван (облачные и распределённые системы, финансы) · другая роль Capco — строка 72 (C# classic): «Senior Test Automation Engineer (QA Engineer / SDET, Playwright)» · Планирую отклик · CV For Capco (C# classic) · строка 129"
+]
 }
 ]
 }
