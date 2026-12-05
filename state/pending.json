@@ -67,6 +67,31 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4489860314",
+"source": "linkedin",
+"title": "Software Development Engineer in Test (SDET), Kasten",
+"company": "Veeam Software",
+"url": "https://www.linkedin.com/jobs/view/4489860314",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-05"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
