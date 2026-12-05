@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-04",
-"last_batch": "2026-12-05 12",
+"last_batch": "2026-12-05 15",
 "items": [
 {
 "job": {
@@ -126,6 +126,31 @@
 "⚠️ Capco Poland (консалтинг) — клиент: банк, программа трансформации карт/платежей (возможно тот же проект Cards, что у Inetum, строка 43): «Test Automation Engineer - Cards (Polish is Mandatory)» · Откликнулся · CV C# classic · строка 72",
 "⚠️ Capco Poland (консалтинг) — клиент не назван (облачные и распределённые системы, финансы) · другая роль Capco — строка 72 (C# classic): «Senior Test Automation Engineer (QA Engineer / SDET, Playwright)» · Планирую отклик · CV For Capco (C# classic) · строка 129"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4489585398",
+"source": "linkedin",
+"title": "Senior QA Engineer - Sports",
+"company": "LeoVegas Group",
+"url": "https://www.linkedin.com/jobs/view/4489585398",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-05"
+},
+"priority": {
+"tier": "B",
+"score": 16,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/TS"
+},
+"shown": true,
+"notes": []
 }
 ]
 }
