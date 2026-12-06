@@ -1,5 +1,56 @@
 {
 "last_digest": "2026-12-05",
 "last_batch": "2026-12-06 12",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4495265781",
+"source": "linkedin",
+"title": "Software Engineer – Python & Infrastructure Automation",
+"company": "Radley James",
+"url": "https://www.linkedin.com/jobs/view/4495265781",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-06"
+},
+"priority": {
+"tier": "C",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497788433",
+"source": "linkedin",
+"title": "Growth Engineer (Ads Automation)",
+"company": "Otto AI",
+"url": "https://www.linkedin.com/jobs/view/4497788433",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-06"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+}
+]
 }
