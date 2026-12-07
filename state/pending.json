@@ -99,6 +99,46 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:a655e1f3-3a00-4e0f-82f7-650bcf6b76a0",
+"source": "justjoin",
+"title": "Tester Automatyzujący",
+"company": "Ness Solution",
+"url": "https://justjoin.it/job-offer/ness-solution-tester-automatyzujacy-warszawa-testing-540ed7fb",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "80–90 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Testowanie API",
+"Myślenie analityczne i rozwiązywanie problemów",
+"CI/CD",
+"Automatyzacja testów (QA)",
+"Jira",
+"*java",
+"Selenium",
+"Postman",
+"SoapUI",
+"SQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": 90.0,
+"office_days": null,
+"why": "remote · ~90 PLN/ч · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ Ness Solution — клиент из eCommerce: «Test Automation Engineer (Java, Selenium, Playwright, REST Assured)» · Откликнулся · CV Java classic (For Ness) · строка 17"
+]
 }
 ]
 }
