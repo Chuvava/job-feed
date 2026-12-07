@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-06",
-"last_batch": "2026-12-07 12",
+"last_batch": "2026-12-07 15",
 "items": [
 {
 "job": {
@@ -297,6 +297,135 @@
 "priority": {
 "tier": "B",
 "score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:627a5fbd-104d-46ee-b8da-cbf5c11ebb42",
+"source": "justjoin",
+"title": "QA Automation Engineer",
+"company": "Goldenore INNOVATIVE TALET COMPANY",
+"url": "https://justjoin.it/job-offer/goldenore-innovative-talet-company-qa-automation-engineer-wroclaw-testing",
+"location": "Wrocław",
+"workplace": "remote",
+"salary": "130–160 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Microsoft Playwright",
+"TS",
+"SQL",
+"cicd",
+"Postman",
+"Apidog"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 16,
+"rate": 160.0,
+"office_days": null,
+"why": "remote · ~160 PLN/ч · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:f203718d-5d57-457c-8def-43a5f550c0f9",
+"source": "justjoin",
+"title": "Senior Test Automation Engineer with Telco experience (f/m/x)",
+"company": "Sii",
+"url": "https://justjoin.it/job-offer/sii-senior-test-automation-engineer-with-telco-experience-f-m-x--krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"IP Networking",
+"Git",
+"Linux",
+"Laboratory Test",
+"4G LTE",
+"5G",
+"3GPP"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": [
+"⚠️ Sii — Erste / другие проекты: «» · Пауза · CV C# — шаблон Sii (22.10.26); ранее For Sii — 11.08.26 C# · строка 8"
+]
+},
+{
+"job": {
+"id": "nofluff:software-test-engineer-augmenta-Remote",
+"source": "nofluff",
+"title": "Software Test Engineer",
+"company": "Augmenta",
+"url": "https://nofluffjobs.com/pl/job/software-test-engineer-augmenta-remote",
+"location": "",
+"workplace": "remote",
+"salary": "28 000–34 000 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"C++",
+"Debugging",
+"Test automation",
+"Multithreading"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": 202.38095238095238,
+"office_days": null,
+"why": "remote · ~202 PLN/ч · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4496453976",
+"source": "linkedin",
+"title": "Automation Solutions Specialist",
+"company": "GamePoint",
+"url": "https://www.linkedin.com/jobs/view/4496453976",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 5,
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
