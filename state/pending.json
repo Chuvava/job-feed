@@ -1,5 +1,104 @@
 {
 "last_digest": "2026-12-06",
 "last_batch": "2026-12-07 9",
-"items": []
+"items": [
+{
+"job": {
+"id": "justjoin:3237e292-bca2-4c87-a908-151b68a23107",
+"source": "justjoin",
+"title": "Tester/ka w branży bankowej (praca hybrydowa)",
+"company": "Soflab Technology Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/soflab-technology-sp-z-o-o--tester-ka-w-branzy-bankowej-praca-hybrydowa--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Jira",
+"Confluence",
+"Testing"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:1f902da3-ae50-44b7-8991-65c4193c2c82",
+"source": "justjoin",
+"title": "Tester Wydajnościowy (Performance Tester)",
+"company": "Upvanta sp. z o.o.",
+"url": "https://justjoin.it/job-offer/upvanta-sp-z-o-o--tester-wydajnosciowy-performance-tester--warszawa-testing",
+"location": "Warszawa, Wrocław, Poznań, Kraków, Gdańsk",
+"workplace": "remote",
+"salary": "600–700 PLN/day b2b",
+"seniority": "mid",
+"skills": [
+"Gatling",
+"LoadRunner",
+"Dynatrace",
+"JMeter",
+"K6"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "C",
+"score": 1,
+"rate": 87.5,
+"office_days": null,
+"why": "remote · ~88 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Upvanta — клиент не назван: «Senior QA Automation Engineer (Java | Web | Mobile | API)» · Закрыто · CV Java classic · строка 37"
+]
+},
+{
+"job": {
+"id": "nofluff:senior-qa-engineer-sports-leovegas-mobile-gaming-group-Warsaw",
+"source": "nofluff",
+"title": "Senior QA Engineer - Sports",
+"company": "LeoVegas Mobile Gaming Group",
+"url": "https://nofluffjobs.com/pl/job/senior-qa-engineer-sports-leovegas-mobile-gaming-group-warsaw",
+"location": "Warsaw",
+"workplace": "hybrid",
+"salary": "20 500–26 000 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Java",
+"API testing",
+"Testing",
+"Test management"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": 154.76190476190476,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~155 PLN/ч · Java"
+},
+"shown": false,
+"notes": []
+}
+]
 }
