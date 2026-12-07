@@ -176,6 +176,133 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:25e68d08-f56e-4f30-a15e-ab2292be85de",
+"source": "justjoin",
+"title": "Lead QA Automation Engineer (JavaScript/TypeScript & AI)",
+"company": "BRAVER IT / ITeamly",
+"url": "https://justjoin.it/job-offer/braver-it-iteamly-lead-qa-automation-engineer-javascript-typescript-ai--krakow-testing",
+"location": "Kraków, Warszawa, Gdańsk, Katowice, Zielona Góra",
+"workplace": "remote",
+"salary": "24 000–35 000 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"JavaScript",
+"TypeScript",
+"Playwright",
+"Cypress",
+"Test Automation",
+"e2e testing"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "C",
+"score": 13,
+"rate": 208.33333333333334,
+"office_days": null,
+"why": "remote · ~208 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:26349483-69b7-402c-9ca8-0d6943993441",
+"source": "justjoin",
+"title": "Senior QA Automation Engineer (JavaScript/TypeScript & AI)",
+"company": "BRAVER IT / ITeamly",
+"url": "https://justjoin.it/job-offer/braver-it-iteamly-senior-qa-automation-engineer-javascript-typescript-ai--krakow-testing",
+"location": "Kraków, Gdańsk, Warszawa, Poznań, Zielona Góra",
+"workplace": "remote",
+"salary": "24 000–33 000 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"JavaScript",
+"TypeScript",
+"Playwright",
+"Cypress",
+"Test Automation",
+"e2e testing"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "C",
+"score": 14,
+"rate": 196.42857142857142,
+"office_days": null,
+"why": "remote · ~196 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:eis-tester-moondigo-Warszawa",
+"source": "nofluff",
+"title": "EIS Tester",
+"company": "Moondigo Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/eis-tester-moondigo-warszawa",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "15 120–23 016 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"Selenium",
+"API",
+"Postman",
+"SoapUI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "C",
+"score": 10,
+"rate": 137.0,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ~137 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Moondigo Sp. z o.o. (агентство) — клиенты из банков/страхования: «Test Automation Engineer» · Откликнулся · CV Java classic · строка 20"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496462384",
+"source": "linkedin",
+"title": "Senior QA Engineer – Power Systems Modelling & Simulation (f/m)",
+"company": "Woodward, Inc.",
+"url": "https://www.linkedin.com/jobs/view/4496462384",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-07"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
