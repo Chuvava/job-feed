@@ -150,6 +150,44 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:404c9954-81b9-4092-85a7-f5d0e7f3719e",
+"source": "justjoin",
+"title": "Test Automation Engineer",
+"company": "Silky Coders",
+"url": "https://justjoin.it/job-offer/silky-coders-test-automation-engineer-gdansk-testing",
+"location": "Gdańsk, Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"QA Automation",
+"Postman",
+"Swagger",
+"REST Assured",
+"Java",
+"Kotlin",
+"Android",
+"iOS",
+"Selenium",
+"Playwright"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "C",
+"score": 16,
+"rate": null,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ставка не указана · Java · только UoP"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
