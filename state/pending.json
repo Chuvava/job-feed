@@ -1,5 +1,70 @@
 {
 "last_digest": "2026-12-07",
-"last_batch": "2026-12-07 21",
-"items": []
+"last_batch": "2026-12-08 9",
+"items": [
+{
+"job": {
+"id": "nofluff:lead-qa-automation-engineer-javascript-typescript-ai-braver-it-Remote",
+"source": "nofluff",
+"title": "Lead QA Automation Engineer (JavaScript/TypeScript & AI)",
+"company": "Braver IT S.A.",
+"url": "https://nofluffjobs.com/pl/job/lead-qa-automation-engineer-javascript-typescript-ai-braver-it-remote",
+"location": "",
+"workplace": "remote",
+"salary": "20 000–35 000 PLN/mo b2b",
+"seniority": "Lead",
+"skills": [
+"Test automation",
+"JavaScript",
+"TypeScript",
+"Web applications"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "C",
+"score": 11,
+"rate": 208.33333333333334,
+"office_days": null,
+"why": "remote · ~208 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:senior-qa-automation-engineer-javascript-typescript-ai-braver-it-Remote",
+"source": "nofluff",
+"title": "Senior QA Automation Engineer (JavaScript/TypeScript & AI)",
+"company": "Braver IT S.A.",
+"url": "https://nofluffjobs.com/pl/job/senior-qa-automation-engineer-javascript-typescript-ai-braver-it-remote",
+"location": "",
+"workplace": "remote",
+"salary": "20 000–30 000 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Test automation",
+"JavaScript",
+"TypeScript",
+"Web applications"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "C",
+"score": 13,
+"rate": 178.57142857142858,
+"office_days": null,
+"why": "remote · ~179 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": []
+}
+]
 }
