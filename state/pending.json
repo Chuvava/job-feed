@@ -188,6 +188,95 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:a4ef7179-745a-47ee-9e9a-73dd3004e407",
+"source": "justjoin",
+"title": "Embedded Test Automation Engineer",
+"company": "Goldenore INNOVATIVE TALET COMPANY",
+"url": "https://justjoin.it/job-offer/goldenore-innovative-talet-company-embedded-test-automation-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "140–170 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Python",
+"pytest",
+"Hardware-in-the-Loop (HIL)",
+"BLE",
+"UWB",
+"Gitlab CI",
+"Komunikacja szeregowa",
+"Asynchroniczne I/O",
+"rozwijanie środowisk Software-in-the-Loop (SIL)",
+"integracja testów z GitLab CI",
+"analiza i odtwarzanie złożonych błędów"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": 170.0,
+"office_days": null,
+"why": "remote · ~170 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497432463",
+"source": "linkedin",
+"title": "Lead Software Engineer in Test",
+"company": "Mastercard",
+"url": "https://www.linkedin.com/jobs/view/4497432463",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4498676736",
+"source": "linkedin",
+"title": "Quality Assurance Engineer",
+"company": "Insight International (UK) Ltd",
+"url": "https://www.linkedin.com/jobs/view/4498676736",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
