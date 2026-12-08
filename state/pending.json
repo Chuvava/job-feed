@@ -277,6 +277,190 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:7ec8209f-d0e3-4456-8dd1-9c6a7bc1ea27",
+"source": "justjoin",
+"title": "QA Engineer (m/f/d)",
+"company": "Limango",
+"url": "https://justjoin.it/job-offer/limango-qa-engineer-m-f-d--wroclaw-testing",
+"location": "Wrocław, Poznań, Rzeszów, Kraków, Katowice",
+"workplace": "remote",
+"salary": "600–800 PLN/day b2b",
+"seniority": "mid",
+"skills": [
+"Automatyzacja testów (QA)",
+"SQL",
+"software testing",
+"Testowanie API",
+"Myślenie analityczne i rozwiązywanie problemów",
+"Zarządzanie interesariuszami"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": 100.0,
+"office_days": null,
+"why": "remote · ~100 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:4eee74e9-a120-4a4c-95b5-c93430e89024",
+"source": "justjoin",
+"title": "Test Automation Engineer ( Space Industry)",
+"company": "N7 Space Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/n7-space-sp-z-o-o--test-automation-engineer-space-industry--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "16 000–21 000 PLN/mo permanent",
+"seniority": "senior",
+"skills": [
+"Test Automation",
+"Test Procedures",
+"Embedded Systems"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": 112.5,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ~112 PLN/ч · язык ? · только UoP"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:senior-automation-tester-java-selenium-upvanta-Remote",
+"source": "nofluff",
+"title": "Senior Automation Tester (Java / Selenium)",
+"company": "Upvanta",
+"url": "https://nofluffjobs.com/pl/job/senior-automation-tester-java-selenium-upvanta-remote",
+"location": "Poznań",
+"workplace": "remote",
+"salary": "17 850–19 950 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Java",
+"Selenium",
+"Selenide",
+"BDD"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "A",
+"score": 17,
+"rate": 118.75,
+"office_days": null,
+"why": "remote · ~119 PLN/ч · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ Upvanta — клиент не назван: «Senior QA Automation Engineer (Java | Web | Mobile | API)» · Закрыто · CV Java classic · строка 37"
+]
+},
+{
+"job": {
+"id": "nofluff:qa-engineer-ai-with-gcp-virtusa-Remote",
+"source": "nofluff",
+"title": "QA Engineer - AI with GCP",
+"company": "Virtusa",
+"url": "https://nofluffjobs.com/pl/job/qa-engineer-ai-with-gcp-virtusa-remote",
+"location": "Warsaw",
+"workplace": "remote",
+"salary": "25 200–30 240 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"GCP",
+"QA Engineer",
+"API testing",
+"E2E"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 180.0,
+"office_days": null,
+"why": "remote · ~180 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499871117",
+"source": "linkedin",
+"title": "AI QA Engineer",
+"company": "Software Mind",
+"url": "https://www.linkedin.com/jobs/view/4499871117",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499866661",
+"source": "linkedin",
+"title": "Services Engineer - Automation (Python/ Shell) and Telecom (3GPP/ 4G LTE/ 5G Core/ IMS)",
+"company": "Luxoft",
+"url": "https://www.linkedin.com/jobs/view/4499866661",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "C",
+"score": 2,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Luxoft — клиент: инвестбанк (Investment Bank IT, Agency Trading — Market Engineering; банк не назван): «Senior QA Automation Engineer (Java)» · Откликнулся · CV Java classic · строка 89",
+"⚠️ Luxoft (DXC) — клиент: международный хедж-фонд top-tier (торговая платформа с нуля) · другая роль Luxoft — строка 89 (Java classic, 04.11): «Senior Software Developer in Test (Java/Linux)» · Техническое · CV Java classic · строка 131"
+]
 }
 ]
 }
