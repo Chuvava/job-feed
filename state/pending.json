@@ -543,6 +543,105 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:340fe346-2003-4463-a42c-6b7dc426b42e",
+"source": "justjoin",
+"title": "QA Engineer",
+"company": "P&P Solutions",
+"url": "https://justjoin.it/job-offer/p-p-solutions-qa-engineer-warszawa-testing-e44c9cbb",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "100–130 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"SQL",
+"Testowanie API",
+"Testy regresji",
+"Testy funkcjonalne",
+"RESTful API",
+"SOAP",
+"Testy integracyjne",
+"Testy E2E",
+"ERP",
+"Test Cases"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 130.0,
+"office_days": null,
+"why": "remote · ~130 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ P&P Solutions: «Tester automatyczny» · Откликнулся · строка 59"
+]
+},
+{
+"job": {
+"id": "nofluff:mobile-automation-tester-c-appium-1-2-fte-square-one-resources-Remote",
+"source": "nofluff",
+"title": "Mobile Automation Tester (C#, Appium) [1/2 FTE]",
+"company": "Square One Resources",
+"url": "https://nofluffjobs.com/pl/job/mobile-automation-tester-c-appium-1-2-fte-square-one-resources-remote",
+"location": "Cracow, Gdańsk, Gdynia, Poznan, Warsaw",
+"workplace": "remote",
+"salary": "13 440–16 800 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"C#",
+"Appium",
+"Gherkin",
+"Android"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 13,
+"rate": 100.0,
+"office_days": null,
+"why": "remote · ~100 PLN/ч · C#"
+},
+"shown": false,
+"notes": [
+"⚠️ Square One Resources — клиент: Canal+ (подтверждено через Team Connect): «Test Automation Engineer (Java, TypeScript, Selenium & Playwright)» · Откликнулся · CV Java classic · строка 35"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4499898618",
+"source": "linkedin",
+"title": "Android Automotive Test Engineer",
+"company": "Spline",
+"url": "https://www.linkedin.com/jobs/view/4499898618",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
