@@ -65,6 +65,91 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:413ca1de-b4d0-4b81-b75d-7d175044a879",
+"source": "justjoin",
+"title": "Test Automation Lead (Java / Selenium)",
+"company": "Upvanta sp. z o.o.",
+"url": "https://justjoin.it/job-offer/upvanta-sp-z-o-o--test-automation-lead-java-selenium--warszawa-testing",
+"location": "Warszawa, Wrocław, Poznań, Kraków, Gdańsk",
+"workplace": "remote",
+"salary": "850–950 PLN/day b2b",
+"seniority": "senior",
+"skills": [
+"Cucumber",
+"Jenkins",
+"Selenium",
+"Jira",
+"Java"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "A",
+"score": 17,
+"rate": 118.75,
+"office_days": null,
+"why": "remote · ~119 PLN/ч · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ Upvanta — клиент не назван: «Senior QA Automation Engineer (Java | Web | Mobile | API)» · Закрыто · CV Java classic · строка 37"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496898602",
+"source": "linkedin",
+"title": "Quality Assurance Engineer",
+"company": "R Systems",
+"url": "https://www.linkedin.com/jobs/view/4496898602",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499820767",
+"source": "linkedin",
+"title": "Senior Manager, CX Process Management & Automation",
+"company": "Allegro",
+"url": "https://www.linkedin.com/jobs/view/4499820767",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-08"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
