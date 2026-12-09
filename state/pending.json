@@ -981,6 +981,42 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:dc65f7db-593b-4dbe-9e83-bd6c97f94b51",
+"source": "justjoin",
+"title": "Senior QA Automation Engineer",
+"company": "R-Systems",
+"url": "https://justjoin.it/job-offer/r-systems-senior-qa-automation-engineer-warszawa-testing",
+"location": "Warszawa, Białystok",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"TypeScript",
+"Node.js",
+"aws lambda",
+"API Gateway",
+"IAM",
+"Playwright",
+"REST APIs",
+"OpenAPI"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · JS/TS · только UoP"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
