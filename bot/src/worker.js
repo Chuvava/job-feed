@@ -1,11 +1,15 @@
 /**
  * Telegram webhook for @chuvava_job_bot.
- *  - Buttons under feed cards: ⭐ В трекер / ✅ Подался / 🗑, then CV choice after "Подался".
+ *  - Buttons under feed cards: 👍 Подаюсь / 🎯 / ✅ Подался / 🗑, then CV choice after "Подался".
+ *    👍 = tracker row «Подать отклик» + apply package (package.js); 19:00 Warsaw reminder of what is still not applied.
  *  - A message with a vacancy link (e.g. shared from the LinkedIn app) → saved to the tracker + card.
  * Tracker writes go to the Apps Script web app (sheet-webapp.gs).
  *
- * Secrets: TELEGRAM_TOKEN, CHAT_ID, WEBHOOK_SECRET, SHEET_URL, SHEET_SECRET
+ * Secrets: TELEGRAM_TOKEN, CHAT_ID, WEBHOOK_SECRET, SHEET_URL, SHEET_SECRET, GITHUB_TOKEN, PROFILE
  */
+import { buildPackage, packageHtml } from "./package.js";
+
+const REMINDER_HOUR = 19;   // Warsaw: list of 👍 offers not applied yet
 
 const CV_LABELS = ["C# classic", "Java classic"];
 const SOURCE_BY_ICON = { "🟣": "justjoin", "🟢": "nofluff", "🔵": "linkedin" };
@@ -29,6 +33,8 @@ export default {
   // Hourly cron (wrangler.toml) starts the feed workflow. A failed dispatch (expired token) is reported
   // in the chat at 9 and 15 Warsaw time instead of failing silently.
   async scheduled(event, env, ctx) {
+    const hour = Number(new Date().toLocaleString("en-GB", { timeZone: "Europe/Warsaw", hour: "2-digit", hour12: false }));
+    if (hour === REMINDER_HOUR) ctx.waitUntil(remindQueue(env).catch((e) => console.error("reminder failed", e.stack || e)));
     const r = await fetch("https://api.github.com/repos/Chuvava/job-feed/actions/workflows/feed.yml/dispatches", {
       method: "POST",
       headers: {
@@ -39,7 +45,6 @@ export default {
       body: JSON.stringify({ ref: "main" }),
     });
     if (r.ok) return;
-    const hour = Number(new Date().toLocaleString("en-GB", { timeZone: "Europe/Warsaw", hour: "2-digit", hour12: false }));
     console.error("dispatch failed", r.status, await r.text());
     if (hour === 9 || hour === 15) {
       await send(env, `⚠️ Лента не запускается: GitHub ответил ${r.status}. ` +
@@ -74,7 +79,10 @@ async function onButton(cb, env) {
     });
   }
 
+  if (data.startsWith("ap:")) return onApplyRow(cb, env, Number(data.slice(3)));
+
   const job = parseCard(msg);
+  if (data === "go" && job.url) return onGo(cb, env, job);
   if (!job.url) {
     return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Не нашёл ссылку в карточке", show_alert: true });
   }
@@ -114,6 +122,71 @@ async function onButton(cb, env) {
   return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: toast });
 }
 
+// 👍 Подаюсь: tracker row with next step «Подать отклик» + the package as a reply to the card
+async function onGo(cb, env, job) {
+  const msg = cb.message;
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Собираю пакет…" });
+  const pkg = await buildPackage(job, env);
+  const res = await sheet(env, { action: "plan", job, cv: pkg.cv || "" });
+  if (res.error) return send(env, `Не смог записать в таблицу: ${escapeHtml(res.error)}`);
+  if (res.stage) return send(env, `Строка ${res.row} уже на этапе «${escapeHtml(res.stage)}» — не трогаю.`);
+  await tg(env, "editMessageReplyMarkup", {
+    chat_id: msg.chat.id,
+    message_id: msg.message_id,
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: `👍 В очереди · строка ${res.row}`, callback_data: "noop" }],
+        [{ text: "🎯 Цель", callback_data: "target" }, { text: "✅ Подался", callback_data: "applied" }, { text: "🗑", callback_data: "hide" }],
+      ],
+    },
+  });
+  if (pkg.error) return send(env, `⚠️ Пакет не собрал: ${escapeHtml(pkg.error)}. Строка ${res.row} в трекере есть.`);
+  return tg(env, "sendMessage", {
+    chat_id: env.CHAT_ID,
+    text: packageHtml(job, pkg, res.row),
+    parse_mode: "HTML",
+    link_preview_options: { is_disabled: true },
+    reply_parameters: { message_id: msg.message_id, allow_sending_without_reply: true },
+    reply_markup: { inline_keyboard: [[{ text: `✅ Подался · ${pkg.cv}`, callback_data: `ap:${res.row}` }]] },
+  });
+}
+
+// ✅ under a package or the evening list: the row is known, the CV comes from the 👍 note in the sheet
+async function onApplyRow(cb, env, row) {
+  const msg = cb.message;
+  const res = await sheet(env, { action: "appliedRow", row });
+  if (res.error) {
+    return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `Ошибка таблицы: ${res.error}`, show_alert: true });
+  }
+  const done = { text: `✅ Отклик · строка ${row}${res.cv ? " · " + res.cv : ""}`, callback_data: "noop" };
+  const rows = (msg.reply_markup?.inline_keyboard || [])
+    .map((r) => r.filter((b) => b.callback_data !== `ap:${row}`))
+    .filter((r) => r.length);
+  const markup = { inline_keyboard: rows.length && rows.some((r) => r.some((b) => b.callback_data !== "noop")) ? rows : [[done]] };
+  await tg(env, "editMessageReplyMarkup", { chat_id: msg.chat.id, message_id: msg.message_id, reply_markup: markup });
+  return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: done.text });
+}
+
+async function remindQueue(env) {
+  const res = await sheet(env, { action: "queue" });
+  if (res.error) return console.error("queue failed", res.error);
+  if (!res.rows?.length) return;
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Warsaw" });
+  const age = (d) => (d ? Math.round((Date.parse(today) - Date.parse(d)) / 864e5) : 0);
+  const items = res.rows.sort((a, b) => (a.since || "").localeCompare(b.since || "")).slice(0, 20);
+  const lines = items.map((r, i) => {
+    const days = age(r.since);
+    const link = r.url ? `<a href="${escapeHtml(r.url)}">${escapeHtml(r.role || "вакансия")}</a>` : escapeHtml(r.role);
+    return `${i + 1}. ${link} — ${escapeHtml(r.company)}${days > 0 ? ` · ${days} дн.` : ""} (стр. ${r.row})`;
+  });
+  const buttons = [];
+  for (let i = 0; i < items.length; i += 4) {
+    buttons.push(items.slice(i, i + 4).map((r, j) => ({ text: `✅ ${i + j + 1}`, callback_data: `ap:${r.row}` })));
+  }
+  return send(env, [`⏰ <b>Решил подаваться, но ещё не подал: ${res.rows.length}</b>`, ...lines,
+    "", "Подал — жми номер. Передумал — поменяй этап в трекере."].join("\n"), { inline_keyboard: buttons });
+}
+
 // 🎯 step 1: people to ask for a referral, 1st/2nd connections first. Searches only, nothing is sent.
 function referralLinks(company) {
   const name = company
@@ -138,7 +211,8 @@ function savedButtons(row) {
     inline_keyboard: [
       [{ text: `⭐ В трекере · строка ${row}`, callback_data: "noop" }],
       [
-        { text: "🎯 Цель", callback_data: "target" },
+        { text: "👍 Подаюсь", callback_data: "go" },
+        { text: "🎯", callback_data: "target" },
         { text: "✅ Подался", callback_data: "applied" },
         { text: "🗑", callback_data: "hide" },
       ],

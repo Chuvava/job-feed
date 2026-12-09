@@ -4,7 +4,9 @@
  * (Execute as: Me, Who has access: Anyone). Set Script property SECRET (Project Settings → Script properties)
  * to the same value as the Worker's SHEET_SECRET.
  *
- * POST JSON: {secret, action: "save"|"applied"|"cv"|"target", job: {url, title, company, where, salary, skills, source, noB2b}, cv}
+ * POST JSON: {secret, action: "save"|"applied"|"cv"|"target"|"plan", job: {url, title, company, where, salary, skills, source, noB2b}, cv}
+ * "plan" (👍 Подаюсь): row with next step «Подать отклик», cv = recommended CV kept in the note.
+ * "queue" returns {rows: [{row, company, role, url, since}]} planned but not applied; "appliedRow" {row} marks one applied.
  * Returns JSON: {row, existed} or {error}.
  * action "list" (used by the feed to mark offers already in the tracker) returns {rows: [{row, url, company, role, stage, cv}],
  *   hidden: [{url, company, role}]}; action "hide" appends the job to the "🗑 Скрыто" tab.
@@ -41,6 +43,9 @@ function doPost(e) {
       if (req.action === 'cv') return json(setCv(sheet, req.job, req.cv));
       if (req.action === 'target') return json(target(sheet, req.job));
       if (req.action === 'list') return json(list(sheet));
+      if (req.action === 'plan') return json(plan(sheet, req.job, req.cv));
+      if (req.action === 'queue') return json(queue(sheet));
+      if (req.action === 'appliedRow') return json(markApplied(sheet, Number(req.row)));
       if (req.action === 'hide') return json(hide(req.job));
       return json({error: 'unknown action ' + req.action});
     } finally {
@@ -123,10 +128,44 @@ function save(sheet, job) {
   return {row: createRow(sheet, job, 'Планирую отклик'), existed: false};
 }
 
+const PLAN_STEP = 'Подать отклик';
+
+function plan(sheet, job, cv) {
+  let row = findRow(sheet, job.url);
+  const existed = !!row;
+  if (!row) row = createRow(sheet, job, 'Планирую отклик');
+  if (sheet.getRange(row, COL.stage).getValue() !== 'Планирую отклик') return {row: row, existed: true, stage: sheet.getRange(row, COL.stage).getValue()};
+  sheet.getRange(row, COL.next).setValue(PLAN_STEP);
+  setDate(sheet, row, COL.nextDate, today());
+  prependNote(sheet, row, logLine('👍 решил подаваться (бот).' + (cv ? ' 📦 CV: ' + cv + ';' : '')));
+  return {row: row, existed: existed};
+}
+
+function queue(sheet) {
+  const n = LAST_ROW - FIRST_DATA_ROW + 1;
+  const values = sheet.getRange(FIRST_DATA_ROW, COL.company, n, COL.url).getValues();   // A..H
+  const rows = [];
+  values.forEach((v, i) => {
+    if (v[COL.stage - 1] === 'Планирую отклик' && v[COL.next - 1] === PLAN_STEP) {
+      const since = v[COL.nextDate - 1];
+      rows.push({row: FIRST_DATA_ROW + i, company: String(v[0]), role: String(v[1]), url: String(v[COL.url - 1]),
+                 since: since instanceof Date ? Utilities.formatDate(since, TZ, 'yyyy-MM-dd') : ''});
+    }
+  });
+  return {rows: rows};
+}
+
 function applied(sheet, job) {
   let row = findRow(sheet, job.url);
   const existed = !!row;
   if (!row) row = createRow(sheet, job, 'Откликнулся');
+  return Object.assign(markApplied(sheet, row), {existed: existed});
+}
+
+function markApplied(sheet, row) {
+  if (!row || row < FIRST_DATA_ROW || row > LAST_ROW || !String(sheet.getRange(row, COL.company).getValue()).trim()) {
+    return {error: 'row not found'};
+  }
   sheet.getRange(row, COL.stage).setValue('Откликнулся');
   if (sheet.getRange(row, COL.priority).getValue() === '🎯') {
     // targets keep pushing: note to the recruiter now, status check in a week
@@ -137,8 +176,13 @@ function applied(sheet, job) {
     sheet.getRange(row, COL.nextDate).clearContent();   // a form application has nobody to remind
   }
   setDate(sheet, row, COL.applied, today());
+  // the CV picked by 👍 goes to L unless one is already there
+  const cvCell = sheet.getRange(row, COL.cv);
+  const planned = String(sheet.getRange(row, COL.notes).getValue() || '').match(/📦 CV: ([^;
+]+)/);
+  if (planned && !String(cvCell.getValue() || '').trim()) cvCell.setValue(planned[1].trim());
   prependNote(sheet, row, logLine('подался (кнопка в боте).'));
-  return {row: row, existed: existed};
+  return {row: row, existed: true, cv: String(cvCell.getValue() || '')};
 }
 
 function target(sheet, job) {
