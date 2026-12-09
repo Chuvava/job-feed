@@ -713,6 +713,72 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:91a0701e-b335-42cb-8778-5ecabac92479",
+"source": "justjoin",
+"title": "Tester Automatyzujący Senior I Bankowość Hipoteczna (k/m)",
+"company": "Finture Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/finture-sp-z-o-o--tester-automatyzujacy-senior-i-bankowosc-hipoteczna-k-m--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Playwright",
+"Java",
+"REST API",
+"SOAP",
+"REST Assured",
+"Postman"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ставка не указана · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ Finture (Exorigo-Upos / Jonitaco) — клиент из банковской сферы: «Tester Automatyzujący Senior (k/m)» · Откликнулся · CV C# classic · строка 63",
+"⚠️ Finture (Exorigo-Upos) — клиент: крупный польский банк: «Tester Automatyzujący Senior (k/m) — транзакционный сервис для институциональных клиентов» · Откликнулся · CV C# classic · строка 138"
+]
+},
+{
+"job": {
+"id": "justjoin:a930ab96-2d5b-431e-973a-cc0ed9ddf0a9",
+"source": "justjoin",
+"title": "Tester oprogramowania (k/m)",
+"company": "MODIVO PLATFORM",
+"url": "https://justjoin.it/job-offer/modivo-platform-tester-oprogramowania-k-m--wroclaw-testing",
+"location": "Wrocław, Polkowice, Warszawa, Gdańsk, Zielona Góra",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Myślenie analityczne i rozwiązywanie problemów"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
