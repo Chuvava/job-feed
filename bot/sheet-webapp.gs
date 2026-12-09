@@ -178,8 +178,7 @@ function markApplied(sheet, row) {
   setDate(sheet, row, COL.applied, today());
   // the CV picked by 👍 goes to L unless one is already there
   const cvCell = sheet.getRange(row, COL.cv);
-  const planned = String(sheet.getRange(row, COL.notes).getValue() || '').match(/📦 CV: ([^;
-]+)/);
+  const planned = String(sheet.getRange(row, COL.notes).getValue() || '').match(/📦 CV: ([^;\n]+)/);
   if (planned && !String(cvCell.getValue() || '').trim()) cvCell.setValue(planned[1].trim());
   prependNote(sheet, row, logLine('подался (кнопка в боте).'));
   return {row: row, existed: true, cv: String(cvCell.getValue() || '')};
