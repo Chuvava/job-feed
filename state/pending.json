@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-08",
-"last_batch": "2026-12-09 15",
+"last_batch": "2026-12-09 18",
 "items": [
 {
 "job": {
@@ -745,7 +745,7 @@
 "office_days": 8.6,
 "why": "офис ~9 дн/мес · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Finture (Exorigo-Upos / Jonitaco) — клиент из банковской сферы: «Tester Automatyzujący Senior (k/m)» · Откликнулся · CV C# classic · строка 63",
 "⚠️ Finture (Exorigo-Upos) — клиент: крупный польский банк: «Tester Automatyzujący Senior (k/m) — транзакционный сервис для институциональных клиентов» · Откликнулся · CV C# classic · строка 138"
@@ -815,8 +815,70 @@
 "office_days": null,
 "why": "remote · ~120 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:quality-engineer-with-german-darize-Remote",
+"source": "nofluff",
+"title": "Quality Engineer with German",
+"company": "Darize Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/quality-engineer-with-german-darize-remote",
+"location": "",
+"workplace": "remote",
+"salary": "19 760–23 665 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Testing",
+"QA",
+"Test automation",
+"Test case"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 140.86309523809524,
+"office_days": null,
+"why": "remote · ~141 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Darize (бывш. 7N, агентство) — клиент: один из крупнейших банков PL (API-интеграции с бизнес-движками): «Senior Automation Tester» · Откликнулся · CV Java classic · строка 78"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500415773",
+"source": "linkedin",
+"title": "Tester Automatyzujący Senior - Bankowość hipoteczna (K/M)",
+"company": "Finture",
+"url": "https://www.linkedin.com/jobs/view/4500415773",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 20,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ Finture (Exorigo-Upos / Jonitaco) — клиент из банковской сферы: «Tester Automatyzujący Senior (k/m)» · Откликнулся · CV C# classic · строка 63",
+"⚠️ Finture (Exorigo-Upos) — клиент: крупный польский банк: «Tester Automatyzujący Senior (k/m) — транзакционный сервис для институциональных клиентов» · Откликнулся · CV C# classic · строка 138"
+]
 }
 ]
 }
