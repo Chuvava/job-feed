@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-08",
-"last_batch": "2026-12-09 9",
+"last_batch": "2026-12-09 12",
 "items": [
 {
 "job": {
@@ -69,7 +69,7 @@
 "office_days": null,
 "why": "remote · ~135 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -126,7 +126,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/C#/Python/JS"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -151,9 +151,71 @@
 "office_days": null,
 "why": "remote · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Akamai Technologies (продуктовая, США) — Akamai Cloud / Compute (бывш. Linode), управление IP-адресами в облаке: «Senior Software Development Engineer in Test - Remote Poland» · Откликнулся · CV C# classic · строка 103"
+]
+},
+{
+"job": {
+"id": "justjoin:1e889143-88d6-40b7-8d81-0fda7bea54ed",
+"source": "justjoin",
+"title": "QA Engineer",
+"company": "QualityMinds",
+"url": "https://justjoin.it/job-offer/qualityminds-qa-engineer-warszawa-testing-01cea18a",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "10 920–13 650 PLN/mo b2b; 8 000–10 000 PLN/mo permanent",
+"seniority": "mid",
+"skills": [
+"C",
+"C++",
+"Python",
+"Automotive"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": -2,
+"rate": 81.25,
+"office_days": null,
+"why": "remote · ~81 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4500250806",
+"source": "linkedin",
+"title": "(Mid) Test Automation Engineer",
+"company": "Billennium",
+"url": "https://www.linkedin.com/jobs/view/4500250806",
+"location": "Warsaw Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Billennium — клиент: глобальная технологическая компания: «Senior Test Automation Engineer (.NET / C#)» · Откликнулся · CV C# classic · строка 36",
+"⚠️ Billennium — клиент: один из лидеров банковского сектора (интеграционная платформа банка) · другая роль Billennium — строка 36: «Senior Test Automation Engineer (Java, API, Gatling)» · Откликнулся · CV Java (копия For Billennium) · строка 105",
+"⚠️ Billennium — публичный сектор, здравоохранение · другие роли Billennium — строки 36 (C# classic), 105 (For Billennium): «Tester automatyzujący (Ochrona Zdrowia), mid» · Откликнулся · CV Java (копия For Billennium) · строка 123"
 ]
 }
 ]
