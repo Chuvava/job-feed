@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-08",
-"last_batch": "2026-12-09 12",
+"last_batch": "2026-12-09 15",
 "items": [
 {
 "job": {
@@ -415,7 +415,7 @@
 "office_days": null,
 "why": "hybrid · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -447,7 +447,7 @@
 "office_days": 8.6,
 "why": "офис ~9 дн/мес · ~125 PLN/ч · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ITFS (агентство) — клиент не назван: «Senior QA Automation Engineer» · Откликнулся · CV Java classic · строка 74",
 "⚠️ ITFS (агентство) — клиент: банк, транзакционный сервис для институциональных клиентов · ⚠️ похоже, тот же проект, что у Nexio (строка 108) · другая роль ITFS — строка 75: «Tester Automatyzujący (P3776)» · Откликнулся · CV Java classic · строка 109"
@@ -481,6 +481,235 @@
 "rate": 190.47619047619048,
 "office_days": null,
 "why": "remote · ~190 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:665ea772-3383-4744-b4b5-75564fdc6998",
+"source": "justjoin",
+"title": "Test Engineer (Python, PyTest)",
+"company": "ALTEN Polska",
+"url": "https://justjoin.it/job-offer/alten-polska-test-engineer-python-pytest--krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Python",
+"pytest",
+"Unix",
+"Linux",
+"UDS",
+"CAN",
+"Ethernet",
+"Android",
+"C++"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": -1,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
+"⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
+"⚠️ ALTEN Polska — клиент не назван (внедрение автоматизации на ещё неавтоматизированные приложения): «Senior Test Automation Engineer — ref. 24603» · Откликнулся · CV Java — For ALTEN · строка 92"
+]
+},
+{
+"job": {
+"id": "justjoin:bd3ea241-79bf-43e3-bb8b-709c7a4d864a",
+"source": "justjoin",
+"title": "Lead Data Test Automation Engineer",
+"company": "BCF Software Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/bcf-software-sp-z-o-o--lead-data-test-automation-engineer-wroclaw-testing",
+"location": "Wrocław, Poznań, Kraków",
+"workplace": "hybrid",
+"salary": "100–115 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Azure Databricks",
+"Azure Data Factory",
+"SQL",
+"Python",
+"Walidacja Danych",
+"ETL testing",
+"Git",
+"Xray",
+"Frameworki automatyzacji testów"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": 115.0,
+"office_days": null,
+"why": "hybrid · ~115 PLN/ч · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ BCF Software: «Tester automatyczny (координация команды тестировщиков, SOAP/REST, SQL)» · Закрыто · CV Java classic · строка 147"
+]
+},
+{
+"job": {
+"id": "justjoin:e46dbd29-6db1-443c-8a6b-f95a93a604c2",
+"source": "justjoin",
+"title": "QA Automation (part-time)",
+"company": "act digital",
+"url": "https://justjoin.it/job-offer/act-digital-qa-automation-part-time--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "75–95 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"C#",
+"SpecFlow/Gherkin",
+"Pliki .feature",
+"Appium",
+"browserstack",
+"Automatyzacja testów mobilnych",
+"Android",
+"iOS"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": 95.0,
+"office_days": null,
+"why": "remote · ~95 PLN/ч · C#"
+},
+"shown": false,
+"notes": [
+"⚠️ act digital — клиент: модернизация системы управления товарами (Gupta/Centura → React/TS/Java, GCP): «Senior QA Automation Engineer – AI & Test Automation» · Откликнулся · CV Java classic · строка 84"
+]
+},
+{
+"job": {
+"id": "nofluff:data-tester-data-quality-engineer-link-group-Remote",
+"source": "nofluff",
+"title": "Data Tester/Data Quality Engineer",
+"company": "Link Group",
+"url": "https://nofluffjobs.com/pl/job/data-tester-data-quality-engineer-link-group-remote",
+"location": "",
+"workplace": "remote",
+"salary": "10 080–13 440 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"ETL",
+"Testing",
+"SQL",
+"Data modeling"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": 80.0,
+"office_days": null,
+"why": "remote · ~80 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Link Group (агентство) — клиент из финансов / фондовой биржи: «Senior Test Automation Engineer» · Закрыто · CV C# classic (For Link Group) · строка 38",
+"⚠️ Link Group (агентство) · другая роль Link Group — строка 38 (октябрь, закрыто): «Senior QA Automation Engineer (Java/Groovy, Selenium; ускорение тестов 16ч → 4ч, Jenkins → GitHub Actions)» · Откликнулся · CV Java classic · строка 152"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4499361157",
+"source": "linkedin",
+"title": "QA Automation  (part-time)",
+"company": "act digital EMEA - Alter Solutions",
+"url": "https://www.linkedin.com/jobs/view/4499361157",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · C#"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497964904",
+"source": "linkedin",
+"title": "Senior DevOps Engineer (Platform & Automation)",
+"company": "Profitroom",
+"url": "https://www.linkedin.com/jobs/view/4497964904",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python/JS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499344197",
+"source": "linkedin",
+"title": "IT Windows Automation Engineer",
+"company": "Euroclear",
+"url": "https://www.linkedin.com/jobs/view/4499344197",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
 },
 "shown": false,
 "notes": []
