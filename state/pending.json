@@ -879,6 +879,108 @@
 "⚠️ Finture (Exorigo-Upos / Jonitaco) — клиент из банковской сферы: «Tester Automatyzujący Senior (k/m)» · Откликнулся · CV C# classic · строка 63",
 "⚠️ Finture (Exorigo-Upos) — клиент: крупный польский банк: «Tester Automatyzujący Senior (k/m) — транзакционный сервис для институциональных клиентов» · Откликнулся · CV C# classic · строка 138"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4499386417",
+"source": "linkedin",
+"title": "QA Engineer - Sovereign Ground Systems",
+"company": "ICEYE",
+"url": "https://www.linkedin.com/jobs/view/4499386417",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499378699",
+"source": "linkedin",
+"title": "Senior QA Engineer - Sovereign Ground Systems",
+"company": "ICEYE",
+"url": "https://www.linkedin.com/jobs/view/4499378699",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499375307",
+"source": "linkedin",
+"title": "Middle Test Automation (JS) Engineer (3 months)",
+"company": "N-iX",
+"url": "https://www.linkedin.com/jobs/view/4499375307",
+"location": "Cracow Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · JS"
+},
+"shown": false,
+"notes": [
+"⚠️ N-iX — клиент: сервисы для страховщиков (урегулирование claims), Azure: «Senior Automation QA (C#) Engineer» · Закрыто · CV C# classic (копия For N-iX) · строка 65"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4497981781",
+"source": "linkedin",
+"title": "SDLC Automation Engineer",
+"company": "Procter & Gamble",
+"url": "https://www.linkedin.com/jobs/view/4497981781",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
