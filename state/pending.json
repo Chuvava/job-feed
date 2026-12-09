@@ -312,6 +312,178 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:4e70019c-2d65-427b-80d2-f4d576c1933e",
+"source": "justjoin",
+"title": "Tester/ka",
+"company": "Lumicode Sp. z o.o. (Pentacomp Group)",
+"url": "https://justjoin.it/job-offer/lumicode-sp-z-o-o-pentacomp-group--tester-ka-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "50–90 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"REST Assured",
+"Playwright",
+"SoapUI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": 90.0,
+"office_days": null,
+"why": "remote · ~90 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Lumicode (Pentacomp Group) — проекты в здравоохранении / e-zdrowie: «Test Automation Engineer (K/M)» · Откликнулся · CV Java classic · строка 49"
+]
+},
+{
+"job": {
+"id": "justjoin:f4923033-4e23-4d66-8890-6b897817b235",
+"source": "justjoin",
+"title": "Senior QA Engineer (AI Testing)",
+"company": "BRAVER IT / ITeamly",
+"url": "https://justjoin.it/job-offer/braver-it-iteamly-senior-qa-engineer-ai-testing--krakow-testing",
+"location": "Kraków, Warszawa, Gdańsk, Wrocław, Poznań",
+"workplace": "remote",
+"salary": "25 000–32 000 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Python",
+"Playwright",
+"Selenium",
+"AI Tools"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 10,
+"rate": 190.47619047619048,
+"office_days": null,
+"why": "remote · ~190 PLN/ч · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ BRAVER IT / ITeamly (продуктовая команда, AI-driven engineering): «Senior QA Automation Engineer (JavaScript/TypeScript & AI)» · Планирую отклик · строка 151"
+]
+},
+{
+"job": {
+"id": "justjoin:d96970b5-bd70-4326-a54a-f02ec20a5715",
+"source": "justjoin",
+"title": "Test Automation Engineer (Java)",
+"company": "emagine Polska",
+"url": "https://justjoin.it/job-offer/emagine-polska-test-automation-engineer-java--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"SQL",
+"XML",
+"API (Application Programming Interface)",
+"CI/CD",
+"Testing",
+"Scrum",
+"Atlassian JIRA",
+"JMeter",
+"SoapUI",
+"Selenium"
+],
+"contracts": [
+"any"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · Java"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:senior-tester-automatyzujacy-itfs-Warszawa",
+"source": "nofluff",
+"title": "Senior Tester Automatyzujący ",
+"company": "ITFS Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/senior-tester-automatyzujacy-itfs-warszawa",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "16 800–21 000 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Playwright",
+"Java",
+"Script",
+"REST API"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 13,
+"rate": 125.0,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~125 PLN/ч · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ ITFS (агентство) — клиент не назван: «Senior QA Automation Engineer» · Откликнулся · CV Java classic · строка 74",
+"⚠️ ITFS (агентство) — клиент: банк, транзакционный сервис для институциональных клиентов · ⚠️ похоже, тот же проект, что у Nexio (строка 108) · другая роль ITFS — строка 75: «Tester Automatyzujący (P3776)» · Откликнулся · CV Java classic · строка 109"
+]
+},
+{
+"job": {
+"id": "nofluff:senior-qa-engineer-ai-testing-braver-it-Remote",
+"source": "nofluff",
+"title": "Senior QA Engineer (AI Testing)",
+"company": "Braver IT S.A.",
+"url": "https://nofluffjobs.com/pl/job/senior-qa-engineer-ai-testing-braver-it-remote",
+"location": "Gdańsk, Katowice, Kraków, Warszawa, Wrocław",
+"workplace": "remote",
+"salary": "25 000–32 000 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Python",
+"Testing",
+"Test automation",
+"AI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-11-12"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": 190.47619047619048,
+"office_days": null,
+"why": "remote · ~190 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
