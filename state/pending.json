@@ -217,6 +217,101 @@
 "⚠️ Billennium — клиент: один из лидеров банковского сектора (интеграционная платформа банка) · другая роль Billennium — строка 36: «Senior Test Automation Engineer (Java, API, Gatling)» · Откликнулся · CV Java (копия For Billennium) · строка 105",
 "⚠️ Billennium — публичный сектор, здравоохранение · другие роли Billennium — строки 36 (C# classic), 105 (For Billennium): «Tester automatyzujący (Ochrona Zdrowia), mid» · Откликнулся · CV Java (копия For Billennium) · строка 123"
 ]
+},
+{
+"job": {
+"id": "justjoin:5f2e4f19-1746-40f4-a7cf-6287507ddf0d",
+"source": "justjoin",
+"title": "Senior QA Engineer (Test Automation, Playwright, Selenium)",
+"company": "Optiveum",
+"url": "https://justjoin.it/job-offer/optiveum-senior-qa-engineer-test-automation-playwright-selenium--krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "130–145 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"QA",
+"Testing",
+"REST",
+"Selenium",
+"Playwright"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": 145.0,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ~145 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Optiveum (агентство, договор напрямую с ними) — клиент: глобальный банк: «Senior IT Automation Tester (C#/.NET 8)» · Закрыто · CV C# classic · строка 95"
+]
+},
+{
+"job": {
+"id": "justjoin:cbd9eb81-bddd-43a0-9625-5ac1c4dc1687",
+"source": "justjoin",
+"title": "Senior V&V Engineer (Quality Assurance)",
+"company": "Ideamotive",
+"url": "https://justjoin.it/job-offer/ideamotive-senior-v-v-engineer-quality-assurance--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "14 000–22 000 PLN/mo b2b; 12 000–18 000 PLN/mo permanent",
+"seniority": "senior",
+"skills": [
+"Test Automation",
+"Manual Testing",
+"CI/CD"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": 130.95238095238096,
+"office_days": null,
+"why": "hybrid · ~131 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Ideamotive (аутсорс, tech team extension) — клиенты: банки и энергетика: «Senior QA Tester (ручное)» · Откликнулся · CV For Ideamotive · строка 114",
+"⚠️ Ideamotive (аутсорс) — клиент: технологическая компания одной из крупнейших энергогрупп Польши · другая роль Ideamotive — строка 114 (For Ideamotive): «Tester Oprogramowania | Systemy IT dla energetyki» · Закрыто · CV Manual + Auto · строка 140"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500270474",
+"source": "linkedin",
+"title": "Tester/ DevOps Engineer",
+"company": "Hitachi Energy",
+"url": "https://www.linkedin.com/jobs/view/4500270474",
+"location": "Cracow Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
