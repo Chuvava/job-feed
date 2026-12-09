@@ -48,6 +48,7 @@ function doPost(e) {
       if (req.action === 'appliedRow') return json(markApplied(sheet, Number(req.row)));
       if (req.action === 'rate') return json(setRate(sheet, Number(req.row), String(req.rate || '')));
       if (req.action === 'cvRow') return json(setCvRow(sheet, Number(req.row), String(req.cv || '')));
+      if (req.action === 'note') return json(addNote(sheet, Number(req.row), String(req.text || '')));
       if (req.action === 'hide') return json(hide(req.job));
       return json({error: 'unknown action ' + req.action});
     } finally {
@@ -257,5 +258,12 @@ function setRate(sheet, row, rate) {
 function setCvRow(sheet, row, cv) {
   if (!validRow(sheet, row)) return {error: 'row not found'};
   sheet.getRange(row, COL.cv).setValue(cv);
+  return {row: row, existed: true};
+}
+
+// e.g. "📝 нужен CV под вакансию (ATS 67% → 83%)": Claude picks these rows up on "CV из бота"
+function addNote(sheet, row, text) {
+  if (!validRow(sheet, row) || !text) return {error: 'row not found'};
+  prependNote(sheet, row, logLine(text));
   return {row: row, existed: true};
 }

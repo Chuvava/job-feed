@@ -116,33 +116,47 @@ export async function buildPackage(job, env) {
     pick = manual >= 0 && emphasis[manual] === 0 && MANUAL_HINTS.test(full) ? manual : 0;
   }
   const best = scored[pick];
+  const chosen = profile.cvs[pick];
+  const signals = (chosen.prefer || []).filter((k) => wanted.includes(k));
+  const reason = signals.length ? `в вакансии ${signals.slice(0, 4).join(", ")}`
+    : pick > 0 ? "ручное тестирование, автоматизации в вакансии нет" : "стек не выражен — CV по умолчанию";
+
+  // what is missing from the CV, split by what the user really has (cv-match profile.md → profile.local.json)
   const never = new Set(profile.never || []);
+  const canAdd = new Set(profile.can_add || []);
   const missing = wanted.filter((k) => !best.hit.includes(k));
   const noExperience = missing.filter((k) => never.has(k));
-  const gaps = missing.filter((k) => !never.has(k));
+  const addable = missing.filter((k) => canAdd.has(k));
+  const unknown = missing.filter((k) => !never.has(k) && !canAdd.has(k));
+  const gaps = [...addable, ...unknown];
+  const potential = wanted.length ? Math.round((100 * (best.hit.length + addable.length)) / wanted.length) : null;
 
   const note = (profile.note || "")
     .replaceAll("{title}", job.title || "this role")
     .replaceAll("{company}", job.company || "your company")
     .replaceAll("{skills}", best.hit.filter((k) => !GENERIC.has(k)).slice(0, 5).join(", ") || "Selenium and API testing");
 
-  return { cv: best.label, best, gaps, noExperience,
+  return { cv: best.label, reason, best, gaps, addable, unknown, potential, noExperience, total: wanted.length,
            rate: rateAnswer(job, profile), notice: profile.notice, note, applyUrl, fetched: !!text };
 }
 
 export function packageHtml(job, p, row) {
   const e = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const pct = (s) => (s.score == null ? "?" : `${s.score}%`);
+  // history lines are already HTML (worker.js trackerHistory): verdict first, then rows of the same company
   const lines = [
     `📦 <b>${e(job.company || "?")}</b> — ${e(job.title)} · строка ${row}`,
-    `📄 CV: <b>${e(p.cv)}</b> · ATS ${pct(p.best)} (${p.best.hit.length} из ${p.best.hit.length + p.gaps.length + p.noExperience.length} ключевых слов)`,
     ...(p.history || []),
+    "",
+    `📄 CV: <b>${e(p.cv)}</b> — ${e(p.reason)}`,
   ];
   if (!p.fetched) lines.push("⚠️ текст вакансии не скачался — оценка только по карточке");
-  if (p.best.hit.length) lines.push(`✅ ${e(p.best.hit.join(", "))}`);
-  if (p.gaps.length) lines.push(`➕ нет в CV: ${e(p.gaps.join(", "))}`);
-  if (p.noExperience.length) lines.push(`⛔ нет опыта: ${e(p.noExperience.join(", "))}`);
-  if (p.gaps.length && (p.best.score ?? 100) < 80) lines.push("💡 Поднять %: пришли ссылку в Claude — cv-match сделает копию CV под вакансию");
+  let ats = `📊 ATS ${pct(p.best)} (${p.best.hit.length} из ${p.total} ключевых слов)`;
+  if (p.addable.length) ats += ` → до <b>${p.potential}%</b>, если добавить: ${e(p.addable.join(", "))}`;
+  lines.push(ats);
+  if (p.best.hit.length) lines.push(`✅ есть: ${e(p.best.hit.join(", "))}`);
+  if (p.unknown.length) lines.push(`❓ уточнить, было ли: ${e(p.unknown.join(", "))}`);
+  if (p.noExperience.length) lines.push(`⛔ нет опыта (не добавлять): ${e(p.noExperience.join(", "))}`);
   lines.push(`💰 В форму: ${e(p.rate)}`);
   if (p.notice) lines.push(`⏱ ${e(p.notice)}`);
   if (p.note) lines.push("", "📝 Сообщение рекрутеру (тап — скопировать):", `<code>${e(p.note)}</code>`);

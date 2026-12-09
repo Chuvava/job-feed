@@ -81,6 +81,20 @@ async function onButton(cb, env) {
 
   if (data.startsWith("ap:")) return onApplyRow(cb, env, Number(data.slice(3)));
   if (/^(rt|ro|cvr):/.test(data)) return onRateButton(cb, env, data);
+  if (data.startsWith("cvt:")) {
+    // tailoring needs the local .docx CVs: the request waits in the tracker until "CV из бота" in Claude
+    const row = Number(data.slice(4));
+    const now = ((msg.text || "").match(/📊 ATS (\d+%)/) || [])[1];
+    const upTo = ((msg.text || "").match(/→ до (\d+%)/) || [])[1];
+    const res = await sheet(env, { action: "note", row, text: `📝 нужен CV под вакансию${now ? ` (ATS ${now}${upTo ? " → " + upTo : ""})` : ""}` });
+    if (res.error) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `Ошибка таблицы: ${res.error}`, show_alert: true });
+    await tg(env, "editMessageReplyMarkup", {
+      chat_id: msg.chat.id, message_id: msg.message_id,
+      reply_markup: { inline_keyboard: (msg.reply_markup?.inline_keyboard || []).map((r) =>
+        r.map((b) => (b.callback_data === data ? { text: "📝 В очереди — скажи в Claude «CV из бота»", callback_data: "noop" } : b))) },
+    });
+    return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Записал. В чате с Claude: «CV из бота»", show_alert: true });
+  }
 
   // 🎯 lives under the package, which is a reply to the card: the vacancy is read from that card
   const isPackage = /💰 В форму: /.test(msg.text || "");
@@ -133,11 +147,15 @@ async function onGo(cb, env, job) {
   const msg = cb.message;
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Собираю пакет…" });
   const [pkg, known] = await Promise.all([buildPackage(job, env), sheet(env, { action: "list" })]);
-  const history = trackerHistory(job, known);   // read before "plan" adds this vacancy's own row
+  const history = trackerHistory(job, known, pkg.cv);   // read before "plan" adds this vacancy's own row
   const res = await sheet(env, { action: "plan", job, cv: pkg.cv || "" });
   if (res.error) return send(env, `Не смог записать в таблицу: ${escapeHtml(res.error)}`);
   if (res.stage) {
-    return send(env, [`📌 Эта вакансия уже в трекере: строка ${res.row}, этап «${escapeHtml(res.stage)}» — не трогаю.`, ...history].join("\n"));
+    // already applied (or further): nothing changes in the tracker, just say so
+    return tg(env, "sendMessage", {
+      chat_id: env.CHAT_ID, text: [...history, "", "В трекере ничего не менял."].join("\n"), parse_mode: "HTML",
+      reply_parameters: { message_id: msg.message_id, allow_sending_without_reply: true },
+    });
   }
   pkg.history = history;
   await tg(env, "editMessageReplyMarkup", {
@@ -157,10 +175,11 @@ async function onGo(cb, env, job) {
     parse_mode: "HTML",
     link_preview_options: { is_disabled: true },
     reply_parameters: { message_id: msg.message_id, allow_sending_without_reply: true },
-    reply_markup: { inline_keyboard: [[
-      { text: `✅ Подался · ${pkg.cv}`, callback_data: `ap:${res.row}` },
-      { text: "🎯 Сначала реферал", callback_data: "target" },
-    ]] },
+    reply_markup: { inline_keyboard: [
+      [{ text: `✅ Подался · ${pkg.cv}`, callback_data: `ap:${res.row}` }, { text: "🎯 Сначала реферал", callback_data: "target" }],
+      ...(pkg.addable?.length || pkg.unknown?.length
+        ? [[{ text: `📝 CV под вакансию${pkg.addable.length ? ` (до ${pkg.potential}%)` : ""}`, callback_data: `cvt:${res.row}` }]] : []),
+    ] },
   });
 }
 
@@ -171,22 +190,42 @@ const normCompany = (s) =>
 const normUrl = (u) => String(u || "").trim().replace(/[?#].*$/, "").replace(/\/+$/, "").toLowerCase();
 
 /** "Did I already apply there?" — other tracker rows of the same company, 🗑-hidden included. */
-function trackerHistory(job, known) {
-  if (!known || known.error || !known.rows) return ["⚠️ трекер не прочитал — дубли не проверены"];
+const ACTIVE = new Set(["Откликнулся", "Контакт", "HR", "Тестовое", "Техническое", "Финал", "Оффер"]);
+const shortCompany = (s) => String(s || "").split(/\s[—–·(|]|\s-\s/)[0];
+
+/** "Did I already apply there?" — a verdict line first, then rows of the same company and 🗑 history (HTML lines). */
+function trackerHistory(job, known, cv) {
+  if (!known || known.error || !known.rows) return ["⚠️ <b>Трекер не прочитался — дубли не проверены</b>"];
   const company = normCompany(job.company);
+  const name = escapeHtml(job.company || "компанию");
   const url = normUrl(job.url);
   const sameUrl = known.rows.find((r) => normUrl(r.url) === url);
   const sameCompany = company
     ? known.rows.filter((r) => r !== sameUrl && normCompany(r.company) === company)
     : [];
   const hidden = (known.hidden || []).filter((h) => company && normCompany(h.company) === company);
-  const lines = [];
-  if (sameUrl) lines.push(`📌 Эта вакансия уже была в трекере: строка ${sameUrl.row}, «${escapeHtml(sameUrl.stage)}»${sameUrl.cv ? ", CV " + escapeHtml(sameUrl.cv) : ""}`);
-  for (const r of sameCompany.slice(0, 5)) {
-    lines.push(`⚠️ ${escapeHtml(r.company.split(/\s[—–·(|]|\s-\s/)[0])} уже в трекере: стр. ${r.row} «${escapeHtml(r.role)}» — ${escapeHtml(r.stage)}${r.cv ? ", CV " + escapeHtml(r.cv) : ""}`);
+  const row = (r) => `стр. ${r.row} «${escapeHtml(r.role)}» — ${escapeHtml(r.stage)}${r.cv ? ", CV " + escapeHtml(r.cv) : ""}`;
+
+  let verdict;
+  const active = sameCompany.filter((r) => ACTIVE.has(r.stage));
+  if (sameUrl && sameUrl.stage !== "Планирую отклик") {
+    verdict = `⛔ <b>Уже подавался на эту вакансию</b> — ${row(sameUrl)}`;
+  } else if (active.length) {
+    verdict = `🟡 <b>Можно, но в ${name} уже есть отклик на другую роль</b> — подавай с тем же CV и упомяни прошлый отклик`;
+  } else if (sameCompany.length) {
+    verdict = `🟢 <b>Можно подаваться</b> — в ${name} подавался раньше, там всё закрыто`;
+  } else {
+    verdict = `🟢 <b>Можно подаваться</b> — в ${name} ещё не подавался`;
   }
-  if (hidden.length) lines.push(`🗑 Скрывал вакансии ${escapeHtml(job.company)}: ${hidden.length}`);
-  if (!lines.length) lines.push(`🆕 ${escapeHtml(job.company || "Компания")} в трекере не было — дублей нет`);
+  const lines = [verdict];
+  if (sameUrl && sameUrl.stage === "Планирую отклик") lines.push(`📌 Эта вакансия уже была в очереди: стр. ${sameUrl.row}`);
+  for (const r of sameCompany.slice(0, 5)) lines.push(`• ${escapeHtml(shortCompany(r.company))}: ${row(r)}`);
+  // CV variants differ in timeline (Manual + Auto has GFT): one company should see one version
+  const sentCvs = [...new Set(sameCompany.map((r) => r.cv).filter(Boolean))];
+  if (cv && sentCvs.length && !sentCvs.includes(cv)) {
+    lines.push(`⚠️ В ${name} уже отправлял ${escapeHtml(sentCvs.join(", "))}, а бот предлагает ${escapeHtml(cv)} — лучше то же, что раньше`);
+  }
+  if (hidden.length) lines.push(`🗑 Вакансии ${name} скрывал: ${hidden.length}`);
   return lines;
 }
 
