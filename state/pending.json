@@ -39,6 +39,70 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:qa-engineer-financial-pricing-systems-spyrosoft-Remote",
+"source": "nofluff",
+"title": "QA Engineer – Financial & Pricing Systems",
+"company": "Spyrosoft",
+"url": "https://nofluffjobs.com/pl/job/qa-engineer-financial-pricing-systems-spyrosoft-remote",
+"location": "Wrocław",
+"workplace": "remote",
+"salary": "15 120–22 680 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"QA Engineer",
+"Testing",
+"ERP",
+"Analytical skills"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": 135.0,
+"office_days": null,
+"why": "remote · ~135 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:qa-tester-cognitran-Remote-1",
+"source": "nofluff",
+"title": "QA Tester",
+"company": "Cognitran Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/qa-tester-cognitran-remote-1",
+"location": "Poznań, Szczecin",
+"workplace": "remote",
+"salary": "10 080–15 120 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"Selenium",
+"JMeter",
+"REST API",
+"Jira"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": 90.0,
+"office_days": null,
+"why": "remote · ~90 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
