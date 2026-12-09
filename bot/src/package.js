@@ -136,11 +136,13 @@ export function packageHtml(job, p, row) {
   const lines = [
     `📦 <b>${e(job.company || "?")}</b> — ${e(job.title)} · строка ${row}`,
     `📄 CV: <b>${e(p.cv)}</b> · ATS ${pct(p.best)} (${p.best.hit.length} из ${p.best.hit.length + p.gaps.length + p.noExperience.length} ключевых слов)`,
+    ...(p.history || []),
   ];
   if (!p.fetched) lines.push("⚠️ текст вакансии не скачался — оценка только по карточке");
   if (p.best.hit.length) lines.push(`✅ ${e(p.best.hit.join(", "))}`);
   if (p.gaps.length) lines.push(`➕ нет в CV: ${e(p.gaps.join(", "))}`);
   if (p.noExperience.length) lines.push(`⛔ нет опыта: ${e(p.noExperience.join(", "))}`);
+  if (p.gaps.length && (p.best.score ?? 100) < 80) lines.push("💡 Поднять %: пришли ссылку в Claude — cv-match сделает копию CV под вакансию");
   lines.push(`💰 В форму: ${e(p.rate)}`);
   if (p.notice) lines.push(`⏱ ${e(p.notice)}`);
   if (p.note) lines.push("", "📝 Сообщение рекрутеру (тап — скопировать):", `<code>${e(p.note)}</code>`);

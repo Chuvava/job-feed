@@ -126,10 +126,14 @@ async function onButton(cb, env) {
 async function onGo(cb, env, job) {
   const msg = cb.message;
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Собираю пакет…" });
-  const pkg = await buildPackage(job, env);
+  const [pkg, known] = await Promise.all([buildPackage(job, env), sheet(env, { action: "list" })]);
+  const history = trackerHistory(job, known);   // read before "plan" adds this vacancy's own row
   const res = await sheet(env, { action: "plan", job, cv: pkg.cv || "" });
   if (res.error) return send(env, `Не смог записать в таблицу: ${escapeHtml(res.error)}`);
-  if (res.stage) return send(env, `Строка ${res.row} уже на этапе «${escapeHtml(res.stage)}» — не трогаю.`);
+  if (res.stage) {
+    return send(env, [`📌 Эта вакансия уже в трекере: строка ${res.row}, этап «${escapeHtml(res.stage)}» — не трогаю.`, ...history].join("\n"));
+  }
+  pkg.history = history;
   await tg(env, "editMessageReplyMarkup", {
     chat_id: msg.chat.id,
     message_id: msg.message_id,
@@ -149,6 +153,32 @@ async function onGo(cb, env, job) {
     reply_parameters: { message_id: msg.message_id, allow_sending_without_reply: true },
     reply_markup: { inline_keyboard: [[{ text: `✅ Подался · ${pkg.cv}`, callback_data: `ap:${res.row}` }]] },
   });
+}
+
+const normCompany = (s) =>
+  String(s || "").split(/\s[—–·(|]|\s-\s/)[0].toLowerCase()   // tracker cells may carry notes after " — "
+    .replace(/\b(sp\.? ?z ?o\.? ?o\.?|s\.a\.?|sp\.? ?k\.?|spółka|polska|poland|group|inc\.?|ltd\.?|gmbh)(?![\p{L}\p{N}])/gu, "")
+    .replace(/[^\p{L}\p{N}]+/gu, "");
+const normUrl = (u) => String(u || "").trim().replace(/[?#].*$/, "").replace(/\/+$/, "").toLowerCase();
+
+/** "Did I already apply there?" — other tracker rows of the same company, 🗑-hidden included. */
+function trackerHistory(job, known) {
+  if (!known || known.error || !known.rows) return ["⚠️ трекер не прочитал — дубли не проверены"];
+  const company = normCompany(job.company);
+  const url = normUrl(job.url);
+  const sameUrl = known.rows.find((r) => normUrl(r.url) === url);
+  const sameCompany = company
+    ? known.rows.filter((r) => r !== sameUrl && normCompany(r.company) === company)
+    : [];
+  const hidden = (known.hidden || []).filter((h) => company && normCompany(h.company) === company);
+  const lines = [];
+  if (sameUrl) lines.push(`📌 Эта вакансия уже была в трекере: строка ${sameUrl.row}, «${escapeHtml(sameUrl.stage)}»${sameUrl.cv ? ", CV " + escapeHtml(sameUrl.cv) : ""}`);
+  for (const r of sameCompany.slice(0, 5)) {
+    lines.push(`⚠️ ${escapeHtml(r.company.split(/\s[—–·(|]|\s-\s/)[0])} уже в трекере: стр. ${r.row} «${escapeHtml(r.role)}» — ${escapeHtml(r.stage)}${r.cv ? ", CV " + escapeHtml(r.cv) : ""}`);
+  }
+  if (hidden.length) lines.push(`🗑 Скрывал вакансии ${escapeHtml(job.company)}: ${hidden.length}`);
+  if (!lines.length) lines.push(`🆕 ${escapeHtml(job.company || "Компания")} в трекере не было — дублей нет`);
+  return lines;
 }
 
 // ✅ under a package or the evening list: the row is known, the CV comes from the 👍 note in the sheet
