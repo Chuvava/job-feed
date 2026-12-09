@@ -80,6 +80,7 @@ async function onButton(cb, env) {
   }
 
   if (data.startsWith("ap:")) return onApplyRow(cb, env, Number(data.slice(3)));
+  if (/^(rt|ro|cvr):/.test(data)) return onRateButton(cb, env, data);
 
   const job = parseCard(msg);
   if (data === "go" && job.url) return onGo(cb, env, job);
@@ -192,9 +193,63 @@ async function onApplyRow(cb, env, row) {
   const rows = (msg.reply_markup?.inline_keyboard || [])
     .map((r) => r.filter((b) => b.callback_data !== `ap:${row}`))
     .filter((r) => r.length);
-  const markup = { inline_keyboard: rows.length && rows.some((r) => r.some((b) => b.callback_data !== "noop")) ? rows : [[done]] };
-  await tg(env, "editMessageReplyMarkup", { chat_id: msg.chat.id, message_id: msg.message_id, reply_markup: markup });
+  const isPackage = /💰 В форму: /.test(msg.text || "");
+  let keyboard;
+  if (isPackage) {
+    // optional extras under the package, nothing to answer: most forms have no rate field at all
+    const suggested = ((msg.text || "").match(/💰 В форму: ([^\n]+)/) || [])[1];
+    keyboard = [[done], ...extraButtons(env, row, res.cv, suggested && suggested.split(" — ")[0].replace(/\s*\(.*\)$/, "").trim())];
+  } else {
+    keyboard = rows.length && rows.some((r) => r.some((b) => b.callback_data !== "noop")) ? rows : [[done]];
+  }
+  await tg(env, "editMessageReplyMarkup", { chat_id: msg.chat.id, message_id: msg.message_id, reply_markup: { inline_keyboard: keyboard } });
   return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: done.text });
+}
+
+/** After ✅ under a package: the rate if the form had that field (column I "Указал: …"), or a different CV. */
+function extraButtons(env, row, cv, suggested) {
+  let labels = [];
+  try {
+    labels = JSON.parse(env.PROFILE || "{}").cvs.map((c) => c.label);
+  } catch {}
+  const rateRow = [
+    ...(suggested && new TextEncoder().encode(`rt:${row}:${suggested}`).length <= 64
+      ? [{ text: `💰 указал ${suggested}`, callback_data: `rt:${row}:${suggested}` }] : []),
+    { text: "✏️ другая ставка", callback_data: `ro:${row}` },
+  ];
+  const cvRow = labels.filter((l) => l !== cv).map((l) => ({ text: `CV был ${l}`, callback_data: `cvr:${row}:${labels.indexOf(l)}` }));
+  return [rateRow, ...(cvRow.length ? [cvRow] : [])];
+}
+
+async function onRateButton(cb, env, data) {
+  const msg = cb.message;
+  const [kind, rowStr, ...rest] = data.split(":");
+  const row = Number(rowStr);
+  const value = rest.join(":");
+  const keyboard = msg.reply_markup?.inline_keyboard || [];
+  const edit = (inline_keyboard) =>
+    tg(env, "editMessageReplyMarkup", { chat_id: msg.chat.id, message_id: msg.message_id, reply_markup: { inline_keyboard } });
+  // replace one row of the keyboard in place (done row / rate row / CV row)
+  const replaceRow = (prefixes, button) =>
+    keyboard.map((r) => (r.some((b) => prefixes.some((p) => b.callback_data?.startsWith(p))) ? [button] : r));
+  let toast = "";
+  if (kind === "ro") {
+    await send(env, `Ставка для строки ${row} — напиши, например <code>130 PLN/h</code> или <code>22 000 PLN/mo</code>:`,
+      { force_reply: true, input_field_placeholder: "130 PLN/h" });
+  } else if (kind === "rt") {
+    const res = await sheet(env, { action: "rate", row, rate: value });
+    if (res.error) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `Ошибка таблицы: ${res.error}`, show_alert: true });
+    toast = `Записал: ${value}`;
+    await edit(replaceRow(["rt:", "ro:"], { text: `💰 Указал: ${value}`, callback_data: "noop" }));
+  } else if (kind === "cvr") {
+    const label = JSON.parse(env.PROFILE || "{}").cvs?.[Number(value)]?.label;
+    if (!label) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
+    const res = await sheet(env, { action: "cvRow", row, cv: label });
+    if (res.error) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `Ошибка таблицы: ${res.error}`, show_alert: true });
+    toast = `CV: ${label}`;
+    await edit(replaceRow(["cvr:"], { text: `📄 CV: ${label}`, callback_data: "noop" }));
+  }
+  return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: toast });
 }
 
 async function remindQueue(env) {
@@ -285,6 +340,12 @@ function parseCard(msg) {
 async function onMessage(msg, env) {
   if (String(msg.chat.id) !== String(env.CHAT_ID)) return;
   const text = msg.text || msg.caption || "";
+  // answer to "✏️ Другая": the bot's question carries the row number
+  const rateFor = ((msg.reply_to_message?.text || "").match(/^Ставка для строки (\d+)/) || [])[1];
+  if (rateFor && text.trim()) {
+    const res = await sheet(env, { action: "rate", row: Number(rateFor), rate: text.trim().slice(0, 60) });
+    return send(env, res.error ? `Не смог записать: ${escapeHtml(res.error)}` : `💰 Строка ${rateFor}: указал ${escapeHtml(text.trim())} — записал.`);
+  }
   const url = (text.match(/https?:\/\/\S+/) || [])[0];
   if (!url) {
     return send(env, "Пришли ссылку на вакансию (JustJoin, NoFluff, LinkedIn или любой сайт) — сохраню её в трекер.");

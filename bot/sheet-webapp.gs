@@ -46,6 +46,8 @@ function doPost(e) {
       if (req.action === 'plan') return json(plan(sheet, req.job, req.cv));
       if (req.action === 'queue') return json(queue(sheet));
       if (req.action === 'appliedRow') return json(markApplied(sheet, Number(req.row)));
+      if (req.action === 'rate') return json(setRate(sheet, Number(req.row), String(req.rate || '')));
+      if (req.action === 'cvRow') return json(setCvRow(sheet, Number(req.row), String(req.cv || '')));
       if (req.action === 'hide') return json(hide(req.job));
       return json({error: 'unknown action ' + req.action});
     } finally {
@@ -234,6 +236,26 @@ function hide(job) {
 function setCv(sheet, job, cv) {
   const row = findRow(sheet, job.url);
   if (!row) return {error: 'row not found'};
+  sheet.getRange(row, COL.cv).setValue(cv);
+  return {row: row, existed: true};
+}
+
+function validRow(sheet, row) {
+  return row >= FIRST_DATA_ROW && row <= LAST_ROW && String(sheet.getRange(row, COL.company).getValue()).trim();
+}
+
+// rate typed into the application form: one "Указал: …" line in I (replaced on change) + a note in J
+function setRate(sheet, row, rate) {
+  if (!validRow(sheet, row)) return {error: 'row not found'};
+  const cell = sheet.getRange(row, COL.terms);
+  const kept = String(cell.getValue() || '').split('\n').filter((l) => l && l.indexOf('Указал:') !== 0);
+  cell.setValue(['Указал: ' + rate].concat(kept).join('\n'));
+  prependNote(sheet, row, logLine('💰 в форме указал ' + rate + ' (бот).'));
+  return {row: row, existed: true};
+}
+
+function setCvRow(sheet, row, cv) {
+  if (!validRow(sheet, row)) return {error: 'row not found'};
   sheet.getRange(row, COL.cv).setValue(cv);
   return {row: row, existed: true};
 }
