@@ -208,7 +208,11 @@ function trackerHistory(job, known, cv) {
 
   let verdict;
   const active = sameCompany.filter((r) => ACTIVE.has(r.stage));
-  if (sameUrl && sameUrl.stage !== "Планирую отклик") {
+  if (sameUrl && sameUrl.stage === "Закрыто") {
+    // the same posting is in the feed again: boards re-publish reopened recruitments under the same URL
+    verdict = `♻️ <b>Вакансия снова открыта</b> — ты подавался, её закрывали (${row(sameUrl)}). ` +
+      `Форму второй раз не надо: напиши рекрутеру из строки ${sameUrl.row}, что всё ещё заинтересован`;
+  } else if (sameUrl && sameUrl.stage !== "Планирую отклик") {
     verdict = `⛔ <b>Уже подавался на эту вакансию</b> — ${row(sameUrl)}`;
   } else if (active.length) {
     verdict = `🟡 <b>Можно, но в ${name} уже есть отклик на другую роль</b> — подавай с тем же CV и упомяни прошлый отклик`;
