@@ -779,6 +779,44 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:7472e628-4c6a-4db5-a6b4-5f5d6a7da1db",
+"source": "justjoin",
+"title": "Senior QA Engineer | AI-Powered US LegalTech Platform",
+"company": "Polcode",
+"url": "https://justjoin.it/job-offer/polcode-senior-qa-engineer-ai-powered-us-legaltech-platform-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "90–120 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"SQL",
+"Testy manualne",
+"Testowanie",
+"Automatyzacja testów (QA)",
+"Testy regresji",
+"root cause analysis",
+"Cypress",
+"Postman",
+"Testowanie API",
+"narzędzia AI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-09"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 120.0,
+"office_days": null,
+"why": "remote · ~120 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
