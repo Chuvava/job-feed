@@ -11,7 +11,6 @@ WORKPLACE = {"remote": "🏠 remote", "hybrid": "🔀 hybrid", "office": "🏢 o
 # Handled by the Cloudflare Worker in bot/ (it reads the job back from the card text)
 CARD_BUTTONS = {"inline_keyboard": [[
     {"text": "👍 Подаюсь", "callback_data": "go"},
-    {"text": "🎯", "callback_data": "target"},
     {"text": "✅ Подался", "callback_data": "applied"},
     {"text": "🗑", "callback_data": "hide"},
 ]]}

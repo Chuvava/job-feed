@@ -1,6 +1,6 @@
 /**
  * Telegram webhook for @chuvava_job_bot.
- *  - Buttons under feed cards: 👍 Подаюсь / 🎯 / ✅ Подался / 🗑, then CV choice after "Подался".
+ *  - Buttons under feed cards: 👍 Подаюсь / ✅ Подался / 🗑, then CV choice after "Подался"; 🎯 (referral first) is under the package.
  *    👍 = tracker row «Подать отклик» + apply package (package.js); 19:00 Warsaw reminder of what is still not applied.
  *  - A message with a vacancy link (e.g. shared from the LinkedIn app) → saved to the tracker + card.
  * Tracker writes go to the Apps Script web app (sheet-webapp.gs).
@@ -82,7 +82,9 @@ async function onButton(cb, env) {
   if (data.startsWith("ap:")) return onApplyRow(cb, env, Number(data.slice(3)));
   if (/^(rt|ro|cvr):/.test(data)) return onRateButton(cb, env, data);
 
-  const job = parseCard(msg);
+  // 🎯 lives under the package, which is a reply to the card: the vacancy is read from that card
+  const isPackage = /💰 В форму: /.test(msg.text || "");
+  const job = parseCard(isPackage && msg.reply_to_message ? msg.reply_to_message : msg);
   if (data === "go" && job.url) return onGo(cb, env, job);
   if (!job.url) {
     return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Не нашёл ссылку в карточке", show_alert: true });
@@ -100,12 +102,15 @@ async function onButton(cb, env) {
   } else if (data === "target") {
     res = await sheet(env, { action: "target", job });
     toast = `🎯 Цель, строка ${res.row}. План с рефералом — в столбце «Тактика»`;
-    buttons = {
-      inline_keyboard: [
-        [{ text: `🎯 Цель · строка ${res.row}`, callback_data: "noop" }],
-        [{ text: "✅ Подался", callback_data: "applied" }, { text: "🗑", callback_data: "hide" }],
-      ],
-    };
+    buttons = isPackage
+      ? { inline_keyboard: (msg.reply_markup?.inline_keyboard || []).map((r) =>
+          r.map((b) => (b.callback_data === "target" ? { text: "🎯 Сначала реферал", callback_data: "noop" } : b))) }
+      : {
+          inline_keyboard: [
+            [{ text: `🎯 Цель · строка ${res.row}`, callback_data: "noop" }],
+            [{ text: "✅ Подался", callback_data: "applied" }, { text: "🗑", callback_data: "hide" }],
+          ],
+        };
   } else if (data.startsWith("cv:")) {
     const cv = data.slice(3);
     res = await sheet(env, { action: "cv", job, cv });
@@ -141,7 +146,7 @@ async function onGo(cb, env, job) {
     reply_markup: {
       inline_keyboard: [
         [{ text: `👍 В очереди · строка ${res.row}`, callback_data: "noop" }],
-        [{ text: "🎯 Цель", callback_data: "target" }, { text: "✅ Подался", callback_data: "applied" }, { text: "🗑", callback_data: "hide" }],
+        [{ text: "✅ Подался", callback_data: "applied" }, { text: "🗑", callback_data: "hide" }],
       ],
     },
   });
@@ -152,7 +157,10 @@ async function onGo(cb, env, job) {
     parse_mode: "HTML",
     link_preview_options: { is_disabled: true },
     reply_parameters: { message_id: msg.message_id, allow_sending_without_reply: true },
-    reply_markup: { inline_keyboard: [[{ text: `✅ Подался · ${pkg.cv}`, callback_data: `ap:${res.row}` }]] },
+    reply_markup: { inline_keyboard: [[
+      { text: `✅ Подался · ${pkg.cv}`, callback_data: `ap:${res.row}` },
+      { text: "🎯 Сначала реферал", callback_data: "target" },
+    ]] },
   });
 }
 
@@ -297,7 +305,6 @@ function savedButtons(row) {
       [{ text: `⭐ В трекере · строка ${row}`, callback_data: "noop" }],
       [
         { text: "👍 Подаюсь", callback_data: "go" },
-        { text: "🎯", callback_data: "target" },
         { text: "✅ Подался", callback_data: "applied" },
         { text: "🗑", callback_data: "hide" },
       ],
