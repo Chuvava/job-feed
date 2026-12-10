@@ -126,6 +126,59 @@
 "notes": [
 "⚠️ N-iX — клиент: сервисы для страховщиков (урегулирование claims), Azure: «Senior Automation QA (C#) Engineer» · Закрыто · CV C# classic (копия For N-iX) · строка 65"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4491860608",
+"source": "linkedin",
+"title": "Software Architect in Test IRC308642",
+"company": "GlobalLogic",
+"url": "https://www.linkedin.com/jobs/view/4491860608",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ GlobalLogic: «Lead AQA Engineer (.NET, Azure — nice to have)» · Контакт · строка 4",
+"⚠️ GlobalLogic — клиент: канадский телеком (IoT / Smart Home, E2E-автоматизация): «QA/AQA Middle Engineer (Java) IRC306262» · Откликнулся · CV Java classic · строка 88"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500847249",
+"source": "linkedin",
+"title": "Test Automation Lead (CRM)",
+"company": "Altkom Software",
+"url": "https://www.linkedin.com/jobs/view/4500847249",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
