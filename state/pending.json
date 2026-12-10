@@ -91,6 +91,41 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:08b6e955-0777-436c-a9bd-8201f29aa047",
+"source": "justjoin",
+"title": "Middle AQA (JS) Engineer (3 months) (#6142)",
+"company": "N-iX",
+"url": "https://justjoin.it/job-offer/n-ix-middle-aqa-js-engineer-3-months-6142--krakow-testing",
+"location": "Kraków",
+"workplace": "remote",
+"salary": "4 500–4 700 USD/mo b2b",
+"seniority": "mid",
+"skills": [
+"Automatyzacja testów (QA)",
+"Testowanie API",
+"JavaScript",
+"Cypress",
+"Playwright"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": 103.51190476190476,
+"office_days": null,
+"why": "remote · ~104 PLN/ч · JS"
+},
+"shown": false,
+"notes": [
+"⚠️ N-iX — клиент: сервисы для страховщиков (урегулирование claims), Azure: «Senior Automation QA (C#) Engineer» · Закрыто · CV C# classic (копия For N-iX) · строка 65"
+]
 }
 ]
 }
