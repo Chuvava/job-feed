@@ -1,5 +1,33 @@
 {
 "last_digest": "2026-12-09",
-"last_batch": "2026-12-09 21",
-"items": []
+"last_batch": "2026-12-10 9",
+"items": [
+{
+"job": {
+"id": "linkedin:li-4500660897",
+"source": "linkedin",
+"title": "Senior Java Automation Engineer",
+"company": "Intellias",
+"url": "https://www.linkedin.com/jobs/view/4500660897",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ Intellias — клиент: 360T (FX-торговая площадка Deutsche Börse Group): «Senior AQA Engineer (Java)» · Контакт · CV Java classic · строка 71"
+]
+}
+]
 }
