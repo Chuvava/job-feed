@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-09",
-"last_batch": "2026-12-10 12",
+"last_batch": "2026-12-10 15",
 "items": [
 {
 "job": {
@@ -50,6 +50,44 @@
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:824054f0-9575-4447-8705-1719a0d75231",
+"source": "justjoin",
+"title": "Senior Automation QA Engineer (Hybrid, Kraków)",
+"company": "Svitla Systems",
+"url": "https://justjoin.it/job-offer/svitla-systems-senior-automation-qa-engineer-hybrid-krakow--krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Automated Testing",
+"Java",
+"Selenium",
+"Cucumber",
+"REST Assured",
+"Cypress",
+"JavaScript",
+"Python",
+"GitHub Actions",
+"AI Tools"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": null,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ставка не указана · Java/Python/JS"
 },
 "shown": false,
 "notes": []
