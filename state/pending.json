@@ -179,6 +179,143 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:java-test-automation-engineer-100-remote-square-one-resources-Remote",
+"source": "nofluff",
+"title": "Java Test Automation Engineer - 100% remote",
+"company": "Square One Resources",
+"url": "https://nofluffjobs.com/pl/job/java-test-automation-engineer-100-remote-square-one-resources",
+"location": "Warsaw",
+"workplace": "remote",
+"salary": "18 480–22 680 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"Java",
+"Spring Boot",
+"Maven",
+"PostgreSQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "A",
+"score": 13,
+"rate": 135.0,
+"office_days": null,
+"why": "remote · ~135 PLN/ч · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ Square One Resources — клиент: Canal+ (подтверждено через Team Connect): «Test Automation Engineer (Java, TypeScript, Selenium & Playwright)» · Откликнулся · CV Java classic · строка 35"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500870576",
+"source": "linkedin",
+"title": "Senior QA Engineer",
+"company": "R Systems",
+"url": "https://www.linkedin.com/jobs/view/4500870576",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · JS/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499722393",
+"source": "linkedin",
+"title": "Middle AI Native QA Engineer",
+"company": "Patrianna",
+"url": "https://www.linkedin.com/jobs/view/4499722393",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "B",
+"score": 2,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4491855749",
+"source": "linkedin",
+"title": "Senior Embedded Test Engineer IRC308597",
+"company": "GlobalLogic",
+"url": "https://www.linkedin.com/jobs/view/4491855749",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ GlobalLogic: «Lead AQA Engineer (.NET, Azure — nice to have)» · Контакт · строка 4",
+"⚠️ GlobalLogic — клиент: канадский телеком (IoT / Smart Home, E2E-автоматизация): «QA/AQA Middle Engineer (Java) IRC306262» · Откликнулся · CV Java classic · строка 88"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4491384796",
+"source": "linkedin",
+"title": "Senior Python Engineer (Performance Benchmarking Automation)",
+"company": "Softeq",
+"url": "https://www.linkedin.com/jobs/view/4491384796",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-10"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
