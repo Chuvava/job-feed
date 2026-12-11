@@ -164,6 +164,200 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:9ef3f1dd-b7ab-46be-aebb-e21b4886fd25",
+"source": "justjoin",
+"title": ".NET QA Engineer - Part time",
+"company": "act digital",
+"url": "https://justjoin.it/job-offer/act-digital--net-qa-engineer---part-time-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "15–20 GBP/h b2b",
+"seniority": "mid",
+"skills": [
+"C#",
+"RestSharp",
+"NUnit",
+"Playwright",
+"Docker Compose",
+"CI/CD",
+"Azure Pipelines",
+"Jira",
+"SQL",
+"Selenium"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "C",
+"score": 13,
+"rate": 98.0,
+"office_days": null,
+"why": "remote · ~98 PLN/ч · C#"
+},
+"shown": false,
+"notes": [
+"⚠️ act digital — клиент: модернизация системы управления товарами (Gupta/Centura → React/TS/Java, GCP): «Senior QA Automation Engineer – AI & Test Automation» · Откликнулся · CV Java classic · строка 84"
+]
+},
+{
+"job": {
+"id": "justjoin:ffce71f9-3cc3-48e3-84fa-7610c26fe13e",
+"source": "justjoin",
+"title": "Lead Data Test Automation Engineer",
+"company": "in4ge sp. z o.o.",
+"url": "https://justjoin.it/job-offer/in4ge-sp-z-o-o--lead-data-test-automation-engineer-wroclaw-testing",
+"location": "Wrocław, Poznań, Kraków",
+"workplace": "hybrid",
+"salary": "135–145 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Test Automation / Data Testing",
+"Azure Databricks / ADF",
+"Python",
+"SQL (ETL Validation)"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": 145.0,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~145 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:5a36b8a6-b240-443d-8269-fd74ca4b9a45",
+"source": "justjoin",
+"title": "Murex Test Automation Specialist",
+"company": "emagine Polska",
+"url": "https://justjoin.it/job-offer/emagine-polska-murex-test-automation-specialist-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "1 000–1 160 PLN/day b2b",
+"seniority": "senior",
+"skills": [
+"Murex",
+"SQL",
+"Automatyzacja testów (QA)"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": 145.0,
+"office_days": 1.0,
+"why": "офис ~1 дн/мес · ~145 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:8222db98-7076-45c5-ab80-eb4a2c6ce692",
+"source": "justjoin",
+"title": "Starszy Ekspert ds. Automatyzacji Testów Murex MXTest ",
+"company": "emagine Polska",
+"url": "https://justjoin.it/job-offer/emagine-polska-starszy-ekspert-ds-automatyzacji-testow-murex-mxtest--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Data analysis",
+"Documentation",
+"Linux",
+"PL/SQL",
+"SQL",
+"XML",
+"Test Cases",
+"Test Data",
+"CI/CD",
+"Testing"
+],
+"contracts": [
+"any"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": 1.0,
+"why": "офис ~1 дн/мес · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501367121",
+"source": "linkedin",
+"title": "Lead QA Automation",
+"company": "Luxoft",
+"url": "https://www.linkedin.com/jobs/view/4501367121",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Luxoft — клиент: инвестбанк (Investment Bank IT, Agency Trading — Market Engineering; банк не назван): «Senior QA Automation Engineer (Java)» · Откликнулся · CV Java classic · строка 89",
+"⚠️ Luxoft (DXC) — клиент: международный хедж-фонд top-tier (торговая платформа с нуля) · другая роль Luxoft — строка 89 (Java classic, 04.11): «Senior Software Developer in Test (Java/Linux)» · Техническое · CV Java classic · строка 131"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500144347",
+"source": "linkedin",
+"title": ".NET QA Engineer - Part time",
+"company": "act digital EMEA - Alter Solutions",
+"url": "https://www.linkedin.com/jobs/view/4500144347",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · C#"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
