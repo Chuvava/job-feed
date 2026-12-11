@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-10",
-"last_batch": "2026-12-11 15",
+"last_batch": "2026-12-11 18",
 "items": [
 {
 "job": {
@@ -540,7 +540,7 @@
 "office_days": null,
 "why": "hybrid · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Nexio Management — клиент из энергетики: «Test Automation Engineer – SAP IS-U / Tricentis Tosca» · Откликнулся · CV Java classic · строка 33",
 "⚠️ Nexio Management — клиент: банк (электронный банкинг для институциональных клиентов) · другая роль Nexio — строка 33: «Senior Tester Automatyzujący» · Откликнулся · CV Java classic · строка 108"
@@ -568,7 +568,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/Python/TS"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -593,7 +593,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/Python"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -622,6 +622,158 @@
 "notes": [
 "⚠️ Soflab: «Test Automation Developer (Java, Selenium)» · Закрыто · строка 142"
 ]
+},
+{
+"job": {
+"id": "justjoin:7cc6211c-6e3f-4e73-b2ab-c536fa9699a7",
+"source": "justjoin",
+"title": "Tester / Testerka Oprogramowania",
+"company": "Sorigo",
+"url": "https://justjoin.it/job-offer/sorigo-tester-testerka-oprogramowania-warszawa-testing-470d759e",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Testowanie oprogramowania",
+"Testy funkcjonalne",
+"testy niefunkcjonalne",
+"Testy integracyjne",
+"testy akceptacyjne",
+"testy wydajnościowe",
+"testy bezpieczeństwa",
+"Automatyzacja testów",
+"Certyfikat ISTQB"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:347d5bf7-142a-423c-b0e4-7e76f77d1a88",
+"source": "justjoin",
+"title": "Tester Automatyzujący (Senior)",
+"company": "SOFLAB TECHNOLOGY",
+"url": "https://justjoin.it/job-offer/soflab-technology-tester-automatyzujacy-senior--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "165–185 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Automatyzacja testów",
+"Playwright",
+"Java",
+"REST API",
+"SOAP",
+"RestAssured",
+"Postman",
+"CI/CD",
+"SQL",
+"Apache Kafka"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "A",
+"score": 22,
+"rate": 185.0,
+"office_days": null,
+"why": "remote · ~185 PLN/ч · Java"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4500181190",
+"source": "linkedin",
+"title": "Senior QA Automation Engineer - Consumer",
+"company": "Kraken",
+"url": "https://www.linkedin.com/jobs/view/4500181190",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501367891",
+"source": "linkedin",
+"title": "Senior II Software Development Engineer in Test",
+"company": "Akamai Technologies",
+"url": "https://www.linkedin.com/jobs/view/4501367891",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Akamai Technologies (продуктовая, США) — Akamai Cloud / Compute (бывш. Linode), управление IP-адресами в облаке: «Senior Software Development Engineer in Test - Remote Poland» · Откликнулся · CV C# classic · строка 103"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500171353",
+"source": "linkedin",
+"title": "JR-229583 Senior SAP Test Automation Engineer",
+"company": "Customertimes",
+"url": "https://www.linkedin.com/jobs/view/4500171353",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
