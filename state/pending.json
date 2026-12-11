@@ -508,6 +508,120 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:bc90ea51-8b76-4bed-8ff2-331b7feeb516",
+"source": "justjoin",
+"title": "Senior Automation Tester (Playwright / Java) (k/m/n)",
+"company": "Nexio Management Sp. z o. o.",
+"url": "https://justjoin.it/job-offer/nexio-management-sp-z-o-o--senior-automation-tester-playwright-java-k-m-n--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Java",
+"Playwright",
+"Microsoft SQL",
+"REST API",
+"CI/CD"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 15,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ Nexio Management — клиент из энергетики: «Test Automation Engineer – SAP IS-U / Tricentis Tosca» · Откликнулся · CV Java classic · строка 33",
+"⚠️ Nexio Management — клиент: банк (электронный банкинг для институциональных клиентов) · другая роль Nexio — строка 33: «Senior Tester Automatyzujący» · Откликнулся · CV Java classic · строка 108"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4500160463",
+"source": "linkedin",
+"title": "QA Automation Engineer/AI Testing Specialist",
+"company": "UNIQA Polska",
+"url": "https://www.linkedin.com/jobs/view/4500160463",
+"location": "Warsaw Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/Python/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501370616",
+"source": "linkedin",
+"title": "SDET III",
+"company": "Vonage",
+"url": "https://www.linkedin.com/jobs/view/4501370616",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501363994",
+"source": "linkedin",
+"title": "Tester Automatyzujący (Senior)",
+"company": "Soflab",
+"url": "https://www.linkedin.com/jobs/view/4501363994",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Soflab: «Test Automation Developer (Java, Selenium)» · Закрыто · строка 142"
+]
 }
 ]
 }
