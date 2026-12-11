@@ -26,6 +26,94 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:0fc7c9a0-d5a7-4f96-9612-36bb03b7da87",
+"source": "justjoin",
+"title": "Senior QA Automation Engineer (hybrid from Cracow)",
+"company": "YourITeams",
+"url": "https://justjoin.it/job-offer/youriteams-senior-qa-automation-engineer-hybrid-from-cracow--krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "18 400–20 795 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Playwright",
+"Selenium",
+"Java"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 15,
+"rate": 123.7797619047619,
+"office_days": null,
+"why": "hybrid · ~124 PLN/ч · Java"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:qa-engineer-fixed-income-trading-vistulo-for-a-major-n-american-bank-Remote",
+"source": "nofluff",
+"title": "QA Engineer (Fixed Income Trading)",
+"company": "Vistulo (for a major N. American bank)",
+"url": "https://nofluffjobs.com/pl/job/qa-engineer-fixed-income-trading-vistulo-for-a-major-n-american-bank-remote",
+"location": "Barcelona, Bucharest, Gdańsk, Katowice, Kraków, Lublin, Madryt, Poznań, Rzeszów,",
+"workplace": "remote",
+"salary": "30 240–36 960 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Java",
+"Capital markets",
+"FX",
+"Swift"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "A",
+"score": 13,
+"rate": 220.0,
+"office_days": null,
+"why": "remote · ~220 PLN/ч · Java"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501312870",
+"source": "linkedin",
+"title": "Business Process Automation Specialist | f/m/d",
+"company": "ERGO",
+"url": "https://www.linkedin.com/jobs/view/4501312870",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
