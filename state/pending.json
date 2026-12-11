@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-10",
-"last_batch": "2026-12-11 12",
+"last_batch": "2026-12-11 15",
 "items": [
 {
 "job": {
@@ -265,7 +265,7 @@
 "office_days": 1.0,
 "why": "офис ~1 дн/мес · ~145 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -356,8 +356,43 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · C#"
 },
-"shown": false,
+"shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:04b0be55-1072-4a1f-8177-2d74f213cc18",
+"source": "justjoin",
+"title": "Test Automation Engineer (Systemy KYC)",
+"company": "ALTEN Polska",
+"url": "https://justjoin.it/job-offer/alten-polska-test-automation-engineer-systemy-kyc--warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Java",
+"Selenium"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · Java"
+},
+"shown": true,
+"notes": [
+"⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
+"⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
+"⚠️ ALTEN Polska — клиент не назван (внедрение автоматизации на ещё неавтоматизированные приложения): «Senior Test Automation Engineer — ref. 24603» · Откликнулся · CV Java — For ALTEN · строка 92"
+]
 }
 ]
 }
