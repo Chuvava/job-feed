@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-10",
-"last_batch": "2026-12-11 9",
+"last_batch": "2026-12-11 12",
 "items": [
 {
 "job": {
@@ -55,7 +55,7 @@
 "office_days": null,
 "why": "hybrid · ~124 PLN/ч · Java"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -98,6 +98,56 @@
 "company": "ERGO",
 "url": "https://www.linkedin.com/jobs/view/4501312870",
 "location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4492169873",
+"source": "linkedin",
+"title": "Senior Software Development Engineer in Test (SDET)",
+"company": "Backbase",
+"url": "https://www.linkedin.com/jobs/view/4492169873",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-11"
+},
+"priority": {
+"tier": "B",
+"score": 18,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4500126438",
+"source": "linkedin",
+"title": "QA Engineer",
+"company": "Smart Pension",
+"url": "https://www.linkedin.com/jobs/view/4500126438",
+"location": "Cracow, Małopolskie, Poland",
 "workplace": "",
 "salary": "",
 "seniority": "",
