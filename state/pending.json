@@ -1,34 +1,5 @@
 {
-"last_digest": "2026-12-11",
-"last_batch": "2026-12-12 18",
-"items": [
-{
-"job": {
-"id": "linkedin:li-4491948325",
-"source": "linkedin",
-"title": "Tester Automatyzujący (Flutter) - Warszawa (Mazowieckie), Polska K/M",
-"company": "Astek",
-"url": "https://www.linkedin.com/jobs/view/4491948325",
-"location": "Warsaw, Mazowieckie, Poland",
-"workplace": "",
-"salary": "",
-"seniority": "",
-"skills": [],
-"contracts": [],
-"published": "2026-12-12"
-},
-"priority": {
-"tier": "B",
-"score": 11,
-"rate": null,
-"office_days": null,
-"why": "формат ? · ставка не указана · Java/Python/JS"
-},
-"shown": true,
-"notes": [
-"⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
-"⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
-]
-}
-]
+"last_digest": "2026-12-12",
+"last_batch": "2026-12-12 21",
+"items": []
 }
