@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-11",
-"last_batch": "2026-12-12 15",
+"last_batch": "2026-12-12 18",
 "items": [
 {
 "job": {
@@ -24,7 +24,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/Python/JS"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
 "⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
