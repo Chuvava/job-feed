@@ -311,6 +311,81 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501233681",
+"source": "linkedin",
+"title": "QA Engineer – rozwiązania AI (K/M)",
+"company": "Interia.pl Group",
+"url": "https://www.linkedin.com/jobs/view/4501233681",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499989558",
+"source": "linkedin",
+"title": "RPA Developer / Specjalista ds. Automatyzacji Procesów Biznesowych",
+"company": "Value Finance - Zewnętrzny CFO i Księgowość",
+"url": "https://www.linkedin.com/jobs/view/4499989558",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501934738",
+"source": "linkedin",
+"title": "Power Automate Developers (20448)",
+"company": "iXceed Solutions",
+"url": "https://www.linkedin.com/jobs/view/4501934738",
+"location": "Warsaw Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · C#/JS"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
