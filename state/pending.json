@@ -547,6 +547,81 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4502208596",
+"source": "linkedin",
+"title": "Senior Test Automation Engineer (.NET / C#, Playwright)",
+"company": "Software Mind",
+"url": "https://www.linkedin.com/jobs/view/4502208596",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 15,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · C#"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501999721",
+"source": "linkedin",
+"title": "Pricing Associate, Data & Automation",
+"company": "Vialto Poland",
+"url": "https://www.linkedin.com/jobs/view/4501999721",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4492389699",
+"source": "linkedin",
+"title": "Senior_ka do spraw Automatyzacji Procesów Biznesowych w zespole technologicznym - EY Advantage",
+"company": "EY",
+"url": "https://www.linkedin.com/jobs/view/4492389699",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
