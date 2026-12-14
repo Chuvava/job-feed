@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-13",
-"last_batch": "2026-12-14 12",
+"last_batch": "2026-12-14 15",
 "items": [
 {
 "job": {
@@ -197,6 +197,117 @@
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:469ffaf7-7989-41eb-823c-e1577559725c",
+"source": "justjoin",
+"title": "Software Quality Engineer ID105571",
+"company": "AgileEngine",
+"url": "https://justjoin.it/job-offer/agileengine-software-quality-engineer-id105571-krakow-testing",
+"location": "Kraków, Warszawa, Poznań, Gdańsk, Wrocław",
+"workplace": "remote",
+"salary": "4 775–6 257 USD/mo b2b",
+"seniority": "senior",
+"skills": [
+"Python",
+"pytest",
+"SQL",
+"Linux",
+"Postman",
+"Bruno",
+"Jenkins",
+"Jira",
+"JQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": 137.8029761904762,
+"office_days": null,
+"why": "remote · ~138 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:f70b9de6-c195-4a71-9746-5be81d7bd8e4",
+"source": "justjoin",
+"title": "Test Engineer ID105571",
+"company": "AgileEngine",
+"url": "https://justjoin.it/job-offer/agileengine-test-engineer-id105571-krakow-testing",
+"location": "Kraków, Warszawa, Poznań, Gdańsk, Wrocław",
+"workplace": "remote",
+"salary": "4 775–6 257 USD/mo b2b",
+"seniority": "senior",
+"skills": [
+"Python",
+"pytest",
+"SQL",
+"Linux",
+"Postman",
+"Bruno",
+"Jenkins",
+"Jira",
+"JQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": 137.8029761904762,
+"office_days": null,
+"why": "remote · ~138 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:a28365c9-5c9e-4c96-be6e-aa7de2c583d4",
+"source": "justjoin",
+"title": "QA Engineer ID105571",
+"company": "AgileEngine",
+"url": "https://justjoin.it/job-offer/agileengine-qa-engineer-id105571-krakow-testing",
+"location": "Kraków, Warszawa, Poznań, Gdańsk, Wrocław",
+"workplace": "remote",
+"salary": "4 775–6 257 USD/mo b2b",
+"seniority": "senior",
+"skills": [
+"Python",
+"pytest",
+"SQL",
+"Linux",
+"Postman",
+"Bruno",
+"Jenkins",
+"Jira",
+"JQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": 137.8029761904762,
+"office_days": null,
+"why": "remote · ~138 PLN/ч · Python"
 },
 "shown": false,
 "notes": []
