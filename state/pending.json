@@ -26,6 +26,41 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:e5d06741-6ff3-4e6a-bc5a-33c78b13f56c",
+"source": "justjoin",
+"title": "QA Automation Engineer",
+"company": "Travelplanet.pl x Wakacje.pl",
+"url": "https://justjoin.it/job-offer/travelplanet-pl-x-wakacje-pl-qa-automation-engineer-wroclaw-testing",
+"location": "Wrocław",
+"workplace": "remote",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Automatyzacja testów (QA)",
+"Playwright",
+"TypeScript",
+"CI/CD",
+"Postman",
+"Testowanie API"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · TS"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
