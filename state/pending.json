@@ -386,6 +386,42 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:20256cd6-8d22-446a-9c46-5a4008750afb",
+"source": "justjoin",
+"title": "QA Engineer (Automation Focus)",
+"company": "Primaris Services Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/primaris-services-sp-z-o-o--qa-engineer-automation-focus--warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "70–90 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Postman",
+"Jira",
+"Playwright",
+"CI/CD",
+"Testowanie API",
+"Python",
+"Jenkins",
+"Selenium"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": 90.0,
+"office_days": null,
+"why": "remote · ~90 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
