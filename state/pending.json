@@ -61,6 +61,145 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:44bbb557-bc6b-45ba-b556-bfe407e38b38",
+"source": "justjoin",
+"title": "Load Test Engineer ID104906",
+"company": "AgileEngine",
+"url": "https://justjoin.it/job-offer/agileengine-load-test-engineer-id104906-krakow-testing",
+"location": "Kraków, Warszawa, Poznań, Gdańsk, Wrocław",
+"workplace": "remote",
+"salary": "4 775–6 257 USD/mo b2b",
+"seniority": "senior",
+"skills": [
+"K6",
+"Grafana",
+"JavaScript",
+"REST API",
+"Docker",
+"Kubernetes",
+"SQL",
+"Jenkins",
+"GitHub Actions",
+"Gitlab CI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": 137.8029761904762,
+"office_days": null,
+"why": "remote · ~138 PLN/ч · JS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:6f03ec7d-4f57-4254-b6c2-f1e9e18fcbb2",
+"source": "justjoin",
+"title": "Performance QA Engineer ID104906",
+"company": "AgileEngine",
+"url": "https://justjoin.it/job-offer/agileengine-performance-qa-engineer-id104906-krakow-testing",
+"location": "Kraków, Warszawa, Poznań, Gdańsk, Wrocław",
+"workplace": "remote",
+"salary": "4 775–6 257 USD/mo b2b",
+"seniority": "senior",
+"skills": [
+"K6",
+"Grafana",
+"JavaScript",
+"REST API",
+"Docker",
+"Kubernetes",
+"SQL",
+"Jenkins",
+"GitHub Actions",
+"Gitlab CI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": 137.8029761904762,
+"office_days": null,
+"why": "remote · ~138 PLN/ч · JS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:ff6b0ab8-586a-47e7-89e2-2b9fbf8919f7",
+"source": "justjoin",
+"title": "Performance Test Engineer ID104906",
+"company": "AgileEngine",
+"url": "https://justjoin.it/job-offer/agileengine-performance-test-engineer-id104906-krakow-testing",
+"location": "Kraków, Warszawa, Poznań, Gdańsk, Wrocław",
+"workplace": "remote",
+"salary": "4 775–6 257 USD/mo b2b",
+"seniority": "senior",
+"skills": [
+"K6",
+"Grafana",
+"JavaScript",
+"REST API",
+"Docker",
+"Kubernetes",
+"SQL",
+"Jenkins",
+"GitHub Actions",
+"Gitlab CI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": 137.8029761904762,
+"office_days": null,
+"why": "remote · ~138 PLN/ч · JS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4499980484",
+"source": "linkedin",
+"title": "QA Engineer (German Speaking)",
+"company": "Innowise",
+"url": "https://www.linkedin.com/jobs/view/4499980484",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-14"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
