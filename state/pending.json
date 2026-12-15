@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-14",
-"last_batch": "2026-12-15 9",
+"last_batch": "2026-12-15 12",
 "items": [
 {
 "job": {
@@ -118,7 +118,7 @@
 "office_days": null,
 "why": "hybrid · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Jit Team — клиент: один из крупнейших банков PL (по описанию: первая кредитка в Польше, конто по селфи — вероятно Bank Pekao, как у Experis строка 62): «Tester automatyzujący Senior» · Откликнулся · CV Java classic · строка 69",
 "⚠️ Jit Team — клиент: крупнейший норвежский финансовый провайдер (Jit — premier partner в PL, вероятно DNB) · ⚠️ похоже, тот же проект, что у Optiveum (95) и Clurgo (99): «Senior Automation Tester C# (.NET 8)» · Откликнулся · CV C# classic · строка 100"
@@ -170,6 +170,56 @@
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · Java/Python"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501447925",
+"source": "linkedin",
+"title": "Senior Test Automation Engineer / Technical Lead",
+"company": "Aviva",
+"url": "https://www.linkedin.com/jobs/view/4501447925",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4500705146",
+"source": "linkedin",
+"title": "🚀 Software & Automation Developer",
+"company": "Value Finance - Zewnętrzny CFO i Księgowość",
+"url": "https://www.linkedin.com/jobs/view/4500705146",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
 },
 "shown": false,
 "notes": []
