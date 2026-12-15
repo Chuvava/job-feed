@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-14",
-"last_batch": "2026-12-15 12",
+"last_batch": "2026-12-15 15",
 "items": [
 {
 "job": {
@@ -146,7 +146,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -246,7 +246,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -296,7 +296,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -317,6 +317,65 @@
 "priority": {
 "tier": "B",
 "score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:eb4af4bd-6806-49e4-a1f1-08b72b4d74fb",
+"source": "justjoin",
+"title": "Automation Test Engineer",
+"company": "dotLinkers",
+"url": "https://justjoin.it/job-offer/dotlinkers-automation-test-engineer-krakow-testing",
+"location": "Kraków, Warszawa, Gdańsk, Wrocław, Katowice",
+"workplace": "remote",
+"salary": "2 300–2 600 GBP/mo b2b; 2 300–2 600 GBP/mo permanent",
+"seniority": "mid",
+"skills": [
+"Playwright",
+"TypeScript",
+"JavaScript"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": 75.83333333333334,
+"office_days": null,
+"why": "remote · ~76 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": [
+"⚠️ dotLinkers (агентство) — клиент: польская IT-компания (системы для финансового и публичного сектора): «QA Automation Engineer» · Откликнулся · CV Java classic · строка 110"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4493689211",
+"source": "linkedin",
+"title": "BIM Specialist / BIM Automation Specialist",
+"company": "Jacobs",
+"url": "https://www.linkedin.com/jobs/view/4493689211",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 5,
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
