@@ -1,5 +1,94 @@
 {
 "last_digest": "2026-12-14",
-"last_batch": "2026-12-14 21",
-"items": []
+"last_batch": "2026-12-15 9",
+"items": [
+{
+"job": {
+"id": "nofluff:data-test-automation-engineer-capgemini-polska-Poznań",
+"source": "nofluff",
+"title": "Data Test Automation Engineer",
+"company": "Capgemini Polska Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/data-test-automation-engineer-capgemini-polska-poznan",
+"location": "Kraków, Poznań, Wrocław",
+"workplace": "hybrid",
+"salary": "?–? None/mo permanent",
+"seniority": "Senior",
+"skills": [
+"Python",
+"ETL"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "C",
+"score": 2,
+"rate": null,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ставка не указана · Python · только UoP"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:data-tester-capgemini-polska-Poznań",
+"source": "nofluff",
+"title": "Data Tester",
+"company": "Capgemini Polska Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/data-tester-capgemini-polska-poznan",
+"location": "Kraków, Poznań, Wrocław",
+"workplace": "hybrid",
+"salary": "?–? None/mo permanent",
+"seniority": "Senior",
+"skills": [
+"Databricks"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ставка не указана · язык ? · только UoP"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:etl-tester-capgemini-polska-Poznań",
+"source": "nofluff",
+"title": "ETL Tester",
+"company": "Capgemini Polska Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/etl-tester-capgemini-polska-poznan",
+"location": "Kraków, Poznań, Wrocław",
+"workplace": "hybrid",
+"salary": "?–? None/mo permanent",
+"seniority": "Senior",
+"skills": [
+"ETL"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ставка не указана · язык ? · только UoP"
+},
+"shown": true,
+"notes": []
+}
+]
 }
