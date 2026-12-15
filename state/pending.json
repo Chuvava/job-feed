@@ -248,6 +248,81 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4502659821",
+"source": "linkedin",
+"title": "Lead AQA Engineer (Python and C++)",
+"company": "Reppls (Techstars '24)",
+"url": "https://www.linkedin.com/jobs/view/4502659821",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "C",
+"score": 1,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4502658705",
+"source": "linkedin",
+"title": "Inżynierka/Inżynier Automatyzacji Testów (Test Automation Engineer)",
+"company": "Polish Power Exchange (TGE)",
+"url": "https://www.linkedin.com/jobs/view/4502658705",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4493907257",
+"source": "linkedin",
+"title": "Senior Test Engineer (m/f/d)",
+"company": "Aras Corporation",
+"url": "https://www.linkedin.com/jobs/view/4493907257",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
