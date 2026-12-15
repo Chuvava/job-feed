@@ -382,6 +382,102 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:98b496d7-4ba6-4fdc-a04e-7b2a923223e8",
+"source": "justjoin",
+"title": "Tester Automatyzujący (Sektor Publiczny: ochrona zdrowia)",
+"company": "Britenet",
+"url": "https://justjoin.it/job-offer/britenet-tester-automatyzujacy-sektor-publiczny-ochrona-zdrowia--lublin-testing",
+"location": "Lublin, Kielce, Białystok, Warszawa",
+"workplace": "remote",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Testowanie oprogramowania",
+"Automatyzacja testów",
+"Selenium WebDriver",
+"SQL",
+"Jira",
+"Xray",
+"SoapUI",
+"Postman",
+"Branża medyczna"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "nofluff:senior-test-automation-engineer-avenga-agencja-pracy-nr-kraz-8448-Gdańsk",
+"source": "nofluff",
+"title": "Senior Test Automation Engineer",
+"company": "AVENGA (Agencja Pracy, nr KRAZ: 8448)",
+"url": "https://nofluffjobs.com/pl/job/senior-test-automation-engineer-avenga-agencja-pracy-nr-kraz-8448-gdansk",
+"location": "Gdańsk, Gdynia, Warszawa",
+"workplace": "hybrid",
+"salary": "16 800–21 000 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Java",
+"JUnit",
+"REST",
+"SOAP"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "C",
+"score": 13,
+"rate": 125.0,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ~125 PLN/ч · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ AVENGA (Agencja Pracy, nr KRAZ: 8448): «Tester automatyzujący» · Контакт · CV C# classic · строка 24"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4493699143",
+"source": "linkedin",
+"title": "Senior Automation QA Engineer (Python / Cloud Infrastructure)",
+"company": "Acronis",
+"url": "https://www.linkedin.com/jobs/view/4493699143",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "C",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
