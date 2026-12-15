@@ -478,6 +478,63 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:7ecb6a31-65e4-4c62-b5ea-0eecd894388d",
+"source": "justjoin",
+"title": "QA Automation Engineer (Python)",
+"company": "PEOPLEMORE P.S.A.",
+"url": "https://justjoin.it/job-offer/peoplemore-p-s-a--qa-automation-engineer-python--krakow-testing-933803b9",
+"location": "Kraków, Warszawa, Poznań, Wrocław, Gdańsk",
+"workplace": "remote",
+"salary": "90–110 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Testowanie",
+"Automatyzacja testów",
+"Python",
+"CI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": 110.0,
+"office_days": null,
+"why": "remote · ~110 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4502693826",
+"source": "linkedin",
+"title": "IP Automation Engineer",
+"company": "ipracujzdalnie.pl",
+"url": "https://www.linkedin.com/jobs/view/4502693826",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
