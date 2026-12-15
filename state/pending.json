@@ -89,6 +89,90 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:cc49d3cc-f32b-418d-9a5e-755cca46f97c",
+"source": "justjoin",
+"title": "Senior Test Automation Engineer (Java)",
+"company": "Jit Team",
+"url": "https://justjoin.it/job-offer/jit-team-senior-test-automation-engineer-java--gdansk-testing",
+"location": "Gdańsk, Gdynia, Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Java",
+"REST",
+"SOAP"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ Jit Team — клиент: один из крупнейших банков PL (по описанию: первая кредитка в Польше, конто по селфи — вероятно Bank Pekao, как у Experis строка 62): «Tester automatyzujący Senior» · Откликнулся · CV Java classic · строка 69",
+"⚠️ Jit Team — клиент: крупнейший норвежский финансовый провайдер (Jit — premier partner в PL, вероятно DNB) · ⚠️ похоже, тот же проект, что у Optiveum (95) и Clurgo (99): «Senior Automation Tester C# (.NET 8)» · Откликнулся · CV C# classic · строка 100"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4502617887",
+"source": "linkedin",
+"title": "Software Engineering Leader - Digital Automation",
+"company": "IKEA",
+"url": "https://www.linkedin.com/jobs/view/4502617887",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4491795751",
+"source": "linkedin",
+"title": "Data Platform Engineer (GCP & FinOPS) - Automation and Innovation Department",
+"company": "T-Mobile Polska",
+"url": "https://www.linkedin.com/jobs/view/4491795751",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-15"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java/Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
