@@ -263,6 +263,42 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:d89f1379-4903-4dba-8759-b164da0254d5",
+"source": "justjoin",
+"title": "Senior Tester - Veeva Quality Vault",
+"company": "Link Group",
+"url": "https://justjoin.it/job-offer/link-group-senior-tester---veeva-quality-vault-warszawa-testing",
+"location": "Warszawa, Wrocław, Poznań, Kraków, Gdańsk",
+"workplace": "remote",
+"salary": "110–120 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"QMS",
+"AI testing",
+"Veeva Quality Vault",
+"AQM",
+"UAT"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": 120.0,
+"office_days": null,
+"why": "remote · ~120 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Link Group (агентство) — клиент из финансов / фондовой биржи: «Senior Test Automation Engineer» · Закрыто · CV C# classic (For Link Group) · строка 38",
+"⚠️ Link Group (агентство) · другая роль Link Group — строка 38 (октябрь, закрыто): «Senior QA Automation Engineer (Java/Groovy, Selenium; ускорение тестов 16ч → 4ч, Jenkins → GitHub Actions)» · Откликнулся · CV Java classic · строка 152"
+]
 }
 ]
 }
