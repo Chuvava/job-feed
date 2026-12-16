@@ -63,6 +63,94 @@
 "⚠️ ITFS (агентство) — клиент: банк, транзакционный сервис для институциональных клиентов · ⚠️ похоже, тот же проект, что у Nexio (строка 108) · другая роль ITFS — строка 75: «Tester Automatyzujący (P3776)» · Откликнулся · CV Java classic · строка 109",
 "⚠️ ITFS (агентство) — клиент: PKO BP (системы для ипотечных продуктов, запрос ZOB-3281) · ⚠️ в PKO BP уже представлен через RITS (строка 117, ZOB-3197) и в процессе GFT (строка 80) — ITFS подтвердила, что разные ZOB не конфликтуют · другие роли ITFS — строки 74, 109: «Senior Tester Automatyzujący (Playwright + Java, backend)» · HR · CV Java classic (For ITFS) · строка 154"
 ]
+},
+{
+"job": {
+"id": "justjoin:130737dc-e14e-4bbf-8e54-5f6cc4dd9d0f",
+"source": "justjoin",
+"title": "QA/Test Automation Engineer with Data experience",
+"company": "Formula5",
+"url": "https://justjoin.it/job-offer/formula5-qa-test-automation-engineer-with-data-experience-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Test Automation",
+"Claude Code",
+"Codex",
+"Cursor",
+"AI Tooling",
+"Git",
+"CI/CD",
+"Python",
+"Bash",
+"Powershell"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501181045",
+"source": "linkedin",
+"title": "Senior Automation Test Engineer – Security Software",
+"company": "ESET",
+"url": "https://www.linkedin.com/jobs/view/4501181045",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4494164000",
+"source": "linkedin",
+"title": "QA Automation Engineer - Aerospace – m/f/d",
+"company": "Honeywell Aerospace",
+"url": "https://www.linkedin.com/jobs/view/4494164000",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
