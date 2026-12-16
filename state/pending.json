@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-15",
-"last_batch": "2026-12-16 15",
+"last_batch": "2026-12-16 18",
 "items": [
 {
 "job": {
@@ -181,7 +181,7 @@
 "office_days": null,
 "why": "hybrid · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
 "⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
@@ -294,7 +294,7 @@
 "office_days": null,
 "why": "remote · ~120 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Link Group (агентство) — клиент из финансов / фондовой биржи: «Senior Test Automation Engineer» · Закрыто · CV C# classic (For Link Group) · строка 38",
 "⚠️ Link Group (агентство) · другая роль Link Group — строка 38 (октябрь, закрыто): «Senior QA Automation Engineer (Java/Groovy, Selenium; ускорение тестов 16ч → 4ч, Jenkins → GitHub Actions)» · Откликнулся · CV Java classic · строка 152"
@@ -322,7 +322,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Luxoft — клиент: инвестбанк (Investment Bank IT, Agency Trading — Market Engineering; банк не назван): «Senior QA Automation Engineer (Java)» · Откликнулся · CV Java classic · строка 89",
 "⚠️ Luxoft (DXC) — клиент: международный хедж-фонд top-tier (торговая платформа с нуля) · другая роль Luxoft — строка 89 (Java classic, 04.11): «Senior Software Developer in Test (Java/Linux)» · Техническое · CV Java classic · строка 131"
@@ -405,6 +405,62 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4503205945",
+"source": "linkedin",
+"title": "Senior Software Development Engineer in Test",
+"company": "Akamai Technologies",
+"url": "https://www.linkedin.com/jobs/view/4503205945",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Akamai Technologies (продуктовая, США) — Akamai Cloud / Compute (бывш. Linode), управление IP-адресами в облаке: «Senior Software Development Engineer in Test - Remote Poland» · Откликнулся · CV C# classic · строка 103"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4502160429",
+"source": "linkedin",
+"title": "Senior Python SDET IRC310338",
+"company": "GlobalLogic",
+"url": "https://www.linkedin.com/jobs/view/4502160429",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ GlobalLogic: «Lead AQA Engineer (.NET, Azure — nice to have)» · Контакт · строка 4",
+"⚠️ GlobalLogic — клиент: канадский телеком (IoT / Smart Home, E2E-автоматизация): «QA/AQA Middle Engineer (Java) IRC306262» · Откликнулся · CV Java classic · строка 88",
+"⚠️ GlobalLogic: «Software Architect in Test IRC308642» · Закрыто · строка 164"
+]
 }
 ]
 }
