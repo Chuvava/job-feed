@@ -151,6 +151,118 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:3127dc05-69e0-4f53-84bd-0118d28c7876",
+"source": "justjoin",
+"title": "Test Automation Engineer",
+"company": "ALTEN Polska",
+"url": "https://justjoin.it/job-offer/alten-polska-test-automation-engineer-warszawa-testing-3b9f6955",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Gherkin",
+"Cucumber",
+"Allure"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
+"⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
+"⚠️ ALTEN Polska — клиент не назван (внедрение автоматизации на ещё неавтоматизированные приложения): «Senior Test Automation Engineer — ref. 24603» · Откликнулся · CV Java — For ALTEN · строка 92"
+]
+},
+{
+"job": {
+"id": "justjoin:966de389-0899-427f-960c-0bd4e634a51b",
+"source": "justjoin",
+"title": "Test Automation",
+"company": "JobNonStop",
+"url": "https://justjoin.it/job-offer/jobnonstop-test-automation-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "85–105 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Testy regresji",
+"Automatyzacja testów (QA)",
+"Jira",
+"SQL",
+"Python",
+"Testowanie API",
+"Testy funkcjonalne",
+"Testy integracyjne",
+"Testy manualne",
+"REST API"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": 105.0,
+"office_days": null,
+"why": "hybrid · ~105 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:320de8ff-7755-4e3c-8761-d0d2eefa3881",
+"source": "justjoin",
+"title": "Tester Automatyczny",
+"company": "JobNonStop",
+"url": "https://justjoin.it/job-offer/jobnonstop-tester-automatyczny-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "85–105 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Testowanie API",
+"Testy regresji",
+"Automatyzacja testów (QA)",
+"Jira",
+"Testy integracyjne",
+"Testy funkcjonalne",
+"Python",
+"testy wydajnościowe",
+"REST API",
+"Zapewnienie jakości (QA)"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "C",
+"score": 0,
+"rate": 105.0,
+"office_days": null,
+"why": "hybrid · ~105 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
