@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-15",
-"last_batch": "2026-12-16 9",
+"last_batch": "2026-12-16 12",
 "items": [
 {
 "job": {
@@ -27,6 +27,41 @@
 "shown": false,
 "notes": [
 "⚠️ PeopleMore — проект партнёра, клиент в Омане: «QA / Integration Test Engineer» · Откликнулся · CV C# classic · строка 52"
+]
+},
+{
+"job": {
+"id": "justjoin:2a755d9f-353a-4630-b8f5-3bb27f0e1166",
+"source": "justjoin",
+"title": "Agent Evaluation Tester",
+"company": "ITFS",
+"url": "https://justjoin.it/job-offer/itfs-agent-evaluation-tester-krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "140–175 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"AI Builder",
+"Python",
+"pytest"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "C",
+"score": 2,
+"rate": 175.0,
+"office_days": null,
+"why": "hybrid · ~175 PLN/ч · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ ITFS (агентство) — клиент не назван: «Senior QA Automation Engineer» · Откликнулся · CV Java classic · строка 74",
+"⚠️ ITFS (агентство) — клиент: банк, транзакционный сервис для институциональных клиентов · ⚠️ похоже, тот же проект, что у Nexio (строка 108) · другая роль ITFS — строка 75: «Tester Automatyzujący (P3776)» · Откликнулся · CV Java classic · строка 109",
+"⚠️ ITFS (агентство) — клиент: PKO BP (системы для ипотечных продуктов, запрос ZOB-3281) · ⚠️ в PKO BP уже представлен через RITS (строка 117, ZOB-3197) и в процессе GFT (строка 80) — ITFS подтвердила, что разные ZOB не конфликтуют · другие роли ITFS — строки 74, 109: «Senior Tester Automatyzujący (Playwright + Java, backend)» · HR · CV Java classic (For ITFS) · строка 154"
 ]
 }
 ]
