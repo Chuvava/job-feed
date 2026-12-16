@@ -1,5 +1,31 @@
 {
 "last_digest": "2026-12-16",
 "last_batch": "2026-12-16 21",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4502193490",
+"source": "linkedin",
+"title": "Test Automation Engineer (Java)",
+"company": "Onwelo",
+"url": "https://www.linkedin.com/jobs/view/4502193490",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-16"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": false,
+"notes": []
+}
+]
 }
