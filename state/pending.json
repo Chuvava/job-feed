@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-16",
-"last_batch": "2026-12-17 12",
+"last_batch": "2026-12-17 15",
 "items": [
 {
 "job": {
@@ -308,7 +308,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -381,6 +381,69 @@
 "why": "remote · ~100 PLN/ч · язык ?"
 },
 "shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:04e50396-bced-4859-9250-8cce6eebd670",
+"source": "justjoin",
+"title": "Tester oprogramowania C++",
+"company": "Software Interactive Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/software-interactive-sp-z-o-o--tester-oprogramowania-c--gliwice-testing",
+"location": "Gliwice",
+"workplace": "remote",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"ISTQB Foundation Level (CTFL)",
+"Testowanie oprogramowania",
+"Projektowanie przypadków testowych",
+"Przygotowywanie danych testowych",
+"testowanie manualne",
+"analiza logów"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:745e5a6c-b315-4fae-90df-eeb506990738",
+"source": "justjoin",
+"title": "Senior Software Development Engineer in Test (SDET) – C# / .NET",
+"company": "Ready4S",
+"url": "https://justjoin.it/job-offer/ready4s-senior-software-development-engineer-in-test-sdet---c-net-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "170–210 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Automatyzacja testów (QA)"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 13,
+"rate": 210.0,
+"office_days": null,
+"why": "hybrid · ~210 PLN/ч · C#"
+},
+"shown": true,
 "notes": []
 }
 ]
