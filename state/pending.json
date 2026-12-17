@@ -653,6 +653,31 @@
 "⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
 "⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4503724523",
+"source": "linkedin",
+"title": "Automation Analytics Solutions Architect",
+"company": "ABB",
+"url": "https://www.linkedin.com/jobs/view/4503724523",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
