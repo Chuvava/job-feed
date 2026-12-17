@@ -310,6 +310,78 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:29b6eb0c-2ba9-463a-a98a-e4c3578a4d91",
+"source": "justjoin",
+"title": "Tester (k/m)",
+"company": "Lumicode Sp. z o.o. (Pentacomp Group)",
+"url": "https://justjoin.it/job-offer/lumicode-sp-z-o-o-pentacomp-group--tester-k-m--warszawa-testing-057726ab",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "70–80 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"SQL",
+"Jira",
+"Postman",
+"testowanie manualne",
+"Testowanie API",
+"Projektowanie scenariuszy testowych",
+"metodyka testowania oprogramowania"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": 80.0,
+"office_days": null,
+"why": "remote · ~80 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Lumicode (Pentacomp Group) — проекты в здравоохранении / e-zdrowie: «Test Automation Engineer (K/M)» · Откликнулся · CV Java classic · строка 49"
+]
+},
+{
+"job": {
+"id": "justjoin:51da52fa-c61f-4c41-b160-ddbe0fc61bdc",
+"source": "justjoin",
+"title": "Tester Ferryt M/K",
+"company": "Experis Manpower Group",
+"url": "https://justjoin.it/job-offer/experis-manpower-group-tester-ferryt-m-k-warszawa-testing-049321ad",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "90–100 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Ferryt",
+"Jira",
+"Confluence",
+"Banking applications",
+"Test Management",
+"Manual Testing",
+"ISEB/ISTQB"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": 100.0,
+"office_days": null,
+"why": "remote · ~100 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
