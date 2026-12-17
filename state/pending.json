@@ -51,6 +51,78 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:b871c118-735b-4351-9bb6-da52ab34676b",
+"source": "justjoin",
+"title": "QA Lead (automatyzacja testów)",
+"company": "Scanye",
+"url": "https://justjoin.it/job-offer/scanye-qa-lead-automatyzacja-testow--warszawa-testing",
+"location": "Warszawa, Wrocław, Poznań, Katowice, Łódź",
+"workplace": "remote",
+"salary": "18 000–22 000 PLN/mo b2b",
+"seniority": "manager",
+"skills": [
+"Automatyzacja testów",
+"Playwright",
+"JavaScript / TypeScript",
+"Projektowanie testów",
+"Testy manualne",
+"Postman",
+"REST",
+"CI/CD (GitHub Actions)",
+"Testowanie oprogramowania",
+"Testowanie aplikacji webowych"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "C",
+"score": 12,
+"rate": 130.95238095238096,
+"office_days": null,
+"why": "remote · ~131 PLN/ч · JS/TS"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:29d3f163-b253-42c1-8c70-1a4f16f5a551",
+"source": "justjoin",
+"title": "Software & AI Automation Engineer",
+"company": "ITELENCE",
+"url": "https://justjoin.it/job-offer/itelence-software-ai-automation-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "100–150 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"programowanie",
+"Automatyzacja testów",
+"Playwright",
+"Cypress",
+"Selenium",
+"agenci AI"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 15,
+"rate": 150.0,
+"office_days": null,
+"why": "remote · ~150 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
