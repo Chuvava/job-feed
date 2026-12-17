@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-16",
-"last_batch": "2026-12-17 9",
+"last_batch": "2026-12-17 12",
 "items": [
 {
 "job": {
@@ -121,7 +121,169 @@
 "office_days": null,
 "why": "remote · ~150 PLN/ч · язык ?"
 },
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:474a9973-e442-4f9e-a7a1-d65615c481e5",
+"source": "justjoin",
+"title": "Inżynier ds. Automatyzacji Testów (Mobile QA Tester)",
+"company": "Diagnostyka S.A.",
+"url": "https://justjoin.it/job-offer/diagnostyka-s-a--inzynier-ds-automatyzacji-testow-mobile-qa-tester--krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Jira",
+"Confluence",
+"iOS",
+"Android",
+"SQL"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": null,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ставка не указана · язык ?"
+},
 "shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:4e8cb432-64b2-4c59-901f-6035dedaed41",
+"source": "justjoin",
+"title": "Test Automation Engineer Consultant",
+"company": "Silky Coders",
+"url": "https://justjoin.it/job-offer/silky-coders-test-automation-engineer-consultant-gdansk-testing",
+"location": "Gdańsk, Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"QA Automation",
+"Postman",
+"Swagger",
+"REST Assured",
+"Java",
+"Kotlin",
+"Android",
+"iOS",
+"Selenium",
+"Playwright"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "C",
+"score": 16,
+"rate": null,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ставка не указана · Java · только UoP"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:dd3ca829-9f01-4fc3-8bbc-b60b4d507bae",
+"source": "justjoin",
+"title": "Quality Assurance Consultant",
+"company": "Silky Coders",
+"url": "https://justjoin.it/job-offer/silky-coders-quality-assurance-consultant-gdansk-testing",
+"location": "Gdańsk, Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Test Automation",
+"Jenkins",
+"Postman",
+"Swagger",
+"Java",
+"Kotlin",
+"Swift",
+"Python",
+"Selenium",
+"Playwright"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "C",
+"score": 11,
+"rate": null,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ставка не указана · Java/Python · только UoP"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4502372013",
+"source": "linkedin",
+"title": "Middle Test Automation Engineer",
+"company": "SoftServe",
+"url": "https://www.linkedin.com/jobs/view/4502372013",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": [
+"⚠️ SoftServe — клиент: европейский госсектор (системы управления грантами и экспертами): «Senior Automation Test Quality Control Engineer» · Закрыто · CV Java classic · строка 81"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4501667757",
+"source": "linkedin",
+"title": "Lead Quality Engineer - Software/Firmware",
+"company": "Eaton",
+"url": "https://www.linkedin.com/jobs/view/4501667757",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
 "notes": []
 }
 ]
