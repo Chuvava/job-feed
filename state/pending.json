@@ -513,6 +513,93 @@
 "⚠️ ASTEK Polska: «QA Inżynier (Java & Selenium | API Testing) (K /M)» · Откликнулся · CV Java classic · строка 23",
 "⚠️ ASTEK Polska: «Tester automatyzujący Regular (bank, Warszawa) — ref AO250393» · Откликнулся · CV Java classic · строка 135"
 ]
+},
+{
+"job": {
+"id": "justjoin:32839aa1-6289-46f7-8afe-62b12a08dc0c",
+"source": "justjoin",
+"title": "Tester Automatyzujący / Testerka Automatyzująca",
+"company": "Tukano Software House Sp. z o. o.",
+"url": "https://justjoin.it/job-offer/tukano-software-house-sp-z-o-o--tester-automatyzujacy-testerka-automatyzujaca-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Jira",
+"Postman",
+"Selenium WebDriver",
+"Testowanie API",
+"Certyfikat ISTQB",
+"Testy Automatyczne",
+"Automatyzacja testów (QA)",
+"SQL",
+"Myślenie analityczne i rozwiązywanie problemów"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 11,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501679458",
+"source": "linkedin",
+"title": "Senior SAP Quality Engineer (with German)",
+"company": "LeverX",
+"url": "https://www.linkedin.com/jobs/view/4501679458",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4501695805",
+"source": "linkedin",
+"title": "Business Analyst Quality Assurance",
+"company": "mthree",
+"url": "https://www.linkedin.com/jobs/view/4501695805",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-17"
+},
+"priority": {
+"tier": "B",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
