@@ -115,6 +115,95 @@
 "notes": [
 "⚠️ Britenet: «Tester Automatyzujący (Sektor Publiczny: ochrona zdrowia)» · Планирую отклик · строка 184"
 ]
+},
+{
+"job": {
+"id": "justjoin:9e9ed982-1bac-400e-a697-0984c855a530",
+"source": "justjoin",
+"title": "Senior QA Automation Engineer (Java / Selenium / Cucumber)",
+"company": "ALTEN Polska",
+"url": "https://justjoin.it/job-offer/alten-polska-senior-qa-automation-engineer-java-selenium-cucumber--gdansk-testing",
+"location": "Gdańsk, Warszawa, Łódź, Gdynia",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Java",
+"Selenium",
+"Cucumber",
+"Kafka",
+"Narzędzia CI/CD"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "B",
+"score": 16,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
+"⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
+"⚠️ ALTEN Polska — клиент не назван (внедрение автоматизации на ещё неавтоматизированные приложения): «Senior Test Automation Engineer — ref. 24603» · Откликнулся · CV Java — For ALTEN · строка 92"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4502099625",
+"source": "linkedin",
+"title": "Automation Engineer",
+"company": "Balyasny Asset Management L.P.",
+"url": "https://www.linkedin.com/jobs/view/4502099625",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4503959600",
+"source": "linkedin",
+"title": "Senior Power BI & AI Automation Engineer",
+"company": "DCG",
+"url": "https://www.linkedin.com/jobs/view/4503959600",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ DCG (агентство) — клиент: Canal+ (подтверждено через Team Connect): «Tester/ka Automatyzujący/a» · Откликнулся · CV Java classic · строка 31"
+]
 }
 ]
 }
