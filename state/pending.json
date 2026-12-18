@@ -204,6 +204,43 @@
 "notes": [
 "⚠️ DCG (агентство) — клиент: Canal+ (подтверждено через Team Connect): «Tester/ka Automatyzujący/a» · Откликнулся · CV Java classic · строка 31"
 ]
+},
+{
+"job": {
+"id": "justjoin:b96fc117-1d35-421a-be78-cc87a756e754",
+"source": "justjoin",
+"title": "Senior Software Engineer / Senior Quality Engineer",
+"company": "Webcon S.A.",
+"url": "https://justjoin.it/job-offer/webcon-s-a--senior-software-engineer-senior-quality-engineer-krakow-testing",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Playwright",
+"TypeScript",
+"SQL",
+"Automatyzacja testów",
+"Testy manualne i eksploracyjne",
+"Git",
+"Narzędzia CI/CD",
+"Kodowanie agentowe"
+],
+"contracts": [
+"b2b",
+"permanent"
+],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · TS"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
