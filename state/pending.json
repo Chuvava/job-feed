@@ -298,6 +298,37 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:971d9b7a-78c0-4d6b-985e-3a51b001fb26",
+"source": "justjoin",
+"title": "Automation Engineer",
+"company": "JobNonStop",
+"url": "https://justjoin.it/job-offer/jobnonstop-automation-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "95–125 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"SQL",
+"Python",
+"REST API"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": 125.0,
+"office_days": null,
+"why": "hybrid · ~125 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
