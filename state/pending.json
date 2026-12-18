@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-17",
-"last_batch": "2026-12-17 21",
+"last_batch": "2026-12-18 9",
 "items": [
 {
 "job": {
@@ -24,7 +24,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -50,6 +50,31 @@
 "why": "формат ? · ставка не указана · Python"
 },
 "shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4492941976",
+"source": "linkedin",
+"title": "Calypso Test Engineer",
+"company": "Ascendion",
+"url": "https://www.linkedin.com/jobs/view/4492941976",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
 "notes": []
 }
 ]
