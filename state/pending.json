@@ -76,6 +76,45 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:ff4ce99a-e627-4d2d-8234-7b0fa2ca5dc0",
+"source": "justjoin",
+"title": "Tester Automation (Sektor Publiczny: ochrona zdrowia)",
+"company": "Britenet",
+"url": "https://justjoin.it/job-offer/britenet-tester-automation-sektor-publiczny-ochrona-zdrowia--lublin-testing",
+"location": "Lublin, Kielce, Białystok, Warszawa",
+"workplace": "remote",
+"salary": "",
+"seniority": "mid",
+"skills": [
+"Testowanie oprogramowania",
+"Automatyzacja testów",
+"Selenium WebDriver",
+"SQL",
+"Jira",
+"Xray",
+"SoapUI",
+"Postman",
+"Branża medyczna"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "B",
+"score": 12,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Britenet: «Tester Automatyzujący (Sektor Publiczny: ochrona zdrowia)» · Планирую отклик · строка 184"
+]
 }
 ]
 }
