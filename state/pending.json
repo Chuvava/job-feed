@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-17",
-"last_batch": "2026-12-18 9",
+"last_batch": "2026-12-18 12",
 "items": [
 {
 "job": {
@@ -111,7 +111,7 @@
 "office_days": null,
 "why": "remote · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Britenet: «Tester Automatyzujący (Sektor Publiczny: ochrona zdrowia)» · Планирую отклик · строка 184"
 ]
@@ -146,7 +146,7 @@
 "office_days": null,
 "why": "hybrid · ставка не указана · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
 "⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
