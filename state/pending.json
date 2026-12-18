@@ -273,6 +273,31 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4502524984",
+"source": "linkedin",
+"title": "Tester Automatyzujący (Python/AI)",
+"company": "Pekao CoNext",
+"url": "https://www.linkedin.com/jobs/view/4502524984",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "C",
+"score": 0,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
