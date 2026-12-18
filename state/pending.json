@@ -241,6 +241,38 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:senior-ai-qa-engineer-deepsense-ai-Remote",
+"source": "nofluff",
+"title": "Senior AI QA Engineer",
+"company": "deepsense.ai Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/senior-ai-qa-engineer-deepsense-ai-remote",
+"location": "Bydgoszcz, Gdańsk, Poznań, Warszawa, Wrocław, Łódź",
+"workplace": "remote",
+"salary": "?–? None/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Python",
+"AI",
+"Playwright",
+"QA"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-18"
+},
+"priority": {
+"tier": "C",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
