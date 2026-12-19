@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-18",
-"last_batch": "2026-12-19 15",
+"last_batch": "2026-12-19 18",
 "items": [
 {
 "job": {
@@ -24,7 +24,7 @@
 "office_days": null,
 "why": "remote · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 }
 ]
