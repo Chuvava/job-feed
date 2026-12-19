@@ -1,5 +1,31 @@
 {
 "last_digest": "2026-12-18",
 "last_batch": "2026-12-19 15",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4503369779",
+"source": "linkedin",
+"title": "Esker AI Automation Architect (Remote)",
+"company": "Tandym Group",
+"url": "https://www.linkedin.com/jobs/view/4503369779",
+"location": "Poland",
+"workplace": "remote",
+"salary": "$130.00/hr - $180.00/hr",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-19"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+}
+]
 }
