@@ -1,5 +1,67 @@
 {
 "last_digest": "2026-12-20",
 "last_batch": "2026-12-20 21",
-"items": []
+"items": [
+{
+"job": {
+"id": "justjoin:2aa958df-6abf-497f-bff3-3198614d157d",
+"source": "justjoin",
+"title": "QA Automation Engineer - Copado & AI",
+"company": "CodeTalent",
+"url": "https://justjoin.it/job-offer/codetalent-qa-automation-engineer---copado-ai-warszawa-testing",
+"location": "Warszawa, Wrocław, Poznań, Kraków, Gdańsk",
+"workplace": "remote",
+"salary": "125–165 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Copado Robotic Testing",
+"Robot Framework",
+"Narzędzia AI/GenAI",
+"Python",
+"Testowanie REST API",
+"SQL",
+"Git",
+"Salesforce"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": 165.0,
+"office_days": null,
+"why": "remote · ~165 PLN/ч · Python"
+},
+"shown": false,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4503644370",
+"source": "linkedin",
+"title": "Senior IT Monitoring System and Automation Engineer",
+"company": "Euroclear",
+"url": "https://www.linkedin.com/jobs/view/4503644370",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+}
+]
 }
