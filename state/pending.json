@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-20",
-"last_batch": "2026-12-21 9",
+"last_batch": "2026-12-21 12",
 "items": [
 {
 "job": {
@@ -160,6 +160,35 @@
 "notes": [
 "⚠️ Nordea (через emagine): «Senior Test Data Engineer / Test Data Management Specialist» · Закрыто · CV Java classic · строка 3",
 "⚠️ Nordea (напрямую) — Group Technology, Cards Technology: «Senior Test Automation Engineer - Cards Technology» · Планирую отклик · CV Java classic (копия For Nordea) · строка 85"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4503658946",
+"source": "linkedin",
+"title": "Senior Python AQA Engineer IRC310338",
+"company": "GlobalLogic",
+"url": "https://www.linkedin.com/jobs/view/4503658946",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ GlobalLogic: «Lead AQA Engineer (.NET, Azure — nice to have)» · Контакт · строка 4",
+"⚠️ GlobalLogic — клиент: канадский телеком (IoT / Smart Home, E2E-автоматизация): «QA/AQA Middle Engineer (Java) IRC306262» · Откликнулся · CV Java classic · строка 88",
+"⚠️ GlobalLogic: «Software Architect in Test IRC308642» · Закрыто · строка 164"
 ]
 }
 ]
