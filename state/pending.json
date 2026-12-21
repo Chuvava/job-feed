@@ -292,6 +292,31 @@
 "notes": [
 "⚠️ Ness Solution — клиент из eCommerce: «Test Automation Engineer (Java, Selenium, Playwright, REST Assured)» · Откликнулся · CV Java classic (For Ness) · строка 17"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4504599813",
+"source": "linkedin",
+"title": "1267 | Leica Cyclone 3DR automation Engineer",
+"company": "Intetics",
+"url": "https://www.linkedin.com/jobs/view/4504599813",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
