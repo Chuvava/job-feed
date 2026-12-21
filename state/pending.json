@@ -62,6 +62,105 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:31bc636d-53a5-49fa-ad91-a0ee2412b34c",
+"source": "justjoin",
+"title": "Obszar 1 – Rozwój Aplikacji/Development – Tester Automatyczny (k/m/x)",
+"company": "B2Bnetwork",
+"url": "https://justjoin.it/job-offer/b2bnetwork-obszar-1---rozwoj-aplikacji-development---tester-automatyczny-k-m-x--polska---praca-zdalna-testing",
+"location": "Polska – praca zdalna",
+"workplace": "remote",
+"salary": "75–80 PLN/h b2b",
+"seniority": "mid",
+"skills": [
+"Selenium WebDriver",
+"SQL",
+"SoapUI",
+"Automatyzacja testów",
+"Jira",
+"Postman"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "C",
+"score": 6,
+"rate": 80.0,
+"office_days": null,
+"why": "remote · ~80 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ B2Bnetwork (агентство) — клиент: Nordea Bank (KYC) · ⚠️ стек как у Optiveum/Clurgo/Jit (95/99/100) — возможно, тот же проект: «IT Automation Tester (KYC) — C#/.NET 8, NUnit, Playwright, SQL» · Закрыто · CV C# (копия For B2Bnetwork) · строка 102"
+]
+},
+{
+"job": {
+"id": "nofluff:test-automation-engineer-snowflake-python-square-one-resources-Remote",
+"source": "nofluff",
+"title": "Test Automation Engineer (Snowflake, Python)",
+"company": "Square One Resources",
+"url": "https://nofluffjobs.com/pl/job/test-automation-engineer-snowflake-python-square-one-resources-remote",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "16 800–21 840 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"Data testing",
+"SQL",
+"Snowflake",
+"SQuirreL SQL"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": 130.0,
+"office_days": null,
+"why": "remote · ~130 PLN/ч · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Square One Resources — клиент: Canal+ (подтверждено через Team Connect): «Test Automation Engineer (Java, TypeScript, Selenium & Playwright)» · Откликнулся · CV Java classic · строка 35",
+"⚠️ Square One Resources — клиент: компания из сферы geospatial · другая роль Square One — строка 35 (Canal+, Java classic): «Java Test Automation Engineer - 100% remote» · Откликнулся · CV For Square One (Java classic) · строка 166"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4504584210",
+"source": "linkedin",
+"title": "Senior IT Developer - AI, Automation and Data Integration in Group Finance ESG",
+"company": "Nordea",
+"url": "https://www.linkedin.com/jobs/view/4504584210",
+"location": "Łódź, Łódzkie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-21"
+},
+"priority": {
+"tier": "C",
+"score": 9,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Nordea (через emagine): «Senior Test Data Engineer / Test Data Management Specialist» · Закрыто · CV Java classic · строка 3",
+"⚠️ Nordea (напрямую) — Group Technology, Cards Technology: «Senior Test Automation Engineer - Cards Technology» · Планирую отклик · CV Java classic (копия For Nordea) · строка 85"
+]
 }
 ]
 }
