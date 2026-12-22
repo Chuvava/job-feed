@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-21",
-"last_batch": "2026-12-22 9",
+"last_batch": "2026-12-22 12",
 "items": [
 {
 "job": {
@@ -164,7 +164,7 @@
 "office_days": null,
 "why": "remote · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ALTEN Polska — клиент: крупный банк в Польше: «Senior Test Automation Engineer (Java)» · Закрыто · CV Java — For ALTEN · строка 30",
 "⚠️ ALTEN Polska — через реферальную ссылку (polecenia.erecruiter.pl): «QA Engineer (скорее ручное + координация с автоматизаторами; Web/Mobile) — название не указано» · Откликнулся · CV Java — For ALTEN · строка 91",
@@ -204,6 +204,65 @@
 "notes": [
 "⚠️ Moondigo Sp. z o.o. (агентство) — клиенты из банков/страхования: «Test Automation Engineer» · Откликнулся · CV Java classic · строка 20"
 ]
+},
+{
+"job": {
+"id": "justjoin:c6a2cd9d-b2be-42a2-82b6-502fe7855f17",
+"source": "justjoin",
+"title": "QA Engineer – Financial & Pricing Systems",
+"company": "Shimi Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/shimi-sp-z-o-o--qa-engineer---financial-pricing-systems-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "18–25 EUR/h b2b",
+"seniority": "mid",
+"skills": [
+"SQL",
+"Testowanie API",
+"Testy funkcjonalne",
+"Testy regresji",
+"Testy E2E",
+"systemy finansowe"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": 106.25,
+"office_days": null,
+"why": "remote · ~106 PLN/ч · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4503167961",
+"source": "linkedin",
+"title": "Quality Assurance Automation Engineer",
+"company": "Persistent Systems",
+"url": "https://www.linkedin.com/jobs/view/4503167961",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
 }
 ]
 }
