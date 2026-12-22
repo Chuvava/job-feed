@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-21",
-"last_batch": "2026-12-22 15",
+"last_batch": "2026-12-22 18",
 "items": [
 {
 "job": {
@@ -410,6 +410,47 @@
 "shown": false,
 "notes": [
 "⚠️ GFT Poland — бывший работодатель (UniCredit mobile banking, 08.2025–04.2026): «Senior Mobile QA Engineer — проект PKO BP (Dagmara, 07.12); ранее: Senior QA Consultant (Łódź/Poznań) — подаюсь только сюда; .NET (Kraków) не берём» · HR · CV CV For GFT (с GFT в опыте) + cover letter (универсальный, без даты) · строка 80"
+]
+},
+{
+"job": {
+"id": "justjoin:12af702e-ec51-4a78-93ee-928087307f71",
+"source": "justjoin",
+"title": "Senior Salesforce QA Tester – Banking Systems",
+"company": "ITDS",
+"url": "https://justjoin.it/job-offer/itds-senior-salesforce-qa-tester---banking-systems-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "16 800–21 000 PLN/mo b2b",
+"seniority": "senior",
+"skills": [
+"Manual Testing",
+"Salesforce CRM",
+"Salesforce Service Cloud",
+"Salesforce Sales Cloud",
+"integration testing",
+"test case design",
+"Salesforce Financial Services Cloud",
+"Salesforce Experience Cloud",
+"Agile methodology",
+"QA Tools & Reporting"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 9,
+"rate": 125.0,
+"office_days": null,
+"why": "remote · ~125 PLN/ч · язык ?"
+},
+"shown": true,
+"notes": [
+"⚠️ ITDS (агентство) — клиент: Citibank: «Senior Test Automation Engineer – UI and API Frameworks» · Техническое · CV C# classic · строка 18",
+"⚠️ ITDS (агентство) — клиент не назван (Вроцлав) · ⚠️ похоже, тот же проект, что Ideamotive (энергетика, строка 140) · другая роль ITDS — строка 18 (Citibank, C# classic): «Senior Web & REST API Test Engineer» · Откликнулся · CV For Ideamotive · строка 141"
 ]
 }
 ]
