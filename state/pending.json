@@ -1,5 +1,31 @@
 {
 "last_digest": "2026-12-22",
 "last_batch": "2026-12-22 21",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4504615241",
+"source": "linkedin",
+"title": "Cloud Identity Automation Engineer (Logic Apps, Azure Functions, AWS Lambda, PowerShell) for NATO with security clearance",
+"company": "WLG",
+"url": "https://www.linkedin.com/jobs/view/4504615241",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+}
+]
 }
