@@ -377,6 +377,40 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:tech-lead-qa-engineer-gft-poland-Kraków-1",
+"source": "nofluff",
+"title": "Tech Lead QA Engineer",
+"company": "GFT Poland",
+"url": "https://nofluffjobs.com/pl/job/tech-lead-qa-engineer-gft-poland-krakow-1",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "15 200–23 300 PLN/mo permanent",
+"seniority": "Expert",
+"skills": [
+"Java",
+"Python",
+"Oracle DB",
+"SQL"
+],
+"contracts": [
+"permanent"
+],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "C",
+"score": 4,
+"rate": 124.82142857142858,
+"office_days": 12.899999999999999,
+"why": "офис ~13 дн/мес · ~125 PLN/ч · Java/Python · только UoP"
+},
+"shown": false,
+"notes": [
+"⚠️ GFT Poland — бывший работодатель (UniCredit mobile banking, 08.2025–04.2026): «Senior Mobile QA Engineer — проект PKO BP (Dagmara, 07.12); ранее: Senior QA Consultant (Łódź/Poznań) — подаюсь только сюда; .NET (Kraków) не берём» · HR · CV CV For GFT (с GFT в опыте) + cover letter (универсальный, без даты) · строка 80"
+]
 }
 ]
 }
