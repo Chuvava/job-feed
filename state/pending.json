@@ -343,6 +343,40 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:0f9d0d46-5ce0-478c-aacd-e80e497b9ece",
+"source": "justjoin",
+"title": "QA Automation Engineer",
+"company": "SafeStack Sp. z o.o.",
+"url": "https://justjoin.it/job-offer/safestack-sp-z-o-o--qa-automation-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"Python",
+"Git",
+"Linux",
+"Docker",
+"Narzędzia CI/CD"
+],
+"contracts": [
+"b2b",
+"mandate_contract"
+],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "remote · ставка не указана · Python"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
