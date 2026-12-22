@@ -263,6 +263,33 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4505180099",
+"source": "linkedin",
+"title": "Manager Software Development Engineer in Test",
+"company": "Akamai Technologies",
+"url": "https://www.linkedin.com/jobs/view/4505180099",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "C",
+"score": 11,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python/TS"
+},
+"shown": false,
+"notes": [
+"⚠️ Akamai Technologies (продуктовая, США) — Akamai Cloud / Compute (бывш. Linode), управление IP-адресами в облаке: «Senior Software Development Engineer in Test - Remote Poland» · Откликнулся · CV C# classic · строка 103"
+]
 }
 ]
 }
