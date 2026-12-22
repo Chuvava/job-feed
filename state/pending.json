@@ -1,5 +1,31 @@
 {
 "last_digest": "2026-12-21",
 "last_batch": "2026-12-21 21",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4503153924",
+"source": "linkedin",
+"title": "QA Engineer - Krakow Poland",
+"company": "PRACYVA",
+"url": "https://www.linkedin.com/jobs/view/4503153924",
+"location": "Krakowski, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
+}
+]
 }
