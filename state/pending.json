@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-21",
-"last_batch": "2026-12-22 12",
+"last_batch": "2026-12-22 15",
 "items": [
 {
 "job": {
@@ -318,6 +318,31 @@
 "⚠️ Intellias — клиент: 360T (FX-торговая площадка Deutsche Börse Group): «Senior AQA Engineer (Java)» · Контакт · CV Java classic · строка 71",
 "⚠️ Intellias: «Senior Java Automation Engineer» · Откликнулся · CV Java classic · строка 159"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4503166782",
+"source": "linkedin",
+"title": "Senior QA Automation Engineer (Playwright / TypeScript / Cypress)",
+"company": "Wigiwork Inc",
+"url": "https://www.linkedin.com/jobs/view/4503166782",
+"location": "Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · TS"
+},
+"shown": true,
+"notes": []
 }
 ]
 }
