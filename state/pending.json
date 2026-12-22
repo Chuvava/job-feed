@@ -452,6 +452,31 @@
 "⚠️ ITDS (агентство) — клиент: Citibank: «Senior Test Automation Engineer – UI and API Frameworks» · Техническое · CV C# classic · строка 18",
 "⚠️ ITDS (агентство) — клиент не назван (Вроцлав) · ⚠️ похоже, тот же проект, что Ideamotive (энергетика, строка 140) · другая роль ITDS — строка 18 (Citibank, C# classic): «Senior Web & REST API Test Engineer» · Откликнулся · CV For Ideamotive · строка 141"
 ]
+},
+{
+"job": {
+"id": "linkedin:li-4505440232",
+"source": "linkedin",
+"title": "DeltaV Automation Engineer",
+"company": "ALGOTEQUE Innovation Hub",
+"url": "https://www.linkedin.com/jobs/view/4505440232",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-22"
+},
+"priority": {
+"tier": "B",
+"score": 6,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
