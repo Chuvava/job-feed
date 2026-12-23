@@ -51,6 +51,31 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4497015695",
+"source": "linkedin",
+"title": "UAT Tester Specialist (k/m)",
+"company": "DP World",
+"url": "https://www.linkedin.com/jobs/view/4497015695",
+"location": "Lodz Metropolitan Area",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-23"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
