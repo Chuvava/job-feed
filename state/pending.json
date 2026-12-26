@@ -1,5 +1,34 @@
 {
 "last_digest": "2026-12-25",
 "last_batch": "2026-12-26 12",
-"items": []
+"items": [
+{
+"job": {
+"id": "linkedin:li-4464480982",
+"source": "linkedin",
+"title": "Senior IT Security Specialist Automation",
+"company": "Nordea",
+"url": "https://www.linkedin.com/jobs/view/4464480982",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-26"
+},
+"priority": {
+"tier": "C",
+"score": 8,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Python"
+},
+"shown": false,
+"notes": [
+"⚠️ Nordea (через emagine): «Senior Test Data Engineer / Test Data Management Specialist» · Закрыто · CV Java classic · строка 3",
+"⚠️ Nordea (напрямую) — Group Technology, Cards Technology: «Senior Test Automation Engineer - Cards Technology» · Планирую отклик · CV Java classic (копия For Nordea) · строка 85"
+]
+}
+]
 }
