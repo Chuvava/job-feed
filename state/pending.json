@@ -26,6 +26,40 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "nofluff:automation-engineer-mindbox-Kraków-4",
+"source": "nofluff",
+"title": "Automation Engineer",
+"company": "Mindbox Sp. z o.o.",
+"url": "https://nofluffjobs.com/pl/job/automation-engineer-mindbox-krakow-4",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "25 200–30 450 PLN/mo b2b",
+"seniority": "Senior",
+"skills": [
+"GitHub",
+"Jenkins",
+"Ansible",
+"Linux"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-28"
+},
+"priority": {
+"tier": "B",
+"score": 10,
+"rate": 181.25,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~181 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Mindbox (агентство) — клиент: HSBC (retail banking, Kraków): «Automation Test Engineer (API)» · Техническое · CV Java classic (For Mindbox) · строка 40"
+]
 }
 ]
 }
