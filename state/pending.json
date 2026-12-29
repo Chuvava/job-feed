@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-28",
-"last_batch": "2026-12-29 9",
+"last_batch": "2026-12-29 12",
 "items": [
 {
 "job": {
@@ -62,7 +62,7 @@
 "office_days": null,
 "why": "hybrid · ~195 PLN/ч · Java"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ITDS (агентство) — клиент: Citibank: «Senior Test Automation Engineer – UI and API Frameworks» · Техническое · CV C# classic · строка 18",
 "⚠️ ITDS (агентство) — клиент не назван (Вроцлав) · ⚠️ похоже, тот же проект, что Ideamotive (энергетика, строка 140) · другая роль ITDS — строка 18 (Citibank, C# classic): «Senior Web & REST API Test Engineer» · Откликнулся · CV For Ideamotive · строка 141"
@@ -121,6 +121,38 @@
 "rate": null,
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
+},
+"shown": true,
+"notes": []
+},
+{
+"job": {
+"id": "justjoin:57d253b7-ae98-490c-82c3-cba9cb54e7b8",
+"source": "justjoin",
+"title": "Senior QA Engineer with AI",
+"company": "JellyLabs Tech",
+"url": "https://justjoin.it/job-offer/jellylabs-tech-senior-qa-engineer-with-ai-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "110–130 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Claude Code",
+"Python",
+"pytest",
+"Selenium"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-29"
+},
+"priority": {
+"tier": "C",
+"score": 7,
+"rate": 130.0,
+"office_days": null,
+"why": "remote · ~130 PLN/ч · Python"
 },
 "shown": false,
 "notes": []
