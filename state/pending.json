@@ -181,6 +181,37 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:e0f32ccc-2cf4-41de-898d-2335b7266c49",
+"source": "justjoin",
+"title": "Senior Test Engineer",
+"company": "4IT Solutions",
+"url": "https://justjoin.it/job-offer/4it-solutions-senior-test-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "60–70 PLN/h b2b",
+"seniority": "senior",
+"skills": [
+"Automatyzacja testów (QA)",
+"testy wydajnościowe",
+"Linux"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-29"
+},
+"priority": {
+"tier": "C",
+"score": 3,
+"rate": 70.0,
+"office_days": null,
+"why": "remote · ~70 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
