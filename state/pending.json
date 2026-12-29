@@ -282,6 +282,65 @@
 "⚠️ Ideamotive (аутсорс, tech team extension) — клиенты: банки и энергетика: «Senior QA Tester (ручное)» · Откликнулся · CV For Ideamotive · строка 114",
 "⚠️ Ideamotive (аутсорс) — клиент: технологическая компания одной из крупнейших энергогрупп Польши · другая роль Ideamotive — строка 114 (For Ideamotive): «Tester Oprogramowania | Systemy IT dla energetyki» · Закрыто · CV Manual + Auto · строка 140"
 ]
+},
+{
+"job": {
+"id": "nofluff:qa-automation-engineer-java-selenium-cucumber-web-mobile-verita-hr-Kraków",
+"source": "nofluff",
+"title": "QA Automation Engineer (Java / Selenium / Cucumber) | Web & Mobile",
+"company": "Verita HR",
+"url": "https://nofluffjobs.com/pl/job/qa-automation-engineer-java-selenium-cucumber-web-mobile-verita-hr-krakow",
+"location": "Kraków",
+"workplace": "hybrid",
+"salary": "26 250–29 400 PLN/mo b2b",
+"seniority": "Mid",
+"skills": [
+"Java",
+"Test automation",
+"Selenium",
+"Cucumber"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-29"
+},
+"priority": {
+"tier": "B",
+"score": 15,
+"rate": 175.0,
+"office_days": 8.6,
+"why": "офис ~9 дн/мес · ~175 PLN/ч · Java"
+},
+"shown": false,
+"notes": [
+"⚠️ Verita HR (агентство) — клиент: один из крупнейших банков мира (Краков): «Automation Tester (Java)» · Откликнулся · CV Java classic · строка 97"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4496488498",
+"source": "linkedin",
+"title": "IIoT/OT Offensive Security Tester",
+"company": "EY",
+"url": "https://www.linkedin.com/jobs/view/4496488498",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-29"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
