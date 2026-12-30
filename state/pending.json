@@ -51,6 +51,31 @@
 },
 "shown": true,
 "notes": []
+},
+{
+"job": {
+"id": "linkedin:li-4506522363",
+"source": "linkedin",
+"title": "Sr/Lead QA Automation",
+"company": "Prelect Networks Pvt Ltd.",
+"url": "https://www.linkedin.com/jobs/view/4506522363",
+"location": "Warsaw, Mazowieckie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-30"
+},
+"priority": {
+"tier": "B",
+"score": 5,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
