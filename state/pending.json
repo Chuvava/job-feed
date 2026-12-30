@@ -1,5 +1,31 @@
 {
 "last_digest": "2026-12-29",
-"last_batch": "2026-12-29 21",
-"items": []
+"last_batch": "2026-12-30 9",
+"items": [
+{
+"job": {
+"id": "linkedin:li-4505074783",
+"source": "linkedin",
+"title": "Test Automation Engineer",
+"company": "Vertex Agility",
+"url": "https://www.linkedin.com/jobs/view/4505074783",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-30"
+},
+"priority": {
+"tier": "B",
+"score": 14,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · Java"
+},
+"shown": true,
+"notes": []
+}
+]
 }
