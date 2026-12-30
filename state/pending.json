@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-29",
-"last_batch": "2026-12-30 12",
+"last_batch": "2026-12-30 15",
 "items": [
 {
 "job": {
@@ -74,7 +74,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 },
 {
@@ -112,7 +112,7 @@
 "office_days": null,
 "why": "remote · ~370 PLN/ч · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ ITDS (агентство) — клиент: Citibank: «Senior Test Automation Engineer – UI and API Frameworks» · Техническое · CV C# classic · строка 18",
 "⚠️ ITDS (агентство) — клиент не назван (Вроцлав) · ⚠️ похоже, тот же проект, что Ideamotive (энергетика, строка 140) · другая роль ITDS — строка 18 (Citibank, C# classic): «Senior Web & REST API Test Engineer» · Откликнулся · CV For Ideamotive · строка 141"
@@ -140,7 +140,7 @@
 "office_days": null,
 "why": "формат ? · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": []
 }
 ]
