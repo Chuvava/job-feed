@@ -76,6 +76,72 @@
 },
 "shown": false,
 "notes": []
+},
+{
+"job": {
+"id": "justjoin:7ae5bd50-f5f0-4fd1-9e71-76cd4fbbfc21",
+"source": "justjoin",
+"title": "Senior Certified Curam QA Engineer",
+"company": "ITDS",
+"url": "https://justjoin.it/job-offer/itds-senior-certified-curam-qa-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "remote",
+"salary": "12 600–16 800 USD/mo b2b",
+"seniority": "mid",
+"skills": [
+"Curam Application Testing",
+"CER Rules Validation",
+"SQL",
+"Test Planning & Test Case Design",
+"Defect Management",
+"Agile",
+"API/Web Service Testing",
+"Test Management Tools (Jira/ALM)",
+"Test Automation (Selenium/Cypress/Postman)",
+"Public Sector / HHS Domain Knowledge"
+],
+"contracts": [
+"b2b"
+],
+"published": "2026-12-30"
+},
+"priority": {
+"tier": "B",
+"score": 16,
+"rate": 370.0,
+"office_days": null,
+"why": "remote · ~370 PLN/ч · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ ITDS (агентство) — клиент: Citibank: «Senior Test Automation Engineer – UI and API Frameworks» · Техническое · CV C# classic · строка 18",
+"⚠️ ITDS (агентство) — клиент не назван (Вроцлав) · ⚠️ похоже, тот же проект, что Ideamotive (энергетика, строка 140) · другая роль ITDS — строка 18 (Citibank, C# classic): «Senior Web & REST API Test Engineer» · Откликнулся · CV For Ideamotive · строка 141"
+]
+},
+{
+"job": {
+"id": "linkedin:li-4507360990",
+"source": "linkedin",
+"title": "Global Liquidity Quality Assurance Director",
+"company": "HSBC",
+"url": "https://www.linkedin.com/jobs/view/4507360990",
+"location": "Cracow, Małopolskie, Poland",
+"workplace": "",
+"salary": "",
+"seniority": "",
+"skills": [],
+"contracts": [],
+"published": "2026-12-30"
+},
+"priority": {
+"tier": "B",
+"score": 7,
+"rate": null,
+"office_days": null,
+"why": "формат ? · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": []
 }
 ]
 }
