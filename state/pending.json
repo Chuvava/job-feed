@@ -1,5 +1,44 @@
 {
 "last_digest": "2026-12-31",
 "last_batch": "2027-01-01 12",
-"items": []
+"items": [
+{
+"job": {
+"id": "justjoin:07b59af5-fe4d-4b1f-b1e0-e437f5fd8254",
+"source": "justjoin",
+"title": "Performance Test Engineer",
+"company": "Britenet",
+"url": "https://justjoin.it/job-offer/britenet-performance-test-engineer-warszawa-testing",
+"location": "Warszawa",
+"workplace": "hybrid",
+"salary": "",
+"seniority": "senior",
+"skills": [
+"WordPress",
+"Linux",
+"JMeter",
+"K6",
+"Gatling",
+"Automatyzacja skryptów testowych",
+"testy wydajnościowe",
+"Apache"
+],
+"contracts": [
+"b2b"
+],
+"published": "2027-01-01"
+},
+"priority": {
+"tier": "B",
+"score": 4,
+"rate": null,
+"office_days": null,
+"why": "hybrid · ставка не указана · язык ?"
+},
+"shown": false,
+"notes": [
+"⚠️ Britenet: «Tester Automatyzujący (Sektor Publiczny: ochrona zdrowia)» · Планирую отклик · строка 184"
+]
+}
+]
 }
