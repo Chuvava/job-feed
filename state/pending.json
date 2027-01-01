@@ -1,6 +1,6 @@
 {
 "last_digest": "2026-12-31",
-"last_batch": "2027-01-01 12",
+"last_batch": "2027-01-01 15",
 "items": [
 {
 "job": {
@@ -35,7 +35,7 @@
 "office_days": null,
 "why": "hybrid · ставка не указана · язык ?"
 },
-"shown": false,
+"shown": true,
 "notes": [
 "⚠️ Britenet: «Tester Automatyzujący (Sektor Publiczny: ochrona zdrowia)» · Планирую отклик · строка 184"
 ]
